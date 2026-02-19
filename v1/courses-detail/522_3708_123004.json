@@ -1,0 +1,1127 @@
+{
+  "document_number": "522_3708_123004",
+  "course_code": "522_3708_123004",
+  "course_name": "TEORIA DE LA COMUNICACIÓ",
+  "detail_json": "courses-detail/522_3708_123004.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "communities",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "schools",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "schools",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

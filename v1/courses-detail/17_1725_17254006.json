@@ -1,0 +1,548 @@
+{
+  "document_number": "17_1725_17254006",
+  "course_code": "17_1725_17254006",
+  "course_name": "ANÀLISI MATEMÀTICA",
+  "detail_json": "courses-detail/17_1725_17254006.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:references": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:references": [
+          {
+            "feature": "hill",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "hill",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "hill",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "population growth",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "hill",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "population growth",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "population growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "population growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "population growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "population growth",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "hill",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population growth",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

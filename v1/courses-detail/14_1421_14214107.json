@@ -1,0 +1,2015 @@
+{
+  "document_number": "14_1421_14214107",
+  "course_code": "14_1421_14214107",
+  "course_name": "PATOLOGIA MÈDICA",
+  "detail_json": "courses-detail/14_1421_14214107.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 68,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 68,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 4
+          },
+          {
+            "feature": "lung",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diseases",
+            "n_hits": 30
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "diseases",
+            "n_hits": 30
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "patient",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "chronic disease",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diseases",
+            "n_hits": 30
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "diseases",
+            "n_hits": 42
+          },
+          {
+            "feature": "disease",
+            "n_hits": 14
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "patient",
+            "n_hits": 10
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "diseases",
+            "n_hits": 42
+          },
+          {
+            "feature": "disease",
+            "n_hits": 14
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "patient",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diseases",
+            "n_hits": 30
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "diseases",
+            "n_hits": 30
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 4
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "diseases",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "patient",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "asthma",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "diseases",
+            "n_hits": 36
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "patient",
+            "n_hits": 10
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 4
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 2
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "disease",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic disease",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diseases",
+            "n_hits": 120,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "factors",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "risk",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "diseases",
+            "n_hits": 144,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 40,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pneumonia",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "factors",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pulmonary tuberculosis",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "risk",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic disease",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "disease",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

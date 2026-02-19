@@ -1,0 +1,676 @@
+{
+  "document_number": "22_2220_22204132",
+  "course_code": "22_2220_22204132",
+  "course_name": "AMIDAMENTS I PRESSUPOSTOS",
+  "detail_json": "courses-detail/22_2220_22204132.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 27
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 27
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 27,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 57,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 27,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 57,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 21
+          },
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 21
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 21
+          },
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 21
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economics",
+            "n_hits": 3
+          },
+          {
+            "feature": "law",
+            "n_hits": 3
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 3
+          },
+          {
+            "feature": "soil",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 15
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          },
+          {
+            "feature": "economics",
+            "n_hits": 3
+          },
+          {
+            "feature": "law",
+            "n_hits": 3
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 3
+          },
+          {
+            "feature": "soil",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "work",
+            "n_hits": 3
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 3
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "soil",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "soil",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 27,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "soil",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 63,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

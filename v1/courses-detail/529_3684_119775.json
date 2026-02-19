@@ -1,0 +1,947 @@
+{
+  "document_number": "529_3684_119775",
+  "course_code": "529_3684_119775",
+  "course_name": "DIGITALITZACIÓ A L'ENOTURISME",
+  "detail_json": "courses-detail/529_3684_119775.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "feature": "products",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "products",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "products",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "products",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "products",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "products",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "products",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "products",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "tourism",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "tourism",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "products",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "products",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "tourism",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

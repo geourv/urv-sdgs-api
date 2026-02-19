@@ -1,0 +1,1874 @@
+{
+  "document_number": "11_1120_11204204",
+  "course_code": "11_1120_11204204",
+  "course_name": "DIFICULTATS D'APRENENTATGE",
+  "detail_json": "courses-detail/11_1120_11204204.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "language",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "educational",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "language",
+            "n_hits": 10
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "educational",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:references": [
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:references": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 22
+          },
+          {
+            "feature": "educational",
+            "n_hits": 14
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 10
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 8
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "education",
+            "n_hits": 26
+          },
+          {
+            "feature": "educational",
+            "n_hits": 16
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 10
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 8
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 8
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "education",
+            "n_hits": 26
+          },
+          {
+            "feature": "educational",
+            "n_hits": 16
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 22
+          },
+          {
+            "feature": "educational",
+            "n_hits": 14
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 10
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 8
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "education",
+            "n_hits": 26
+          },
+          {
+            "feature": "educational",
+            "n_hits": 16
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 10
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 8
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 8
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "education",
+            "n_hits": 26
+          },
+          {
+            "feature": "educational",
+            "n_hits": 16
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 22
+          },
+          {
+            "feature": "educational",
+            "n_hits": 14
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 10
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 8
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "education",
+            "n_hits": 26
+          },
+          {
+            "feature": "educational",
+            "n_hits": 16
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 10
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 8
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 8
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "education",
+            "n_hits": 26
+          },
+          {
+            "feature": "educational",
+            "n_hits": 16
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "language",
+            "n_hits": 12
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 14
+          },
+          {
+            "feature": "educational",
+            "n_hits": 8
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 4
+          },
+          {
+            "feature": "desarrollo",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 32
+          },
+          {
+            "feature": "education",
+            "n_hits": 16
+          },
+          {
+            "feature": "language",
+            "n_hits": 16
+          },
+          {
+            "feature": "educational",
+            "n_hits": 10
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "desarrollo",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 32
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 18
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "education",
+            "n_hits": 24
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:references": [
+          {
+            "feature": "inclusive education",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "inclusive education",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "inclusive education",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "learning",
+            "n_hits": 34,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 100,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational",
+            "n_hits": 56,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 40,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "desarrollo",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "education",
+            "n_hits": 120,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational",
+            "n_hits": 64,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary education",
+            "n_hits": 40,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive education",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "literacy",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational intervention",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive innovation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "desarrollo",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

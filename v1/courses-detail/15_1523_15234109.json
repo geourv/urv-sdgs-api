@@ -1,0 +1,1434 @@
+{
+  "document_number": "15_1523_15234109",
+  "course_code": "15_1523_15234109",
+  "course_name": "L'EMPRESARI SOCIAL. LA INSOLVÈNCIA EMPRESARIAL",
+  "detail_json": "courses-detail/15_1523_15234109.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 50,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "business",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "microenterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "society",
+            "n_hits": 10
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 10
+          },
+          {
+            "feature": "society",
+            "n_hits": 10
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 4
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "business",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 4
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "society",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social business",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "society",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "microenterprises",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "creditors",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social business",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exoneration",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

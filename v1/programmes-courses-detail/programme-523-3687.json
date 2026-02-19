@@ -1,0 +1,7241 @@
+{
+  "centre": {
+    "code": "523",
+    "name": "Facultat de Química"
+  },
+  "programme": {
+    "code": "3687",
+    "name": "Nutrició i Metabolisme (2012)"
+  },
+  "n_courses": 51,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 32
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 32
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 32
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 156
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 156
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 156
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 150
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 150
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 150
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 342,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 250,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 162,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 148,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 134,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 342,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 250,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 162,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 148,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 134,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 342,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 250,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 162,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 148,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 134,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 22
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "food",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 22
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "food",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 22
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "food",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 78
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 20
+          },
+          {
+            "feature": "training",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "food nutrition",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 8
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 8
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 78
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 20
+          },
+          {
+            "feature": "training",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "food nutrition",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 8
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 8
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "food",
+            "n_hits": 78
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 20
+          },
+          {
+            "feature": "training",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "food nutrition",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 8
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 8
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "food",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "food",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "consumption",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 8
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "food",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 4
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 60
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 28
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 16
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "training",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 60
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 28
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 16
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "training",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "food",
+            "n_hits": 60
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 28
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 16
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "training",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 64
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 24
+          },
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 12
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 64
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 24
+          },
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 12
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "food",
+            "n_hits": 64
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 24
+          },
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 12
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 214,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 82,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 58,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 56,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food nutrition",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 214,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 82,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 58,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 56,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food nutrition",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "food",
+            "n_hits": 214,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 82,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 58,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 56,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immunology",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrients",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular disease",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality of life",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cardiovascular diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food nutrition",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "encourage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutritional status",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "phenolic compounds",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "13_1367_13675101",
+      "course_code": "13_1367_13675101",
+      "course_name": "PERSPECTIVES DE LA NUTRICIÓ MOLECULAR",
+      "detail_json": "courses-detail/13_1367_13675101.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675101&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119643",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675102",
+      "course_code": "13_1367_13675102",
+      "course_name": "NUTRICIÓ I INTEGRACIÓ METABÒLICA",
+      "detail_json": "courses-detail/13_1367_13675102.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675102&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_122222",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-06",
+          "sec:any": "SDG-06",
+          "sec:all": "SDG-06"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-06",
+          "sec:any": "SDG-06",
+          "sec:all": "SDG-06"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675103",
+      "course_code": "13_1367_13675103",
+      "course_name": "NUTRICIÓ I FISIOPATOLOGIA",
+      "detail_json": "courses-detail/13_1367_13675103.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675103&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118409",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675104",
+      "course_code": "13_1367_13675104",
+      "course_name": "PLANTEJAMENT CIENTÍFIC DELS ESTUDIS EN NUTRICIÓ HUMANA",
+      "detail_json": "courses-detail/13_1367_13675104.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675104&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119644",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675105",
+      "course_code": "13_1367_13675105",
+      "course_name": "MICROCOMPONENTS DE LA DIETA",
+      "detail_json": "courses-detail/13_1367_13675105.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675105&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121606",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675201",
+      "course_code": "13_1367_13675201",
+      "course_name": "SEMINARIS DE RECERCA",
+      "detail_json": "courses-detail/13_1367_13675201.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675201&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119849",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675202",
+      "course_code": "13_1367_13675202",
+      "course_name": "TRACTAMENT INFORMÀTIC DE DADES EN ESTUDIS NUTRICIONALS",
+      "detail_json": "courses-detail/13_1367_13675202.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675202&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120039",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675203",
+      "course_code": "13_1367_13675203",
+      "course_name": "METODOLOGIA D'INVESTIGACIÓ BÀSICA",
+      "detail_json": "courses-detail/13_1367_13675203.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675203&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120100",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-08", "SDG-09"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675204",
+      "course_code": "13_1367_13675204",
+      "course_name": "CURS DE FORMACIÓ PER A L'EXPERIMENTACIÓ AMB ANIMALS",
+      "detail_json": "courses-detail/13_1367_13675204.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675204&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119850",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675205",
+      "course_code": "13_1367_13675205",
+      "course_name": "BIOINFORMÀTICA APLICADA A L'EPIGENÈTICA NUTRICIONAL",
+      "detail_json": "courses-detail/13_1367_13675205.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675205&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118118",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-09", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-09", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-09", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675207",
+      "course_code": "13_1367_13675207",
+      "course_name": "NUTRICIÓ I SALUT: INVESTIGACIÓ, DESENVOLUPAMENT I INNOVACIÓ APLICADA A LA CURA DE LA SALUT",
+      "detail_json": "courses-detail/13_1367_13675207.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675207&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121916",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675208",
+      "course_code": "13_1367_13675208",
+      "course_name": "ALIMENTS FUNCIONALS",
+      "detail_json": "courses-detail/13_1367_13675208.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675208&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121395",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675210",
+      "course_code": "13_1367_13675210",
+      "course_name": "QUIMIOINFORMÀTICA APLICADA A LA RECERCA EN NUTRICIÓ",
+      "detail_json": "courses-detail/13_1367_13675210.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675210&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121828",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675211",
+      "course_code": "13_1367_13675211",
+      "course_name": "INTERPRETACIÓ DELS RESULTATS NUTRICIONALS",
+      "detail_json": "courses-detail/13_1367_13675211.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675211&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_122176",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": ["SDG-03", "SDG-12"],
+          "sec:any": ["SDG-03", "SDG-12"],
+          "sec:all": ["SDG-03", "SDG-12"]
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-12"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675212",
+      "course_code": "13_1367_13675212",
+      "course_name": "CULTIUS CEL·LULARS COM A MODEL EXPERIMENTAL PER ESTUDIS NUTRICIONALS",
+      "detail_json": "courses-detail/13_1367_13675212.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675212&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120101",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675213",
+      "course_code": "13_1367_13675213",
+      "course_name": "POLIFENOLS I NUTRICIÓ",
+      "detail_json": "courses-detail/13_1367_13675213.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675213&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121732",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-15"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-15"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675214",
+      "course_code": "13_1367_13675214",
+      "course_name": "INVESTIGACIÓ NUTRICIONAL EN LA SALUT METABÒLICA",
+      "detail_json": "courses-detail/13_1367_13675214.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675214&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121337",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675215",
+      "course_code": "13_1367_13675215",
+      "course_name": "METABOLÒMICA I TRACTAMENT DE DADES",
+      "detail_json": "courses-detail/13_1367_13675215.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675215&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118472",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675216",
+      "course_code": "13_1367_13675216",
+      "course_name": "IMMUNONUTRICIÓ",
+      "detail_json": "courses-detail/13_1367_13675216.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675216&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_122426",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675217",
+      "course_code": "13_1367_13675217",
+      "course_name": "POLÍTICA DE LA NUTRICIÓ",
+      "detail_json": "courses-detail/13_1367_13675217.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675217&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120332",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-11", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-16"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-04", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-04", "SDG-11", "SDG-12", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675219",
+      "course_code": "13_1367_13675219",
+      "course_name": "NUTRIGENÒMICA I NUTRICIÓ PERSONALITZADA",
+      "detail_json": "courses-detail/13_1367_13675219.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675219&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120121",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675220",
+      "course_code": "13_1367_13675220",
+      "course_name": "DISSENY I FORMULACIÓ DE NOUS ALIMENTS",
+      "detail_json": "courses-detail/13_1367_13675220.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675220&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118438",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675221",
+      "course_code": "13_1367_13675221",
+      "course_name": "NUTRICIÓ I RISC CARDIOVASCULAR",
+      "detail_json": "courses-detail/13_1367_13675221.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675221&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121584",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675222",
+      "course_code": "13_1367_13675222",
+      "course_name": "NUTRICIÓ I CÀNCER",
+      "detail_json": "courses-detail/13_1367_13675222.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675222&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118867",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675223",
+      "course_code": "13_1367_13675223",
+      "course_name": "NUTRICIÓ, DIABETIS I ALTRES MALALTIES METABÒLIQUES",
+      "detail_json": "courses-detail/13_1367_13675223.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675223&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120333",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675224",
+      "course_code": "13_1367_13675224",
+      "course_name": "SUPORT NUTRICIONAL EN SITUACIONS ESPECIALS",
+      "detail_json": "courses-detail/13_1367_13675224.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675224&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119085",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675225",
+      "course_code": "13_1367_13675225",
+      "course_name": "INTOLERÀNCIES I AL·LÈRGIES ALIMENTÀRIES",
+      "detail_json": "courses-detail/13_1367_13675225.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675225&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120334",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-12"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-12"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675226",
+      "course_code": "13_1367_13675226",
+      "course_name": "NUTRICIÓ I CICLE VITAL",
+      "detail_json": "courses-detail/13_1367_13675226.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675226&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121096",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675227",
+      "course_code": "13_1367_13675227",
+      "course_name": "ASPECTES PSICOLÒGICS I ALTERACIONS DEL COMPORTAMENT ALIMENTARI",
+      "detail_json": "courses-detail/13_1367_13675227.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675227&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119291",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-10", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-10", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675228",
+      "course_code": "13_1367_13675228",
+      "course_name": "NUTRICIÓ I QUALITAT DE VIDA DEL PACIENT",
+      "detail_json": "courses-detail/13_1367_13675228.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675228&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119851",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675229",
+      "course_code": "13_1367_13675229",
+      "course_name": "INTERACCIONS FÀRMAC-NUTRIENT",
+      "detail_json": "courses-detail/13_1367_13675229.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675229&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119086",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-10", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675231",
+      "course_code": "13_1367_13675231",
+      "course_name": "NUTRICIÓ I OBESITAT",
+      "detail_json": "courses-detail/13_1367_13675231.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675231&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118161",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-02", "SDG-03"],
+          "sec:any": ["SDG-02", "SDG-03"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675233",
+      "course_code": "13_1367_13675233",
+      "course_name": "ASPECTES TECNOLÒGICS DELS COMPONENTS DELS ALIMENTS",
+      "detail_json": "courses-detail/13_1367_13675233.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675233&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119087",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675234",
+      "course_code": "13_1367_13675234",
+      "course_name": "LEGISLACIÓ ALIMENTÀRIA",
+      "detail_json": "courses-detail/13_1367_13675234.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675234&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118870",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675235",
+      "course_code": "13_1367_13675235",
+      "course_name": "COMPONENTS BIOACTIUS I NUTRACÈUTICS",
+      "detail_json": "courses-detail/13_1367_13675235.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675235&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119589",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675236",
+      "course_code": "13_1367_13675236",
+      "course_name": "SEGURETAT I EFICÀCIA DELS ALIMENTS",
+      "detail_json": "courses-detail/13_1367_13675236.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675236&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119106",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675237",
+      "course_code": "13_1367_13675237",
+      "course_name": "QUIMIOINFORMÀTICA APLICADA AL DISSENY D'ALIMENTS FUNCIONALS",
+      "detail_json": "courses-detail/13_1367_13675237.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675237&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119221",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675238",
+      "course_code": "13_1367_13675238",
+      "course_name": "GESTIÓ DE PROJECTES DE RECERCA, DESENVOLUPAMENT I INNOVACIÓ (R+D+I) EN LA INDÚSTRIA AGROALIMENTÀRIA",
+      "detail_json": "courses-detail/13_1367_13675238.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675238&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120410",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-10", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-09", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-09", "SDG-10", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675239",
+      "course_code": "13_1367_13675239",
+      "course_name": "EMPRESA ALIMENTÀRIA I MÀRQUETING",
+      "detail_json": "courses-detail/13_1367_13675239.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675239&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118226",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-08", "SDG-12"],
+          "sec:any": ["SDG-08", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-12"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-10", "SDG-12"],
+          "sec:any": ["SDG-10", "SDG-12"],
+          "sec:all": ["SDG-10", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675241",
+      "course_code": "13_1367_13675241",
+      "course_name": "ANÀLISI SENSORIAL DELS ALIMENTS",
+      "detail_json": "courses-detail/13_1367_13675241.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675241&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121784",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675243",
+      "course_code": "13_1367_13675243",
+      "course_name": "NUTRICIÓ I PATOLOGIES",
+      "detail_json": "courses-detail/13_1367_13675243.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675243&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121733",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675244",
+      "course_code": "13_1367_13675244",
+      "course_name": "FISIOLOGIA",
+      "detail_json": "courses-detail/13_1367_13675244.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675244&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119438",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675245",
+      "course_code": "13_1367_13675245",
+      "course_name": "DIETÈTICA I DIETOTERÀPIA",
+      "detail_json": "courses-detail/13_1367_13675245.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675245&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120697",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675246",
+      "course_code": "13_1367_13675246",
+      "course_name": "FONAMENTS D'IMMUNOLOGIA",
+      "detail_json": "courses-detail/13_1367_13675246.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675246&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118410",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675247",
+      "course_code": "13_1367_13675247",
+      "course_name": "ESTADÍSTICA APLICADA A LA NUTRICIÓ",
+      "detail_json": "courses-detail/13_1367_13675247.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675247&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120784",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675248",
+      "course_code": "13_1367_13675248",
+      "course_name": "GENÈTICA MOLECULAR",
+      "detail_json": "courses-detail/13_1367_13675248.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675248&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120282",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-02",
+          "sec:any": "SDG-02",
+          "sec:all": "SDG-02"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675249",
+      "course_code": "13_1367_13675249",
+      "course_name": "ALIMENTS",
+      "detail_json": "courses-detail/13_1367_13675249.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675249&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_120122",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675250",
+      "course_code": "13_1367_13675250",
+      "course_name": "PRÀCTIQUES DE LABORATORI DE BIOQUÍMICA DE LA NUTRICIÓ",
+      "detail_json": "courses-detail/13_1367_13675250.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675250&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119891",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675251",
+      "course_code": "13_1367_13675251",
+      "course_name": "SENYALITZACIÓ CEL·LULAR",
+      "detail_json": "courses-detail/13_1367_13675251.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675251&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_118803",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675252",
+      "course_code": "13_1367_13675252",
+      "course_name": "REGULACIÓ DEL METABOLISME",
+      "detail_json": "courses-detail/13_1367_13675252.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675252&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_121721",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1367_13675301",
+      "course_code": "13_1367_13675301",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/13_1367_13675301.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "18",
+      "course_period": "Anual",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1367&assignatura=13675301&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3687_119107",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-09", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-09", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-04", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-04", "SDG-09", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

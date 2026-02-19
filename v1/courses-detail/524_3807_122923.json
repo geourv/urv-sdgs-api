@@ -1,0 +1,3427 @@
+{
+  "document_number": "524_3807_122923",
+  "course_code": "524_3807_122923",
+  "course_name": "BASES DE COMUNICACIÓ I ÈTICA",
+  "detail_json": "courses-detail/524_3807_122923.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 88,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 62,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 88,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 62,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 4
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "representation",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "representation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "human",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "ethics",
+            "n_hits": 38
+          },
+          {
+            "feature": "medical",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 2
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "representation",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 6
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ethics",
+            "n_hits": 44
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "representation",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "ethics",
+            "n_hits": 44
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "ethics",
+            "n_hits": 38
+          },
+          {
+            "feature": "medical",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 2
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "representation",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 6
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ethics",
+            "n_hits": 44
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "representation",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "ethics",
+            "n_hits": 44
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "health care",
+            "n_hits": 10
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "care",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "essential",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "patient",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "ethics",
+            "n_hits": 38
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "ethics",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ethics",
+            "n_hits": 44
+          },
+          {
+            "feature": "medical",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "patient",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medical",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "class",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "dignity",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "dignity",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "class",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "abortion",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "gender",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "ethics",
+            "n_hits": 114,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "effective",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "representation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dignity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 40,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "care",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "essential",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dignity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ethics",
+            "n_hits": 132,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 96,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 62,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 40,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human dignity",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abortion",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "care",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "essential",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary health care",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "effective",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "empathy",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health resources",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical students",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "representation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dignity",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 96,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 62,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

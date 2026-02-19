@@ -1,0 +1,1827 @@
+{
+  "document_number": "19_1791_17914126",
+  "course_code": "19_1791_17914126",
+  "course_name": "ECONOMIA I GESTIÓ D'EMPRESES",
+  "detail_json": "courses-detail/19_1791_17914126.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:references": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 38,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 38,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "corporate",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "social",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "social",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:references": [
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy",
+            "n_hits": 8
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy",
+            "n_hits": 8
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy",
+            "n_hits": 8
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "company",
+            "n_hits": 12
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "company",
+            "n_hits": 6
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "company",
+            "n_hits": 22
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "economics",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "company",
+            "n_hits": 22
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "mitigation",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "business",
+            "n_hits": 6
+          },
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "mitigation",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "company",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mitigation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impacts",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mitigation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "company",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

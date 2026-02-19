@@ -1,0 +1,1380 @@
+{
+  "document_number": "16_1622_16224216",
+  "course_code": "16_1622_16224216",
+  "course_name": "ECONOMIA DEL TRANSPORT",
+  "detail_json": "courses-detail/16_1622_16224216.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 44,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 44,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "transport",
+            "n_hits": 6
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 4
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "transport",
+            "n_hits": 6
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 4
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "transport",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "transport",
+            "n_hits": 12
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "transport",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic evaluation",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological innovations",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban transport",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "policy",
+            "n_hits": 6
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic evaluation",
+            "n_hits": 2
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological innovations",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban transport",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "transport",
+            "n_hits": 8
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "transport",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "transport",
+            "n_hits": 20
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "transport",
+            "n_hits": 20
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "transport",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic evaluation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technological innovations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban transport",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economics",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic evaluation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technological innovations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban transport",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "document_number": "22_2220_22204004",
+  "course_code": "22_2220_22204004",
+  "course_name": "GEOMETRIA DESCRIPTIVA II",
+  "detail_json": "courses-detail/22_2220_22204004.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "environment",
+            "n_hits": 3
+          },
+          {
+            "feature": "organization",
+            "n_hits": 3
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "university",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 3
+          },
+          {
+            "feature": "organization",
+            "n_hits": 3
+          },
+          {
+            "feature": "university",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "environment",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "environment",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "working environment",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "working environment",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "working environment",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "environment",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "working environment",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "university",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "working environment",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

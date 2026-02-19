@@ -1,0 +1,3188 @@
+{
+  "document_number": "527_3745_120815",
+  "course_code": "527_3745_120815",
+  "course_name": "REPTES BIOMÈDICS I CIÈNCIA DE DADES",
+  "detail_json": "courses-detail/527_3745_120815.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 86,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 86,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economic development",
+            "n_hits": 2
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "healthcare",
+            "n_hits": 16
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "healthcare",
+            "n_hits": 16
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 2
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "generalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "implementation",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "sharing",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "generalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "implementation",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "sharing",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "generalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "implementation",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "sharing",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 40
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "global health",
+            "n_hits": 6
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health information",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "healthcare",
+            "n_hits": 32
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 52
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 36
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 22
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 10
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "global health",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 6
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health information",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "quality",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "biomedical",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 40
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "global health",
+            "n_hits": 6
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health information",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "healthcare",
+            "n_hits": 32
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 52
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 36
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 22
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 10
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "global health",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 6
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health information",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "quality",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "biomedical",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "healthcare",
+            "n_hits": 32
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "healthcare",
+            "n_hits": 32
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 36
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 18
+          },
+          {
+            "feature": "global health",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          },
+          {
+            "feature": "health information",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "who",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "un sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "healthcare",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 2
+          },
+          {
+            "feature": "workplaces",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 44
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 18
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 18
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 10
+          },
+          {
+            "feature": "global health",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health information",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 4
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "who",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 2
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "un sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "workplaces",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 2
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 10
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 2
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "biomedical",
+            "n_hits": 10
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "quality",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "quality",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 124,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global health",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health information",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "generalities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "implementation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sharing",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "un sustainable development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "healthcare",
+            "n_hits": 128,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 56,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "workplaces",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 176,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 140,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 80,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global health",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mortality",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health information",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "morbidity and mortality",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical care",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human disease",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international classification of diseases",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical terminology",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "generalities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "implementation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sharing",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "un sustainable development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "workplaces",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "biomedical",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

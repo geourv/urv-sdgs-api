@@ -1,0 +1,5494 @@
+{
+  "centre": {
+    "code": "522",
+    "name": "Facultat de Lletres"
+  },
+  "programme": {
+    "code": "3761",
+    "name": "Recerca Avançada en Estudis Humanístics (2019)\n\t\t\t\t\t\t\t            \t\t\n\t\t\t\t\t\t\t            \t\t  (Presencial)"
+  },
+  "n_courses": 14,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 48
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 54,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 38,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 88,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 86,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 84,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 78,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 72,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 62,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 68,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 64,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 38,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 206,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 178,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 178,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 138,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 120,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 104,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 206,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 178,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 178,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 138,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 120,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "war",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "student",
+            "n_hits": 4
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "scholarships",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "wars",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "peace",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "war",
+            "n_hits": 2
+          },
+          {
+            "feature": "warfare",
+            "n_hits": 2
+          },
+          {
+            "feature": "warrior",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "war",
+            "n_hits": 10
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 4
+          },
+          {
+            "feature": "student",
+            "n_hits": 4
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "peace",
+            "n_hits": 2
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2
+          },
+          {
+            "feature": "scholarships",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "warfare",
+            "n_hits": 2
+          },
+          {
+            "feature": "warrior",
+            "n_hits": 2
+          },
+          {
+            "feature": "wars",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "war",
+            "n_hits": 10
+          },
+          {
+            "feature": "peace",
+            "n_hits": 6
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "war",
+            "n_hits": 6
+          },
+          {
+            "feature": "peace",
+            "n_hits": 4
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "warfare",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "war",
+            "n_hits": 16
+          },
+          {
+            "feature": "peace",
+            "n_hits": 10
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "warfare",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "war",
+            "n_hits": 16
+          },
+          {
+            "feature": "peace",
+            "n_hits": 10
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "school",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "work",
+            "n_hits": 14
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 20
+          },
+          {
+            "feature": "school",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "school",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 20
+          },
+          {
+            "feature": "research",
+            "n_hits": 12
+          },
+          {
+            "feature": "school",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "research",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 16
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 8
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "ethical values",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "humanities",
+            "n_hits": 32
+          },
+          {
+            "feature": "diplomacy",
+            "n_hits": 24
+          },
+          {
+            "feature": "university",
+            "n_hits": 22
+          },
+          {
+            "feature": "development",
+            "n_hits": 16
+          },
+          {
+            "feature": "europe",
+            "n_hits": 16
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 10
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "death",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "peace",
+            "n_hits": 6
+          },
+          {
+            "feature": "policy",
+            "n_hits": 6
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "universities",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "consequences of war",
+            "n_hits": 2
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2
+          },
+          {
+            "feature": "exemption",
+            "n_hits": 2
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "travel",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "university",
+            "n_hits": 34
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 30
+          },
+          {
+            "feature": "europe",
+            "n_hits": 16
+          },
+          {
+            "feature": "diplomacy",
+            "n_hits": 10
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "language",
+            "n_hits": 8
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "civil war",
+            "n_hits": 4
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4
+          },
+          {
+            "feature": "peace",
+            "n_hits": 4
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "arms",
+            "n_hits": 2
+          },
+          {
+            "feature": "digital libraries",
+            "n_hits": 2
+          },
+          {
+            "feature": "district",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "geopolitics",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "language policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "libraries",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "travel",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "humanities",
+            "n_hits": 72
+          },
+          {
+            "feature": "university",
+            "n_hits": 56
+          },
+          {
+            "feature": "diplomacy",
+            "n_hits": 34
+          },
+          {
+            "feature": "europe",
+            "n_hits": 32
+          },
+          {
+            "feature": "work",
+            "n_hits": 30
+          },
+          {
+            "feature": "development",
+            "n_hits": 24
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "society",
+            "n_hits": 14
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14
+          },
+          {
+            "feature": "language",
+            "n_hits": 12
+          },
+          {
+            "feature": "training",
+            "n_hits": 12
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "peace",
+            "n_hits": 10
+          },
+          {
+            "feature": "policy",
+            "n_hits": 10
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 8
+          },
+          {
+            "feature": "death",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 6
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "civil war",
+            "n_hits": 4
+          },
+          {
+            "feature": "ethical values",
+            "n_hits": 4
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 4
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 4
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4
+          },
+          {
+            "feature": "travel",
+            "n_hits": 4
+          },
+          {
+            "feature": "universities",
+            "n_hits": 4
+          },
+          {
+            "feature": "who",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "arms",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "consequences of war",
+            "n_hits": 2
+          },
+          {
+            "feature": "digital libraries",
+            "n_hits": 2
+          },
+          {
+            "feature": "district",
+            "n_hits": 2
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "exemption",
+            "n_hits": 2
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2
+          },
+          {
+            "feature": "geopolitics",
+            "n_hits": 2
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2
+          },
+          {
+            "feature": "language policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "libraries",
+            "n_hits": 2
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "humanities",
+            "n_hits": 72
+          },
+          {
+            "feature": "work",
+            "n_hits": 30
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "society",
+            "n_hits": 14
+          },
+          {
+            "feature": "language",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "research",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "research",
+            "n_hits": 28
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "production",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "cities",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "peace",
+            "n_hits": 2
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "scholarships",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "age",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "class",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "peace",
+            "n_hits": 4
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4
+          },
+          {
+            "feature": "arms",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "research",
+            "n_hits": 50
+          },
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "culture",
+            "n_hits": 24
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "age",
+            "n_hits": 8
+          },
+          {
+            "feature": "religion",
+            "n_hits": 8
+          },
+          {
+            "feature": "class",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "peace",
+            "n_hits": 6
+          },
+          {
+            "feature": "production",
+            "n_hits": 6
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "cities",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "arms",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "scholarships",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "research",
+            "n_hits": 50
+          },
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "culture",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "religion",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "peace",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "peace",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "peace",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "peace",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 42,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical values",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "research",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diplomacy",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "war",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "peace",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cities",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scholarships",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consequences of war",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exemption",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "travel",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wars",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "work",
+            "n_hits": 46,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "peace",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diplomacy",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "war",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "arms",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "warfare",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil war",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "digital libraries",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "district",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "geopolitics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "libraries",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "travel",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "warrior",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 88,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 64,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 62,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diplomacy",
+            "n_hits": 34,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "peace",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "war",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "postgraduate",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cholera",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cities",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic resources",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "arms",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil war",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical values",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scholarships",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "travel",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "warfare",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consequences of war",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "digital libraries",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "district",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exemption",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "geopolitics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "libraries",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "r & d",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "warrior",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wars",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 88,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanities",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 62,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "12_1287_12875102",
+      "course_code": "12_1287_12875102",
+      "course_name": "HUMANITATS DIGITALS I CIÈNCIES HUMANÍSTIQUES",
+      "detail_json": "courses-detail/12_1287_12875102.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875102&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_118731",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-03",
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-11", "SDG-15"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875103",
+      "course_code": "12_1287_12875103",
+      "course_name": "GESTIÓ, VISIBILITAT I AVALUACIÓ DE LA RECERCA",
+      "detail_json": "courses-detail/12_1287_12875103.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875103&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_118155",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-09"],
+          "sec:all": ["SDG-01", "SDG-03", "SDG-04", "SDG-09"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-01", "SDG-03"],
+          "sec:any": ["SDG-01", "SDG-03"],
+          "sec:all": ["SDG-01", "SDG-03"]
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-12", "SDG-16"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-12", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875202",
+      "course_code": "12_1287_12875202",
+      "course_name": "DEMOCRÀCIES, DICTADURES, FEIXISMES I POPULISMES A EUROPA I AMÈRICA AL SEGLE XX",
+      "detail_json": "courses-detail/12_1287_12875202.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875202&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_122285",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-06", "SDG-16"],
+          "sec:any": ["SDG-06", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-01", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-01", "SDG-06", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875203",
+      "course_code": "12_1287_12875203",
+      "course_name": "GUERRA I DIPLOMÀCIA",
+      "detail_json": "courses-detail/12_1287_12875203.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875203&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_121727",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-02", "SDG-03", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-13",
+          "sec:any": "SDG-13",
+          "sec:all": "SDG-13"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-11", "SDG-16", "SDG-17"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-06", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-09", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-16",
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-09", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875204",
+      "course_code": "12_1287_12875204",
+      "course_name": "INTERCANVIS CULTURALS I INFLUÈNCIES ARTÍSTIQUES",
+      "detail_json": "courses-detail/12_1287_12875204.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875204&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_120393",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-10",
+          "sec:any": "SDG-10",
+          "sec:all": "SDG-10"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-09", "SDG-10"],
+          "sec:all": ["SDG-09", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875206",
+      "course_code": "12_1287_12875206",
+      "course_name": "USOS I FUNCIONS DE LA IMATGE",
+      "detail_json": "courses-detail/12_1287_12875206.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875206&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_118468",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-10"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875207",
+      "course_code": "12_1287_12875207",
+      "course_name": "CORRENTS TEÒRICS I MÈTODES DE L'ANÀLISI LITERÀRIA",
+      "detail_json": "courses-detail/12_1287_12875207.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875207&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_118221",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:references": "SDG-05",
+          "sec:any": "SDG-05",
+          "sec:all": "SDG-05"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:references": "SDG-05",
+          "sec:any": "SDG-05",
+          "sec:all": "SDG-05"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-05", "SDG-09", "SDG-11", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-05", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-05", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-05", "SDG-10"],
+          "sec:any": ["SDG-05", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-05", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-05", "SDG-10", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875208",
+      "course_code": "12_1287_12875208",
+      "course_name": "L'ESTUDI DEL TEXT: DE LA CREACIÓ A L'EDICIÓ",
+      "detail_json": "courses-detail/12_1287_12875208.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875208&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_120756",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-12",
+          "sec:references": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-12",
+          "sec:references": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875211",
+      "course_code": "12_1287_12875211",
+      "course_name": "MÈTODES D'INVESTIGACIÓ EN LINGÜÍSTICA APLICADA",
+      "detail_json": "courses-detail/12_1287_12875211.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875211&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_120993",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-04", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-09",
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875214",
+      "course_code": "12_1287_12875214",
+      "course_name": "CORRENTS FILOSÒFICS CONTEMPORANIS",
+      "detail_json": "courses-detail/12_1287_12875214.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875214&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_118924",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-04",
+          "sec:references": ["SDG-01", "SDG-08"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-04",
+          "sec:references": ["SDG-01", "SDG-08"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875222",
+      "course_code": "12_1287_12875222",
+      "course_name": "ARQUEOLOGIA DELS RITUALS I DEL MÓN FUNERARI",
+      "detail_json": "courses-detail/12_1287_12875222.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875222&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_121716",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-10"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875227",
+      "course_code": "12_1287_12875227",
+      "course_name": "ART SAGRAT I PROFÀ A L'EDAT MITJANA",
+      "detail_json": "courses-detail/12_1287_12875227.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875227&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_120994",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875301",
+      "course_code": "12_1287_12875301",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/12_1287_12875301.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "12",
+      "course_period": "Anual",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875301&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_119395",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": ["SDG-04", "SDG-08"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-08"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1287_12875401",
+      "course_code": "12_1287_12875401",
+      "course_name": "PRÀCTIQUES EXTERNES",
+      "detail_json": "courses-detail/12_1287_12875401.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1287&assignatura=12875401&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "522_3761_118547",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-09",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

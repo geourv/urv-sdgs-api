@@ -1,0 +1,2976 @@
+{
+  "document_number": "12_1289_12895107v",
+  "course_code": "12_1289_12895107v",
+  "course_name": "SISTEMES MÈDICS",
+  "detail_json": "courses-detail/12_1289_12895107v.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 76,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 76,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "medicine",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medicine",
+            "n_hits": 32
+          },
+          {
+            "feature": "aids",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevent",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "racism",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medicine",
+            "n_hits": 46
+          },
+          {
+            "feature": "aids",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevent",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          },
+          {
+            "feature": "racism",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:references": [
+          {
+            "feature": "medicine",
+            "n_hits": 70
+          },
+          {
+            "feature": "medical",
+            "n_hits": 52
+          },
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "aids",
+            "n_hits": 14
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 6
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medicine",
+            "n_hits": 70
+          },
+          {
+            "feature": "medical",
+            "n_hits": 52
+          },
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "aids",
+            "n_hits": 14
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 6
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medicine",
+            "n_hits": 70
+          },
+          {
+            "feature": "medical",
+            "n_hits": 52
+          },
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "aids",
+            "n_hits": 14
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 6
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:references": [
+          {
+            "feature": "medicine",
+            "n_hits": 70
+          },
+          {
+            "feature": "medical",
+            "n_hits": 52
+          },
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "aids",
+            "n_hits": 14
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 6
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medicine",
+            "n_hits": 70
+          },
+          {
+            "feature": "medical",
+            "n_hits": 52
+          },
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "aids",
+            "n_hits": 14
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 6
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medicine",
+            "n_hits": 70
+          },
+          {
+            "feature": "medical",
+            "n_hits": 52
+          },
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "aids",
+            "n_hits": 14
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 6
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 4
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "illness",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 18
+          },
+          {
+            "feature": "global health",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "medical",
+            "n_hits": 28
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "integrative medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medical",
+            "n_hits": 48
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 36
+          },
+          {
+            "feature": "health",
+            "n_hits": 26
+          },
+          {
+            "feature": "women",
+            "n_hits": 12
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "aids",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 2
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "political economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "racism",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medical",
+            "n_hits": 84
+          },
+          {
+            "feature": "health",
+            "n_hits": 50
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 50
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 16
+          },
+          {
+            "feature": "women",
+            "n_hits": 12
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "aids",
+            "n_hits": 8
+          },
+          {
+            "feature": "global health",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "health access",
+            "n_hits": 4
+          },
+          {
+            "feature": "integrative medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 2
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "political economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 2
+          },
+          {
+            "feature": "racism",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health",
+            "n_hits": 2
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medical",
+            "n_hits": 84
+          },
+          {
+            "feature": "health",
+            "n_hits": 50
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "africa",
+            "n_hits": 2
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4
+          },
+          {
+            "feature": "africa",
+            "n_hits": 2
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:references": [
+          {
+            "feature": "racism",
+            "n_hits": 6
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 4
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "state",
+            "n_hits": 2
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "racism",
+            "n_hits": 6
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 4
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "state",
+            "n_hits": 2
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "racism",
+            "n_hits": 6
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 4
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 2
+          },
+          {
+            "feature": "state",
+            "n_hits": 2
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global health",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "medical",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integrative medicine",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medicine",
+            "n_hits": 210,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 156,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 94,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 48,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health access",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "racism",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "illness",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "africa",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "city",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "political economy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevent",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "state",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medicine",
+            "n_hits": 238,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 198,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 130,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 48,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "malaria",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health systems",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health access",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care system",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "primary care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "traditional medicine",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "racism",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global health",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health organization",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "emotion",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "illness",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world health",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integrative medicine",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "africa",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "city",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "political economy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevent",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "state",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medical",
+            "n_hits": 198,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 130,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

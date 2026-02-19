@@ -1,0 +1,600 @@
+{
+  "document_number": "18_1861_18615205v",
+  "course_code": "18_1861_18615205v",
+  "course_name": "ÈTICA DELS CUIDATGES",
+  "detail_json": "courses-detail/18_1861_18615205v.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "feature": "health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health care",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health care",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "ethics",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ethics",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "ethics",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

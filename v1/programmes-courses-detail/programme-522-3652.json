@@ -1,0 +1,7231 @@
+{
+  "centre": {
+    "code": "522",
+    "name": "Facultat de Lletres"
+  },
+  "programme": {
+    "code": "3652",
+    "name": "Arqueologia Clàssica Aplicada. Recerca i Transferència (2022)"
+  },
+  "n_courses": 21,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 126
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 204
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 168
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 126
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 204
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 168
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 126
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 240
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 240
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 60
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 306,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 176,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 150,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 142,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 124,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 106,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 38,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 204,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 150,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 142,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 84,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 68,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 54,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 108,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 72,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 54,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 454,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 380,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 360,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 304,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 272,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 194,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 166,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 126,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 78,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 64,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 454,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 380,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 360,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 304,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 272,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 194,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 166,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 126,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 78,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 150,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 150,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 150,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 38
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 20
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "public space",
+            "n_hits": 12
+          },
+          {
+            "feature": "diet",
+            "n_hits": 8
+          },
+          {
+            "feature": "urbanism",
+            "n_hits": 8
+          },
+          {
+            "feature": "cities",
+            "n_hits": 4
+          },
+          {
+            "feature": "city",
+            "n_hits": 4
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "mountain",
+            "n_hits": 2
+          },
+          {
+            "feature": "power",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "public space",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 20
+          },
+          {
+            "feature": "public space",
+            "n_hits": 14
+          },
+          {
+            "feature": "diet",
+            "n_hits": 8
+          },
+          {
+            "feature": "urbanism",
+            "n_hits": 8
+          },
+          {
+            "feature": "city",
+            "n_hits": 6
+          },
+          {
+            "feature": "cities",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          },
+          {
+            "feature": "forest",
+            "n_hits": 4
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "mountain",
+            "n_hits": 2
+          },
+          {
+            "feature": "power",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "public space",
+            "n_hits": 20
+          },
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          },
+          {
+            "feature": "space",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ph",
+            "n_hits": 2
+          },
+          {
+            "feature": "public space",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "public space",
+            "n_hits": 22
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "city",
+            "n_hits": 4
+          },
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ph",
+            "n_hits": 2
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          },
+          {
+            "feature": "space",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "public space",
+            "n_hits": 22
+          },
+          {
+            "feature": "city",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "town",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economic development",
+            "n_hits": 4
+          },
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "city",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "town",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 84
+          },
+          {
+            "feature": "gender",
+            "n_hits": 36
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 14
+          },
+          {
+            "feature": "training",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economic productivity",
+            "n_hits": 12
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 84
+          },
+          {
+            "feature": "gender",
+            "n_hits": 36
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 14
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "training",
+            "n_hits": 8
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 84
+          },
+          {
+            "feature": "gender",
+            "n_hits": 36
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "training",
+            "n_hits": 8
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economic productivity",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 86
+          },
+          {
+            "feature": "gender",
+            "n_hits": 36
+          },
+          {
+            "feature": "work",
+            "n_hits": 24
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 12
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "training",
+            "n_hits": 8
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 86
+          },
+          {
+            "feature": "work",
+            "n_hits": 24
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 84
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 10
+          },
+          {
+            "feature": "training",
+            "n_hits": 8
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economic productivity",
+            "n_hits": 12
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 84
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 12
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 10
+          },
+          {
+            "feature": "training",
+            "n_hits": 8
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 82
+          },
+          {
+            "feature": "work",
+            "n_hits": 24
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 20
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 18
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "building",
+            "n_hits": 12
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 10
+          },
+          {
+            "feature": "training",
+            "n_hits": 10
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "landscape",
+            "n_hits": 32
+          },
+          {
+            "feature": "city",
+            "n_hits": 24
+          },
+          {
+            "feature": "cities",
+            "n_hits": 16
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 16
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "activities",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 10
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 8
+          },
+          {
+            "feature": "diet",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "building",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "domestication",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 4
+          },
+          {
+            "feature": "rural",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "who",
+            "n_hits": 4
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "densities",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "natural resource",
+            "n_hits": 2
+          },
+          {
+            "feature": "natural resource management",
+            "n_hits": 2
+          },
+          {
+            "feature": "new cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "resource management",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "well being",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "landscape",
+            "n_hits": 22
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 18
+          },
+          {
+            "feature": "university",
+            "n_hits": 14
+          },
+          {
+            "feature": "urban",
+            "n_hits": 12
+          },
+          {
+            "feature": "death",
+            "n_hits": 8
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 4
+          },
+          {
+            "feature": "city",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "indigenous",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "domestication",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest monitoring",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "millennium",
+            "n_hits": 2
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "river",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 92
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 58
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 44
+          },
+          {
+            "feature": "work",
+            "n_hits": 40
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 28
+          },
+          {
+            "feature": "city",
+            "n_hits": 28
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 28
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 26
+          },
+          {
+            "feature": "urban",
+            "n_hits": 22
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 20
+          },
+          {
+            "feature": "society",
+            "n_hits": 20
+          },
+          {
+            "feature": "building",
+            "n_hits": 18
+          },
+          {
+            "feature": "cities",
+            "n_hits": 18
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18
+          },
+          {
+            "feature": "activities",
+            "n_hits": 14
+          },
+          {
+            "feature": "environment",
+            "n_hits": 14
+          },
+          {
+            "feature": "training",
+            "n_hits": 14
+          },
+          {
+            "feature": "university",
+            "n_hits": 14
+          },
+          {
+            "feature": "development",
+            "n_hits": 12
+          },
+          {
+            "feature": "death",
+            "n_hits": 10
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 10
+          },
+          {
+            "feature": "population",
+            "n_hits": 10
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 8
+          },
+          {
+            "feature": "diet",
+            "n_hits": 8
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "domestication",
+            "n_hits": 6
+          },
+          {
+            "feature": "europe",
+            "n_hits": 6
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 6
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "rural",
+            "n_hits": 6
+          },
+          {
+            "feature": "technology",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 4
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "forest",
+            "n_hits": 4
+          },
+          {
+            "feature": "indigenous",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "who",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "densities",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest monitoring",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "millennium",
+            "n_hits": 2
+          },
+          {
+            "feature": "natural resource",
+            "n_hits": 2
+          },
+          {
+            "feature": "natural resource management",
+            "n_hits": 2
+          },
+          {
+            "feature": "new cities",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "resource management",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "river",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "well being",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "landscape",
+            "n_hits": 58
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 44
+          },
+          {
+            "feature": "work",
+            "n_hits": 40
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 28
+          },
+          {
+            "feature": "building",
+            "n_hits": 18
+          },
+          {
+            "feature": "environment",
+            "n_hits": 14
+          },
+          {
+            "feature": "development",
+            "n_hits": 12
+          },
+          {
+            "feature": "population",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "research",
+            "n_hits": 38
+          },
+          {
+            "feature": "gender",
+            "n_hits": 32
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "research",
+            "n_hits": 28
+          },
+          {
+            "feature": "cities",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban",
+            "n_hits": 16
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 8
+          },
+          {
+            "feature": "production",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 6
+          },
+          {
+            "feature": "class",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "plants",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "cultural heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2
+          },
+          {
+            "feature": "roads",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "well being",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 24
+          },
+          {
+            "feature": "indigenous",
+            "n_hits": 12
+          },
+          {
+            "feature": "age",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban",
+            "n_hits": 8
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "cities",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          },
+          {
+            "feature": "wood",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "research",
+            "n_hits": 68
+          },
+          {
+            "feature": "society",
+            "n_hits": 54
+          },
+          {
+            "feature": "gender",
+            "n_hits": 36
+          },
+          {
+            "feature": "work",
+            "n_hits": 26
+          },
+          {
+            "feature": "environment",
+            "n_hits": 24
+          },
+          {
+            "feature": "urban",
+            "n_hits": 24
+          },
+          {
+            "feature": "cities",
+            "n_hits": 20
+          },
+          {
+            "feature": "culture",
+            "n_hits": 20
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 18
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 16
+          },
+          {
+            "feature": "indigenous",
+            "n_hits": 12
+          },
+          {
+            "feature": "resources",
+            "n_hits": 10
+          },
+          {
+            "feature": "age",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "population",
+            "n_hits": 8
+          },
+          {
+            "feature": "production",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 6
+          },
+          {
+            "feature": "plants",
+            "n_hits": 6
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4
+          },
+          {
+            "feature": "class",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "forest",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "rural",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "cultural heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          },
+          {
+            "feature": "roads",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "well being",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          },
+          {
+            "feature": "wood",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "research",
+            "n_hits": 68
+          },
+          {
+            "feature": "work",
+            "n_hits": 26
+          },
+          {
+            "feature": "environment",
+            "n_hits": 24
+          },
+          {
+            "feature": "culture",
+            "n_hits": 20
+          },
+          {
+            "feature": "population",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 8
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "sustainability",
+            "n_hits": 8
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 6
+          },
+          {
+            "feature": "city",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 4
+          },
+          {
+            "feature": "museum",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic discrimination",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "settlement",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban life",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human exploitation",
+            "n_hits": 2
+          },
+          {
+            "feature": "indigenous population",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 14
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 8
+          },
+          {
+            "feature": "city",
+            "n_hits": 6
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 4
+          },
+          {
+            "feature": "museum",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic discrimination",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "human exploitation",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "indigenous population",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "settlement",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban life",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 372,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 138,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "society",
+            "n_hits": 56,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 48,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cities",
+            "n_hits": 40,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "city",
+            "n_hits": 38,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public space",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diet",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urbanism",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rural",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "well being",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestication",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "museum",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "plants",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cultural heritage",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "densities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic discrimination",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mountain",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "natural resource",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "natural resource management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "new cities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "power",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resource management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "roads",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "settlement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "space",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban life",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 22,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "indigenous",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "city",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cities",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "land",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public space",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rural",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestication",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest monitoring",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human exploitation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "indigenous population",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "millennium",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ph",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "river",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "town",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wood",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 386,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 144,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 102,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 88,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 58,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 54,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic productivity",
+            "n_hits": 48,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cities",
+            "n_hits": 46,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "city",
+            "n_hits": 46,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 44,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public space",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 26,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "archaeological heritage",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic development",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diet",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "indigenous",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rural",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversification",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic diversification",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructure",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urbanism",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizen participation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coastal",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestication",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "plants",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urbanisation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "land",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "museum",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "religion",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "well being",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "christianity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cultural heritage",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "densities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic discrimination",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "footprints",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest monitoring",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human exploitation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "indigenous population",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infrastructures",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "millennium",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mountain",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "natural resource",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "natural resource management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "new cities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ph",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "power",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resource management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "river",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "roads",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "settlement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "space",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "town",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban life",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wood",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 102,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 58,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 44,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "buildings",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "feature": "economic productivity",
+            "n_hits": 48,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economic productivity",
+            "n_hits": 48,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economic productivity",
+            "n_hits": 48,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    }
+  },
+  "courses": [
+    {
+      "document_number": "12_1265_12304111s",
+      "course_code": "12_1265_12304111s",
+      "course_name": "ARQUEOLOGIA DE L'ARQUITECTURA",
+      "detail_json": "courses-detail/12_1265_12304111s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12304111s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_122420",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-09", "SDG-11"],
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-09", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:references": "SDG-01",
+          "sec:any": "SDG-01",
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-09", "SDG-11"],
+          "sec:references": ["SDG-01", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-09", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12304210s",
+      "course_code": "12_1265_12304210s",
+      "course_name": "EXCAVACIÓ I REGISTRE ARQUEOLÒGIC",
+      "detail_json": "courses-detail/12_1265_12304210s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12304210s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_118111",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-11"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10", "SDG-15"]
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655101s",
+      "course_code": "12_1265_12655101s",
+      "course_name": "ARQUEOLOGIA DE L'ESCRIPTURA EN ÈPOCA CLÀSSICA",
+      "detail_json": "courses-detail/12_1265_12655101s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655101s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_118501",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-09", "SDG-12"],
+          "sec:any": ["SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655102s",
+      "course_code": "12_1265_12655102s",
+      "course_name": "ARQUEOLOGIA DELS RITUALS I DEL MÓN FUNERARI",
+      "detail_json": "courses-detail/12_1265_12655102s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655102s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_120024",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655103s",
+      "course_code": "12_1265_12655103s",
+      "course_name": "ESTUDIS AVANÇATS EN CULTURA IBÈRICA I COLONITZACIONS",
+      "detail_json": "courses-detail/12_1265_12655103s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655103s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_119285",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-17"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-11", "SDG-15"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-03", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:references": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-17"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-11", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655104s",
+      "course_code": "12_1265_12655104s",
+      "course_name": "RECERCA APLICADA EN L'ANTIGUITAT TARDANA",
+      "detail_json": "courses-detail/12_1265_12655104s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655104s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_118985",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-08", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-17"],
+          "sec:references": ["SDG-11", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-06", "SDG-07", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": ["SDG-09", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-08", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-06", "SDG-07", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655105s",
+      "course_code": "12_1265_12655105s",
+      "course_name": "RECERCA EN ARQUEOLOGIA ROMANA. ESTUDI DE PROJECTES",
+      "detail_json": "courses-detail/12_1265_12655105s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655105s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_118219",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655106s",
+      "course_code": "12_1265_12655106s",
+      "course_name": "TRANSFERÈNCIA EN ARQUEOLOGIA, PATRIMONI I RECURSOS CULTURALS",
+      "detail_json": "courses-detail/12_1265_12655106s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655106s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_122281",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-01", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-11",
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655107s",
+      "course_code": "12_1265_12655107s",
+      "course_name": "ARQUEOLOGIA DEL TERRITORI. MÈTODES I TÈCNIQUES",
+      "detail_json": "courses-detail/12_1265_12655107s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655107s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_119449",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-15",
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-06", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-05", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-05", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-05", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-09", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-05", "SDG-06", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-11"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655108s",
+      "course_code": "12_1265_12655108s",
+      "course_name": "INTERPRETACIÓ DE LES PRODUCCIONS ARTÍSTIQUES",
+      "detail_json": "courses-detail/12_1265_12655108s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655108s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_122421",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-08", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-12",
+          "sec:any": ["SDG-04", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-05", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655109s",
+      "course_code": "12_1265_12655109s",
+      "course_name": "RECERCA APLICADA EN ARQUITECTURA ANTIGA",
+      "detail_json": "courses-detail/12_1265_12655109s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655109s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_120948",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:course_info": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-09"],
+          "sec:course_info": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-09"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-09", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-09", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655201s",
+      "course_code": "12_1265_12655201s",
+      "course_name": "ANÀLISI TÈCNICA I RESTITUCIÓ 3D DE L'ARQUITECTURA",
+      "detail_json": "courses-detail/12_1265_12655201s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655201s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_123101",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-09", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655202s",
+      "course_code": "12_1265_12655202s",
+      "course_name": "ARQUEOLOGIA AMBIENTAL",
+      "detail_json": "courses-detail/12_1265_12655202s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655202s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_121887",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-13",
+          "sec:references": "SDG-14",
+          "sec:any": ["SDG-13", "SDG-14"],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-06", "SDG-11", "SDG-14", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-15"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-09"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-11", "SDG-12", "SDG-13"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-11", "SDG-13"],
+          "sec:any": ["SDG-11", "SDG-13"],
+          "sec:all": ["SDG-11", "SDG-13"]
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-14", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-09", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655203s",
+      "course_code": "12_1265_12655203s",
+      "course_name": "ARQUEOMETRIA APLICADA A MATERIALS LAPIDIS",
+      "detail_json": "courses-detail/12_1265_12655203s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655203s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_121910",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": "SDG-09",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-01", "SDG-05", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-01", "SDG-05", "SDG-09", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655204s",
+      "course_code": "12_1265_12655204s",
+      "course_name": "ARQUEOMETRIA APLICADA A RESTES BIOARQUEOLÒGIQUES",
+      "detail_json": "courses-detail/12_1265_12655204s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655204s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_118726",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-11", "SDG-15", "SDG-17"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655205s",
+      "course_code": "12_1265_12655205s",
+      "course_name": "CIUTAT I ARQUITECTURA ROMANA A LA PENÍNSULA IBÈRICA",
+      "detail_json": "courses-detail/12_1265_12655205s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655205s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_120949",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-09", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-15"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-06", "SDG-09", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655206s",
+      "course_code": "12_1265_12655206s",
+      "course_name": "ESPAI PÚBLIC I PRIVAT EN LA PROTOHISTÒRIA I L'ANTIGUITAT",
+      "detail_json": "courses-detail/12_1265_12655206s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655206s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_121087",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-06", "SDG-11"],
+          "sec:references": ["SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-06", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655207s",
+      "course_code": "12_1265_12655207s",
+      "course_name": "ARQUEOLOGIA COMPUTACIONAL",
+      "detail_json": "courses-detail/12_1265_12655207s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655207s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_122558",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-09", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655208s",
+      "course_code": "12_1265_12655208s",
+      "course_name": "SISTEMES D'INFORMACIÓ GEOGRÀFICA, ANÀLISIS ESPACIALS I TELEDETECCIÓ",
+      "detail_json": "courses-detail/12_1265_12655208s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655208s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_118727",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-15"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-01", "SDG-05", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-05", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-15"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655209s",
+      "course_code": "12_1265_12655209s",
+      "course_name": "TENDÈNCIES ACTUALS EN CERAMOLOGIA",
+      "detail_json": "courses-detail/12_1265_12655209s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655209s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_121546",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-01", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-09", "SDG-12"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-01", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-09", "SDG-12"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1265_12655301s",
+      "course_code": "12_1265_12655301s",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/12_1265_12655301s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "12",
+      "course_period": "Segon quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1265&assignatura=12655301s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3652_120364",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-02", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-02", "SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

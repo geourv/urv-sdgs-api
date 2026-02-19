@@ -1,0 +1,3241 @@
+{
+  "centre": {
+    "code": "523",
+    "name": "Facultat de Química"
+  },
+  "programme": {
+    "code": "3765",
+    "name": "Genètica, Física i Química Forense (2017)"
+  },
+  "n_courses": 9,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 72
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 38,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 84,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 62,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 38,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 50,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 46,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 186,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 140,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 132,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 106,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 50,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 186,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 140,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 132,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 106,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 16
+          },
+          {
+            "feature": "crime",
+            "n_hits": 10
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 8
+          },
+          {
+            "feature": "judicial",
+            "n_hits": 6
+          },
+          {
+            "feature": "system",
+            "n_hits": 6
+          },
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "crime",
+            "n_hits": 18
+          },
+          {
+            "feature": "learning",
+            "n_hits": 16
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 10
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "judicial",
+            "n_hits": 6
+          },
+          {
+            "feature": "system",
+            "n_hits": 6
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "crime",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "crime",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 6
+          },
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "judicial",
+            "n_hits": 4
+          },
+          {
+            "feature": "system",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "crime",
+            "n_hits": 14
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 8
+          },
+          {
+            "feature": "judicial",
+            "n_hits": 4
+          },
+          {
+            "feature": "system",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "crime",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 18
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "traffic accidents",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 18
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "traffic accidents",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 18
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "traffic accidents",
+            "n_hits": 6
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 18
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 6
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 34
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 12
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 6
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 6
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "genetics",
+            "n_hits": 20
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 12
+          },
+          {
+            "feature": "organization",
+            "n_hits": 10
+          },
+          {
+            "feature": "training",
+            "n_hits": 10
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2
+          },
+          {
+            "feature": "transgenic",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "laboratory",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 34
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 28
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 12
+          },
+          {
+            "feature": "training",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12
+          },
+          {
+            "feature": "organization",
+            "n_hits": 10
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 8
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 8
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "soils",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 2
+          },
+          {
+            "feature": "transgenic",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "genetics",
+            "n_hits": 28
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 12
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 8
+          },
+          {
+            "feature": "research",
+            "n_hits": 8
+          },
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "police",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "energy",
+            "n_hits": 12
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "police",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "crime",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "crime",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "crime",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "crime",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "crime",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 104,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "genetics",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judicial",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "system",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "police",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transgenic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "traffic accidents",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 104,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 44,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "traffic accidents",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judicial",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "system",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "police",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transgenic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "crime",
+            "n_hits": 44,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "13_1369_13695101",
+      "course_code": "13_1369_13695101",
+      "course_name": "FÍSICA FORENSE",
+      "detail_json": "courses-detail/13_1369_13695101.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695101&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_118871",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-07", "SDG-10", "SDG-16"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-07", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-07", "SDG-09"],
+          "sec:course_info": ["SDG-07", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-07", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-07", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-07", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-07", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-07", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695102",
+      "course_code": "13_1369_13695102",
+      "course_name": "GENÈTICA FORENSE",
+      "detail_json": "courses-detail/13_1369_13695102.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695102&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_119222",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-09"],
+          "sec:references": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-02",
+          "sec:course_info": ["SDG-02", "SDG-10"],
+          "sec:references": ["SDG-02", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-02"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-05", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-02", "SDG-03", "SDG-09"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-02", "SDG-03"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695103",
+      "course_code": "13_1369_13695103",
+      "course_name": "INTRODUCCIÓ A LES CIÈNCIES FORENSES",
+      "detail_json": "courses-detail/13_1369_13695103.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695103&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_118326",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-03", "SDG-04", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-11", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-09", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695104",
+      "course_code": "13_1369_13695104",
+      "course_name": "TÈCNIQUES CROMATOGRÀFIQUES EN ANÀLISI FORENSE",
+      "detail_json": "courses-detail/13_1369_13695104.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695104&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_118411",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-08", "SDG-09"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695105",
+      "course_code": "13_1369_13695105",
+      "course_name": "ANÀLISI DE DADES QUÍMIQUES D'INTERÈS FORENSE",
+      "detail_json": "courses-detail/13_1369_13695105.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695105&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_119178",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695106",
+      "course_code": "13_1369_13695106",
+      "course_name": "ANÀLISI DE CASOS FORENSES",
+      "detail_json": "courses-detail/13_1369_13695106.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695106&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_120123",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-08"],
+          "sec:any": ["SDG-02", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695107",
+      "course_code": "13_1369_13695107",
+      "course_name": "QUÍMICA FORENSE",
+      "detail_json": "courses-detail/13_1369_13695107.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695107&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_119179",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-03",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-15"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695201",
+      "course_code": "13_1369_13695201",
+      "course_name": "GENÈTICA",
+      "detail_json": "courses-detail/13_1369_13695201.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695201&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_118736",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-03", "SDG-07"],
+          "sec:any": ["SDG-03", "SDG-07"],
+          "sec:all": ["SDG-03", "SDG-07"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-12", "SDG-14"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-12", "SDG-14"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-12", "SDG-14"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-06", "SDG-07", "SDG-09", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-06", "SDG-07", "SDG-09", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-06", "SDG-07", "SDG-09", "SDG-11", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-14"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-14"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-14"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "13_1369_13695301",
+      "course_code": "13_1369_13695301",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/13_1369_13695301.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "18",
+      "course_period": "Segon quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=13&ensenyament=1369&assignatura=13695301&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "523_3765_120935",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-08", "SDG-09"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

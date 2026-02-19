@@ -1,0 +1,818 @@
+{
+  "document_number": "529_3684_122678",
+  "course_code": "529_3684_122678",
+  "course_name": "PATRIMONI VITIVINÍCOLA III: REGIONS VITIVINÍCOLES DE LA UNESCO VS REGIONS DEL NOU MÓN",
+  "detail_json": "courses-detail/529_3684_122678.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "protected",
+            "n_hits": 2
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "world heritage",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "heritage",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protected",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "heritage",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protected",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "heritage",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protected",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world heritage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regional development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

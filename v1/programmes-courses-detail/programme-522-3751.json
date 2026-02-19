@@ -1,0 +1,4793 @@
+{
+  "centre": {
+    "code": "522",
+    "name": "Facultat de Lletres"
+  },
+  "programme": {
+    "code": "3751",
+    "name": "Ensenyament i Adquisició de l'Anglès com a Llengua Estrangera/Segona Llengua (2015)"
+  },
+  "n_courses": 15,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 60
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 216
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 216
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 20
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 20
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 20
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 234
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 228
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 234
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 228
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 126
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 126
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 192,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 102,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 94,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 84,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 84,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 84,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 84,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 164,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 98,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 70,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 50,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 44,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 200,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 66,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 64,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 56,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 556,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 266,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 200,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 190,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 136,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 126,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 108,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 84,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 556,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 266,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 200,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 190,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 136,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 126,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 108,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "teaching",
+            "n_hits": 32
+          },
+          {
+            "feature": "language",
+            "n_hits": 30
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 12
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6
+          },
+          {
+            "feature": "student teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "language",
+            "n_hits": 38
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 30
+          },
+          {
+            "feature": "learning",
+            "n_hits": 14
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 12
+          },
+          {
+            "feature": "students",
+            "n_hits": 12
+          },
+          {
+            "feature": "online",
+            "n_hits": 4
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "language",
+            "n_hits": 66
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 66
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "education",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "student",
+            "n_hits": 4
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher training",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "university student s",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "language",
+            "n_hits": 134
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 128
+          },
+          {
+            "feature": "learning",
+            "n_hits": 62
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 30
+          },
+          {
+            "feature": "students",
+            "n_hits": 12
+          },
+          {
+            "feature": "education",
+            "n_hits": 10
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "online",
+            "n_hits": 4
+          },
+          {
+            "feature": "student",
+            "n_hits": 4
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 4
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 4
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "student teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher training",
+            "n_hits": 2
+          },
+          {
+            "feature": "university student s",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "language",
+            "n_hits": 134
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 128
+          },
+          {
+            "feature": "learning",
+            "n_hits": 62
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 22
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "language",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "teaching",
+            "n_hits": 22
+          },
+          {
+            "feature": "learning",
+            "n_hits": 16
+          },
+          {
+            "feature": "language",
+            "n_hits": 10
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 4
+          },
+          {
+            "feature": "competence",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 54
+          },
+          {
+            "feature": "learning",
+            "n_hits": 48
+          },
+          {
+            "feature": "language",
+            "n_hits": 24
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "competence",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 54
+          },
+          {
+            "feature": "learning",
+            "n_hits": 48
+          },
+          {
+            "feature": "language",
+            "n_hits": 24
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 22
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "language",
+            "n_hits": 12
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "teaching",
+            "n_hits": 24
+          },
+          {
+            "feature": "learning",
+            "n_hits": 16
+          },
+          {
+            "feature": "education",
+            "n_hits": 12
+          },
+          {
+            "feature": "university",
+            "n_hits": 12
+          },
+          {
+            "feature": "language",
+            "n_hits": 10
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "competence",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 56
+          },
+          {
+            "feature": "learning",
+            "n_hits": 48
+          },
+          {
+            "feature": "language",
+            "n_hits": 26
+          },
+          {
+            "feature": "education",
+            "n_hits": 12
+          },
+          {
+            "feature": "university",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "school",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "competence",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 56
+          },
+          {
+            "feature": "learning",
+            "n_hits": 48
+          },
+          {
+            "feature": "language",
+            "n_hits": 26
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 22
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 16
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 22
+          },
+          {
+            "feature": "language",
+            "n_hits": 12
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "teaching",
+            "n_hits": 18
+          },
+          {
+            "feature": "language",
+            "n_hits": 10
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 56
+          },
+          {
+            "feature": "learning",
+            "n_hits": 42
+          },
+          {
+            "feature": "language",
+            "n_hits": 26
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "university students",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 56
+          },
+          {
+            "feature": "learning",
+            "n_hits": 42
+          },
+          {
+            "feature": "language",
+            "n_hits": 26
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "language",
+            "n_hits": 142
+          },
+          {
+            "feature": "learning",
+            "n_hits": 130
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 122
+          },
+          {
+            "feature": "environment",
+            "n_hits": 52
+          },
+          {
+            "feature": "building",
+            "n_hits": 28
+          },
+          {
+            "feature": "work",
+            "n_hits": 28
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24
+          },
+          {
+            "feature": "activities",
+            "n_hits": 20
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 10
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 106
+          },
+          {
+            "feature": "language",
+            "n_hits": 88
+          },
+          {
+            "feature": "learning",
+            "n_hits": 46
+          },
+          {
+            "feature": "activities",
+            "n_hits": 20
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "technology",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "language",
+            "n_hits": 314
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 270
+          },
+          {
+            "feature": "university",
+            "n_hits": 136
+          },
+          {
+            "feature": "learning",
+            "n_hits": 88
+          },
+          {
+            "feature": "education",
+            "n_hits": 32
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 20
+          },
+          {
+            "feature": "development",
+            "n_hits": 18
+          },
+          {
+            "feature": "internet",
+            "n_hits": 12
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "canada",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "china",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "language",
+            "n_hits": 544
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 498
+          },
+          {
+            "feature": "learning",
+            "n_hits": 264
+          },
+          {
+            "feature": "university",
+            "n_hits": 136
+          },
+          {
+            "feature": "environment",
+            "n_hits": 52
+          },
+          {
+            "feature": "activities",
+            "n_hits": 48
+          },
+          {
+            "feature": "work",
+            "n_hits": 44
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 34
+          },
+          {
+            "feature": "education",
+            "n_hits": 32
+          },
+          {
+            "feature": "building",
+            "n_hits": 28
+          },
+          {
+            "feature": "development",
+            "n_hits": 28
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24
+          },
+          {
+            "feature": "internet",
+            "n_hits": 12
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 10
+          },
+          {
+            "feature": "technology",
+            "n_hits": 10
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "canada",
+            "n_hits": 4
+          },
+          {
+            "feature": "educational",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "china",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "language",
+            "n_hits": 544
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 498
+          },
+          {
+            "feature": "learning",
+            "n_hits": 264
+          },
+          {
+            "feature": "activities",
+            "n_hits": 48
+          },
+          {
+            "feature": "work",
+            "n_hits": 44
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 34
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 56
+          },
+          {
+            "feature": "resources",
+            "n_hits": 22
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 20
+          },
+          {
+            "feature": "produce",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "research",
+            "n_hits": 12
+          },
+          {
+            "feature": "class",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "class",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "age",
+            "n_hits": 6
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 42
+          },
+          {
+            "feature": "research",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher training",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 56
+          },
+          {
+            "feature": "education",
+            "n_hits": 42
+          },
+          {
+            "feature": "research",
+            "n_hits": 40
+          },
+          {
+            "feature": "resources",
+            "n_hits": 30
+          },
+          {
+            "feature": "work",
+            "n_hits": 28
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 20
+          },
+          {
+            "feature": "class",
+            "n_hits": 18
+          },
+          {
+            "feature": "produce",
+            "n_hits": 14
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "age",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "production",
+            "n_hits": 6
+          },
+          {
+            "feature": "technology",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "children",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "forest",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          },
+          {
+            "feature": "teacher training",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "research",
+            "n_hits": 40
+          },
+          {
+            "feature": "resources",
+            "n_hits": 30
+          },
+          {
+            "feature": "work",
+            "n_hits": 28
+          },
+          {
+            "feature": "production",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 10
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "competence",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 10
+          },
+          {
+            "feature": "competence",
+            "n_hits": 2
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "school",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 220,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 202,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 184,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 108,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 54,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 22,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 190,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 160,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 92,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "language",
+            "n_hits": 410,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 400,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 168,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 152,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 112,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university students",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "competence",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "canada",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "china",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university student s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 792,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 754,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 464,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 168,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 112,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 108,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 50,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "educational",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university students",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "competence",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forest",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher's",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "canada",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher s",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teacher training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "china",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "effective",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tourism",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university student s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 792,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 754,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 464,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 50,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching and learning",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "12_1286_12274112s",
+      "course_code": "12_1286_12274112s",
+      "course_name": "LLENGUA ANGLESA IV",
+      "detail_json": "courses-detail/12_1286_12274112s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12274112s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_123186",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-04", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-01",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-01", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-04", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865101s",
+      "course_code": "12_1286_12865101s",
+      "course_name": "ADQUISICIÓ DE SEGONES LLENGÜES",
+      "detail_json": "courses-detail/12_1286_12865101s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865101s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_121548",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-06", "SDG-12"],
+          "sec:course_info": "SDG-10",
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865103s",
+      "course_code": "12_1286_12865103s",
+      "course_name": "MATERIALS I TÈCNIQUES PER A L'ENSENYAMENT DE LA LLENGUA ANGLESA",
+      "detail_json": "courses-detail/12_1286_12865103s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865103s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_122064",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-12", "SDG-15", "SDG-17"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-17"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-06", "SDG-12"],
+          "sec:course_info": ["SDG-01", "SDG-08"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-12"],
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-17"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-17"],
+          "sec:all": "SDG-11"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865104s",
+      "course_code": "12_1286_12865104s",
+      "course_name": "APRENENTATGE DE LA LLENGUA ASSISTIT PER ORDINADOR (ALAO) I NOVES TECNOLOGIES EN L'ENSENYAMENT DE L/A",
+      "detail_json": "courses-detail/12_1286_12865104s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865104s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_118112",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-12"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865105s",
+      "course_code": "12_1286_12865105s",
+      "course_name": "GRAMÀTICA I LÈXIC A LA CLASSE DE LLENGUA ANGLESA",
+      "detail_json": "courses-detail/12_1286_12865105s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865105s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_118852",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-01", "SDG-09"],
+          "sec:references": ["SDG-01", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:references": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865106s",
+      "course_code": "12_1286_12865106s",
+      "course_name": "LA PRONUNCIACIÓ A LA CLASSE DE LLENGUA ANGLESA",
+      "detail_json": "courses-detail/12_1286_12865106s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865106s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_118503",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08"],
+          "sec:course_info": ["SDG-01", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865107s",
+      "course_code": "12_1286_12865107s",
+      "course_name": "MÈTODES I EINES DE RECERCA EN L'ENSENYAMENT DE LA LLENGUA ANGLESA",
+      "detail_json": "courses-detail/12_1286_12865107s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865107s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_118853",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-09", "SDG-11"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-09", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865108s",
+      "course_code": "12_1286_12865108s",
+      "course_name": "PRAGMÀTICA A LA CLASSE DE LLENGUA ANGLESA",
+      "detail_json": "courses-detail/12_1286_12865108s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865108s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_118922",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-09"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08"],
+          "sec:course_info": ["SDG-01", "SDG-09"],
+          "sec:references": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865109s",
+      "course_code": "12_1286_12865109s",
+      "course_name": "METODOLOGIA DE L'ENSENYAMENT DE SEGONES LLENGÜES",
+      "detail_json": "courses-detail/12_1286_12865109s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865109s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_121549",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-04", "SDG-15"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-11", "SDG-15"],
+          "sec:references": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865202s",
+      "course_code": "12_1286_12865202s",
+      "course_name": "ANGLÈS PER A FINALITATS ESPECÍFIQUES",
+      "detail_json": "courses-detail/12_1286_12865202s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865202s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_119045",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-04"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02"],
+          "sec:course_info": ["SDG-09", "SDG-10"],
+          "sec:references": ["SDG-09", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865203s",
+      "course_code": "12_1286_12865203s",
+      "course_name": "APRENENTATGE INTEGRAT DE CONTINGUTS I LLENGÜES ESTRANGERES (*AICLE)",
+      "detail_json": "courses-detail/12_1286_12865203s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865203s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_120693",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-10", "SDG-11", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-17"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865204s",
+      "course_code": "12_1286_12865204s",
+      "course_name": "CULTURA A LA CLASSE DE LLENGUA ESTRANGERA",
+      "detail_json": "courses-detail/12_1286_12865204s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865204s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_120365",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02"],
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-01", "SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865302s",
+      "course_code": "12_1286_12865302s",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/12_1286_12865302s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Segon quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865302s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_123381",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865303s",
+      "course_code": "12_1286_12865303s",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/12_1286_12865303s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "11",
+      "course_period": "Segon quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865303s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_121599",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "12_1286_12865402s",
+      "course_code": "12_1286_12865402s",
+      "course_name": "PRÀCTIQUES EXTERNES",
+      "detail_json": "courses-detail/12_1286_12865402s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "15",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=12&ensenyament=1286&assignatura=12865402s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "522_3751_118923",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

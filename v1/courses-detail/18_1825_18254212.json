@@ -1,0 +1,2472 @@
+{
+  "document_number": "18_1825_18254212",
+  "course_code": "18_1825_18254212",
+  "course_name": "SALUT, GÈNERE I DESIGUALTATS SOCIALS",
+  "detail_json": "courses-detail/18_1825_18254212.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 30,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "feminism",
+            "n_hits": 10
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "legislative",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollutants",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 10
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "legislative",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollutants",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "feminism",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "feminism",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "feminism",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "feminism",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 8
+          },
+          {
+            "feature": "women",
+            "n_hits": 8
+          },
+          {
+            "feature": "building",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 32
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 8
+          },
+          {
+            "feature": "women",
+            "n_hits": 8
+          },
+          {
+            "feature": "building",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 2
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 2
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "climate",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 114,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 112,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 64,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 50,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 20,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 16,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legislative",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollutants",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 130,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 112,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 78,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 50,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 20,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social inequalities",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental health",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender inequalities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health determinants",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "morbidity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nursing",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health inequalities",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legislative",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollutants",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

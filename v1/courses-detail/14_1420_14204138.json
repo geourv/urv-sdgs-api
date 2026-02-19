@@ -1,0 +1,2458 @@
+{
+  "document_number": "14_1420_14204138",
+  "course_code": "14_1420_14204138",
+  "course_name": "DIAGNÒSTIC PER LA IMATGE",
+  "detail_json": "courses-detail/14_1420_14204138.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 32
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 32
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 28
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 28
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cancer",
+            "n_hits": 28
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 88
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 88
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cancer",
+            "n_hits": 88
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 88
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 88
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cancer",
+            "n_hits": 88
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 4
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "breast",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "lung",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "patient",
+            "n_hits": 8
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 28
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 10
+          },
+          {
+            "feature": "emission",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "patient",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medical",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "hill",
+            "n_hits": 4
+          },
+          {
+            "feature": "technologists",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 28
+          },
+          {
+            "feature": "medical",
+            "n_hits": 24
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 20
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 14
+          },
+          {
+            "feature": "patient",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 10
+          },
+          {
+            "feature": "emission",
+            "n_hits": 8
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "hill",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologists",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "radiology",
+            "n_hits": 20
+          },
+          {
+            "feature": "health",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "energy",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 2
+          },
+          {
+            "feature": "dental",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 264,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "emission",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breast",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dental",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medical",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologists",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 264,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 44,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical care",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "emission",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breast",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dental",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "lung",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologists",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "radiology",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

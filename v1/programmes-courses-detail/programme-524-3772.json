@@ -1,0 +1,7242 @@
+{
+  "centre": {
+    "code": "524",
+    "name": "Facultat de Medicina i Ciències de la Salut"
+  },
+  "programme": {
+    "code": "3772",
+    "name": "Ciències del Sistema Nerviós: Neurotoxicologia, Neuropsicofarmacologia, Fisioteràpia Neuromusculoesquelètica, Neurorehabilitació (2015)"
+  },
+  "n_courses": 18,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 204
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 204
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 24
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 128,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 78,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 176,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 144,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 78,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 60,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 170,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 54,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 52,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 38,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 368,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 220,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 212,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 210,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 192,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 156,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 154,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 90,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 86,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 368,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 220,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 212,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 210,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 192,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 156,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 154,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 90,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 86,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 22
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "online",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 20
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "drug abuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 4
+          },
+          {
+            "feature": "differences",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 20
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "online",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 4
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "differences",
+            "n_hits": 2
+          },
+          {
+            "feature": "drug abuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "sea",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "sea",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 18
+          },
+          {
+            "feature": "drug abuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "criminal",
+            "n_hits": 18
+          },
+          {
+            "feature": "waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "drug abuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 36
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "waste",
+            "n_hits": 36
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 36
+          },
+          {
+            "feature": "medical",
+            "n_hits": 22
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "waste",
+            "n_hits": 36
+          },
+          {
+            "feature": "medical",
+            "n_hits": 22
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 36
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "waste",
+            "n_hits": 36
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6
+          },
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 66
+          },
+          {
+            "feature": "clinical trials",
+            "n_hits": 32
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "development",
+            "n_hits": 14
+          },
+          {
+            "feature": "building",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 4
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "technologies",
+            "n_hits": 28
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          },
+          {
+            "feature": "development",
+            "n_hits": 14
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 10
+          },
+          {
+            "feature": "child",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 6
+          },
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "epigenetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "abuse drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnostics",
+            "n_hits": 2
+          },
+          {
+            "feature": "disability",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "health promotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "injury",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pesticides",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "reproductive",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "laboratory",
+            "n_hits": 24
+          },
+          {
+            "feature": "medical",
+            "n_hits": 22
+          },
+          {
+            "feature": "waste",
+            "n_hits": 22
+          },
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "law",
+            "n_hits": 14
+          },
+          {
+            "feature": "hill",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 10
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 8
+          },
+          {
+            "feature": "eu",
+            "n_hits": 8
+          },
+          {
+            "feature": "child",
+            "n_hits": 6
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon",
+            "n_hits": 4
+          },
+          {
+            "feature": "child development",
+            "n_hits": 4
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "veterinary",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon dioxide",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnostics",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "infancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 80
+          },
+          {
+            "feature": "development",
+            "n_hits": 36
+          },
+          {
+            "feature": "clinical trials",
+            "n_hits": 32
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 30
+          },
+          {
+            "feature": "work",
+            "n_hits": 30
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 26
+          },
+          {
+            "feature": "environment",
+            "n_hits": 24
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24
+          },
+          {
+            "feature": "health",
+            "n_hits": 22
+          },
+          {
+            "feature": "medical",
+            "n_hits": 22
+          },
+          {
+            "feature": "waste",
+            "n_hits": 22
+          },
+          {
+            "feature": "law",
+            "n_hits": 14
+          },
+          {
+            "feature": "child",
+            "n_hits": 12
+          },
+          {
+            "feature": "hill",
+            "n_hits": 12
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "building",
+            "n_hits": 8
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "eu",
+            "n_hits": 8
+          },
+          {
+            "feature": "population",
+            "n_hits": 8
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 6
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 6
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 6
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 6
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 6
+          },
+          {
+            "feature": "adults",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 4
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4
+          },
+          {
+            "feature": "child development",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnostics",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 4
+          },
+          {
+            "feature": "epigenetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "veterinary",
+            "n_hits": 4
+          },
+          {
+            "feature": "abuse drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "carbon dioxide",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "disability",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "health promotion",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "infancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2
+          },
+          {
+            "feature": "injury",
+            "n_hits": 2
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pesticides",
+            "n_hits": 2
+          },
+          {
+            "feature": "reproductive",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 80
+          },
+          {
+            "feature": "development",
+            "n_hits": 36
+          },
+          {
+            "feature": "work",
+            "n_hits": 30
+          },
+          {
+            "feature": "environment",
+            "n_hits": 24
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 24
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 24
+          },
+          {
+            "feature": "research",
+            "n_hits": 18
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "animals",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "vehicles",
+            "n_hits": 4
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "children",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "disability",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "wind",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "society",
+            "n_hits": 18
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12
+          },
+          {
+            "feature": "research",
+            "n_hits": 12
+          },
+          {
+            "feature": "waste",
+            "n_hits": 12
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon dioxide",
+            "n_hits": 4
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "research",
+            "n_hits": 46
+          },
+          {
+            "feature": "environment",
+            "n_hits": 32
+          },
+          {
+            "feature": "health",
+            "n_hits": 28
+          },
+          {
+            "feature": "society",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 12
+          },
+          {
+            "feature": "waste",
+            "n_hits": 12
+          },
+          {
+            "feature": "animals",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "population",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "transport",
+            "n_hits": 8
+          },
+          {
+            "feature": "children",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon",
+            "n_hits": 4
+          },
+          {
+            "feature": "carbon dioxide",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "vehicles",
+            "n_hits": 4
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "disability",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 2
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 2
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wind",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "research",
+            "n_hits": 46
+          },
+          {
+            "feature": "environment",
+            "n_hits": 32
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "neuropsychology",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "sea",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "neuropsychology",
+            "n_hits": 4
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "social inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "neuropsychology",
+            "n_hits": 6
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 4
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "sea",
+            "n_hits": 2
+          },
+          {
+            "feature": "social inclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 128,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical trials",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adults",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crops",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sea",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disability",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drug abuse",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetic",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vehicles",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abuse drugs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnostics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health promotion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "injury",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pesticides",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reproductive",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wind",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 150,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 92,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 64,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 58,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 40,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 28,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 12,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "carbon",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "carbon dioxide",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "veterinary",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnostics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "differences",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infancy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social inclusion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "waste",
+            "n_hits": 150,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 92,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 72,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "solid waste",
+            "n_hits": 64,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 56,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 46,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 40,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical trials",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 28,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 26,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adults",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dementia",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hazardous",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human healthy",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusion",
+            "n_hits": 12,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neuropsychology",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crops",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "carbon",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "early childhood",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthy",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste treatment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "carbon dioxide",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sea",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breeding",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child development",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnostics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disability",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drug abuse",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetic",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hygiene",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vehicles",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "veterinary",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abuse drugs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "differences",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "graduate",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health promotion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inclusive",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infancy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "injury",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pesticides",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reproductive",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social inclusion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wind",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 144,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 56,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 46,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:references": [
+          {
+            "feature": "solid waste",
+            "n_hits": 64,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "solid waste",
+            "n_hits": 64,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "solid waste",
+            "n_hits": 64,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    }
+  },
+  "courses": [
+    {
+      "document_number": "14_1463_14635101s",
+      "course_code": "14_1463_14635101s",
+      "course_name": "NEUROBIOLOGIA I NEUROFISIOLOGIA",
+      "detail_json": "courses-detail/14_1463_14635101s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635101s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_118509",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-12"],
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-11", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635102s",
+      "course_code": "14_1463_14635102s",
+      "course_name": "NEUROANATOMIA",
+      "detail_json": "courses-detail/14_1463_14635102s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635102s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_120317",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-07", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-07", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635103s",
+      "course_code": "14_1463_14635103s",
+      "course_name": "DISSENYS D'INVESTIGACIÓ I ANÀLISI DE DADES",
+      "detail_json": "courses-detail/14_1463_14635103s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635103s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_120790",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-14",
+          "sec:any": "SDG-14",
+          "sec:all": "SDG-14"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-11"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-14",
+          "sec:any": "SDG-14",
+          "sec:all": "SDG-14"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11", "SDG-14", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635204s",
+      "course_code": "14_1463_14635204s",
+      "course_name": "MANIPULACIÓ D'ANIMALS D'EXPERIMENTACIÓ",
+      "detail_json": "courses-detail/14_1463_14635204s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "8",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635204s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_120162",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:references": ["SDG-01", "SDG-10", "SDG-11", "SDG-12", "SDG-14"],
+          "sec:any": ["SDG-01", "SDG-10", "SDG-11", "SDG-12", "SDG-14", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:references": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:references": ["SDG-11", "SDG-12"],
+          "sec:any": ["SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": ["SDG-11", "SDG-12"],
+          "sec:any": ["SDG-11", "SDG-12"],
+          "sec:all": ["SDG-11", "SDG-12"]
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-11", "SDG-12"],
+          "sec:any": ["SDG-11", "SDG-12"],
+          "sec:all": ["SDG-11", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": ["SDG-11", "SDG-12"],
+          "sec:any": ["SDG-11", "SDG-12"],
+          "sec:all": ["SDG-11", "SDG-12"]
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-09", "SDG-12", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"]
+        },
+        "sys:siris": {
+          "sec:references": ["SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-10", "SDG-11", "SDG-12"]
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:references": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635206s",
+      "course_code": "14_1463_14635206s",
+      "course_name": "MODELS EXPERIMENTALS IN VITRO I TÈCNIQUES DE NEUROQUÍMICA",
+      "detail_json": "courses-detail/14_1463_14635206s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635206s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_119028",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-02", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-16"],
+          "sec:all": ["SDG-02", "SDG-16"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-09", "SDG-15", "SDG-17"],
+          "sec:any": ["SDG-09", "SDG-15", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-15", "SDG-17"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635210s",
+      "course_code": "14_1463_14635210s",
+      "course_name": "PSICOFARMACOLOGIA: BASES I RECERCA",
+      "detail_json": "courses-detail/14_1463_14635210s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635210s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_121768",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635211s",
+      "course_code": "14_1463_14635211s",
+      "course_name": "AVALUACIÓ NEUROPSICOLÒGICA EN EL DESENVOLUPAMENT",
+      "detail_json": "courses-detail/14_1463_14635211s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635211s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_118966",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-01", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-16"]
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-04"],
+          "sec:any": ["SDG-01", "SDG-04"],
+          "sec:all": ["SDG-01", "SDG-04"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635213s",
+      "course_code": "14_1463_14635213s",
+      "course_name": "IMATGE PER ECOGRAFIA",
+      "detail_json": "courses-detail/14_1463_14635213s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635213s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_122013",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-03", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-15"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:references": ["SDG-03", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-09",
+          "sec:references": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635214s",
+      "course_code": "14_1463_14635214s",
+      "course_name": "NEUROANATOMIA DEL DOLOR",
+      "detail_json": "courses-detail/14_1463_14635214s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635214s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_122208",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-06"],
+          "sec:references": ["SDG-03", "SDG-06", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-06", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-06"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-04", "SDG-07", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-07", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-06", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-06"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635215s",
+      "course_code": "14_1463_14635215s",
+      "course_name": "PUNCIÓ SECA EN L'ÀREA DE L'ARTICULACIÓ TEMPOROMANDIBULAR",
+      "detail_json": "courses-detail/14_1463_14635215s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635215s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_120930",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:references": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-03"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635216s",
+      "course_code": "14_1463_14635216s",
+      "course_name": "PUNCIÓ SECA EN SITUACIONS D'ESPASTICITAT",
+      "detail_json": "courses-detail/14_1463_14635216s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635216s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_121176",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-03",
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-11"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635228s",
+      "course_code": "14_1463_14635228s",
+      "course_name": "MODELS CLÍNICS I PRECLÍNICS EN PSICOPATOLOGIA",
+      "detail_json": "courses-detail/14_1463_14635228s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635228s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_118615",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-09", "SDG-15", "SDG-16"],
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635229s",
+      "course_code": "14_1463_14635229s",
+      "course_name": "AVALUACIÓ I NEUROREHABILITACIÓ EN ALTERACIONS MOTORES",
+      "detail_json": "courses-detail/14_1463_14635229s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "8",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635229s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_121754",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-03", "SDG-08"],
+          "sec:any": ["SDG-03", "SDG-08"],
+          "sec:all": ["SDG-03", "SDG-08"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": ["SDG-03", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": "SDG-08",
+          "sec:references": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635230s",
+      "course_code": "14_1463_14635230s",
+      "course_name": "AVALUACIÓ I NEUROREHABILITACIÓ EN ALTERACIONS SENSORIALS",
+      "detail_json": "courses-detail/14_1463_14635230s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "8",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635230s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_119112",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-03"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635231s",
+      "course_code": "14_1463_14635231s",
+      "course_name": "AVALUACIÓ I NEUROREHABILITACIÓ EN ALTERACIONS COGNITIVES",
+      "detail_json": "courses-detail/14_1463_14635231s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "8",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635231s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_122209",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:references": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-17"],
+          "sec:any": ["SDG-03", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-17"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-05", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-10", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-05", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-09", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635232s",
+      "course_code": "14_1463_14635232s",
+      "course_name": "BASES DE LA NEUROTOXICOLOGIA",
+      "detail_json": "courses-detail/14_1463_14635232s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635232s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_122299",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635233s",
+      "course_code": "14_1463_14635233s",
+      "course_name": "DESENVOLUPAMENT I PLASTICITAT DEL SISTEMA NERVIÓS",
+      "detail_json": "courses-detail/14_1463_14635233s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635233s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_122014",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": "SDG-02",
+          "sec:references": ["SDG-03", "SDG-04", "SDG-13"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:references": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "14_1463_14635301s",
+      "course_code": "14_1463_14635301s",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/14_1463_14635301s.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "20",
+      "course_period": "Segon quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=14&ensenyament=1463&assignatura=14635301s&any_academic=2025_26&idioma=cat&modalitat=s",
+      "centre_programme_course_code": "524_3772_119247",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2665 @@
+{
+  "document_number": "14_1421_14214223",
+  "course_code": "14_1421_14214223",
+  "course_name": "NUTRICIÓ EN SITUACIONS D'EMERGÈNCIA I COOPERACIÓ",
+  "detail_json": "courses-detail/14_1421_14214223.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 56,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 56,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "food security",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 4
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 4
+          },
+          {
+            "feature": "armed conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "food security",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 4
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 4
+          },
+          {
+            "feature": "armed conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "malnutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "malnutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "malnutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "food security",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 4
+          },
+          {
+            "feature": "armed conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food security",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 4
+          },
+          {
+            "feature": "armed conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 18
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 18
+          },
+          {
+            "feature": "food security",
+            "n_hits": 16
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 14
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 10
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 18
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 18
+          },
+          {
+            "feature": "food security",
+            "n_hits": 16
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 14
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "development cooperation",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "food",
+            "n_hits": 18
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 18
+          },
+          {
+            "feature": "food security",
+            "n_hits": 16
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 14
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 12
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 10
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 6
+          },
+          {
+            "feature": "human",
+            "n_hits": 6
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "food",
+            "n_hits": 18
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 18
+          },
+          {
+            "feature": "food security",
+            "n_hits": 16
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 14
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 12
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 10
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 6
+          },
+          {
+            "feature": "human",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 30
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 18
+          },
+          {
+            "feature": "food security",
+            "n_hits": 16
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 14
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 10
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 4
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 18
+          },
+          {
+            "feature": "food security",
+            "n_hits": 16
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 14
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 10
+          },
+          {
+            "feature": "public health",
+            "n_hits": 6
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 4
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 14
+          },
+          {
+            "feature": "food",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 8
+          },
+          {
+            "feature": "international cooperation",
+            "n_hits": 8
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food security",
+            "n_hits": 4
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 4
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 4
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "natural disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "united nations",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "aid",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "food",
+            "n_hits": 10
+          },
+          {
+            "feature": "international cooperation",
+            "n_hits": 8
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 6
+          },
+          {
+            "feature": "aid",
+            "n_hits": 4
+          },
+          {
+            "feature": "food security",
+            "n_hits": 4
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 4
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "natural disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "united nations",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 8
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 4
+          },
+          {
+            "feature": "international cooperation",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "natural disasters",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "food security",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "humanitarian",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "food",
+            "n_hits": 10
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 8
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "international cooperation",
+            "n_hits": 4
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "natural disasters",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "food security",
+            "n_hits": 2
+          },
+          {
+            "feature": "humanitarian",
+            "n_hits": 2
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "hunger",
+            "n_hits": 6
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 6
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 2
+          },
+          {
+            "feature": "food security",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "hunger",
+            "n_hits": 6
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 6
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 2
+          },
+          {
+            "feature": "food security",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "hunger",
+            "n_hits": 6
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 6
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 2
+          },
+          {
+            "feature": "food security",
+            "n_hits": 2
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "food",
+            "n_hits": 76,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food security",
+            "n_hits": 64,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 62,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 60,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 44,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 12,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international cooperation",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "natural disasters",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rights",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "armed conflicts",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "determinants of health determinants of health",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health care",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "united nations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "public health",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aid",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanitarian",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "food",
+            "n_hits": 76,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food security",
+            "n_hits": 64,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "poverty",
+            "n_hits": 62,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "malnutrition",
+            "n_hits": 60,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hunger",
+            "n_hits": 44,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social determinants of health",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food crisis",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hunger malnutrition",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international cooperation",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "refugees",
+            "n_hits": 12,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aid",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food sovereignty",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevalent",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "natural disasters",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rights",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "armed conflicts",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "determinants of health determinants of health",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health care",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disasters",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "humanitarian",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "united nations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "health",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development cooperation",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1833 @@
+{
+  "document_number": "15_1520_15204106",
+  "course_code": "15_1520_15204106",
+  "course_name": "DRET DE L'OCUPACIÓ I DEL TREBALL AUTÒNOM",
+  "detail_json": "courses-detail/15_1520_15204106.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 48,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 48,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "employment",
+            "n_hits": 6
+          },
+          {
+            "feature": "policy",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "vocational training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "security",
+            "n_hits": 36
+          },
+          {
+            "feature": "social",
+            "n_hits": 36
+          },
+          {
+            "feature": "employment",
+            "n_hits": 12
+          },
+          {
+            "feature": "policy",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "security",
+            "n_hits": 36
+          },
+          {
+            "feature": "social",
+            "n_hits": 36
+          },
+          {
+            "feature": "employment",
+            "n_hits": 18
+          },
+          {
+            "feature": "policy",
+            "n_hits": 18
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "vocational training",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "employment",
+            "n_hits": 18
+          },
+          {
+            "feature": "policy",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "employment",
+            "n_hits": 6
+          },
+          {
+            "feature": "policy",
+            "n_hits": 6
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "employment",
+            "n_hits": 12
+          },
+          {
+            "feature": "policy",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "employment",
+            "n_hits": 18
+          },
+          {
+            "feature": "policy",
+            "n_hits": 18
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "employment",
+            "n_hits": 18
+          },
+          {
+            "feature": "policy",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "social protection",
+            "n_hits": 18
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "employment",
+            "n_hits": 56
+          },
+          {
+            "feature": "policy",
+            "n_hits": 20
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10
+          },
+          {
+            "feature": "training",
+            "n_hits": 10
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 4
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "employment",
+            "n_hits": 148
+          },
+          {
+            "feature": "law",
+            "n_hits": 60
+          },
+          {
+            "feature": "policies",
+            "n_hits": 24
+          },
+          {
+            "feature": "training",
+            "n_hits": 24
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 12
+          },
+          {
+            "feature": "international law",
+            "n_hits": 12
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 12
+          },
+          {
+            "feature": "policy",
+            "n_hits": 12
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "employment",
+            "n_hits": 204
+          },
+          {
+            "feature": "law",
+            "n_hits": 62
+          },
+          {
+            "feature": "policies",
+            "n_hits": 34
+          },
+          {
+            "feature": "training",
+            "n_hits": 34
+          },
+          {
+            "feature": "policy",
+            "n_hits": 32
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 12
+          },
+          {
+            "feature": "international law",
+            "n_hits": 12
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 12
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 12
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 4
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "employment",
+            "n_hits": 204
+          },
+          {
+            "feature": "law",
+            "n_hits": 62
+          },
+          {
+            "feature": "policies",
+            "n_hits": 34
+          },
+          {
+            "feature": "training",
+            "n_hits": 34
+          },
+          {
+            "feature": "policy",
+            "n_hits": 32
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "employment",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "vocational training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "employment",
+            "n_hits": 10
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "vocational training",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "employment",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "social guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "social guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 82,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 74,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vocational training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "employment",
+            "n_hits": 176,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 60,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "employment",
+            "n_hits": 250,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 82,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 70,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 62,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vocational training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "employment",
+            "n_hits": 250,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 70,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 62,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "feature": "social protection",
+            "n_hits": 82,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "social protection",
+            "n_hits": 82,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "social protection",
+            "n_hits": 82,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    }
+  }
+}

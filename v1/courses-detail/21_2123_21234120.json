@@ -1,0 +1,1743 @@
+{
+  "document_number": "21_2123_21234120",
+  "course_code": "21_2123_21234120",
+  "course_name": "SISTEMES I RECURSOS HÍDRICS",
+  "detail_json": "courses-detail/21_2123_21234120.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 78,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 46,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 78,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 46,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "river",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "river",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "ocean",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 8
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "water",
+            "n_hits": 8
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "marine",
+            "n_hits": 6
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "river",
+            "n_hits": 4
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 4
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "rivers",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "water",
+            "n_hits": 16
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 10
+          },
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "marine",
+            "n_hits": 6
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "river",
+            "n_hits": 4
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 4
+          },
+          {
+            "feature": "rivers",
+            "n_hits": 4
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "ocean",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 8
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drought",
+            "n_hits": 16
+          },
+          {
+            "feature": "water",
+            "n_hits": 16
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "marine",
+            "n_hits": 6
+          },
+          {
+            "feature": "river",
+            "n_hits": 4
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 4
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "rivers",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "water",
+            "n_hits": 24
+          },
+          {
+            "feature": "drought",
+            "n_hits": 16
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 10
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "marine",
+            "n_hits": 6
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "river",
+            "n_hits": 4
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 4
+          },
+          {
+            "feature": "rivers",
+            "n_hits": 4
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "ocean",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 8
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "water",
+            "n_hits": 8
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "marine",
+            "n_hits": 6
+          },
+          {
+            "feature": "river",
+            "n_hits": 4
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "water",
+            "n_hits": 16
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 10
+          },
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "marine",
+            "n_hits": 6
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "river",
+            "n_hits": 4
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "water",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "water",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "water",
+            "n_hits": 4
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          },
+          {
+            "feature": "river",
+            "n_hits": 2
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "rivers",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "water",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "rivers",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "river",
+            "n_hits": 2
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "water",
+            "n_hits": 12
+          },
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "rivers",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "water",
+            "n_hits": 18
+          },
+          {
+            "feature": "drought",
+            "n_hits": 8
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "marine",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 2
+          },
+          {
+            "feature": "rivers",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "ocean",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 38,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "land",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drought",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "marine",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "river",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "rivers",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "water",
+            "n_hits": 86,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drought",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ocean",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aquatic ecosystems",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "marine",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cycle",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "river",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "river basins",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rivers",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "groundwater",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "oceans",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "land",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1571 @@
+{
+  "centre": {
+    "code": "527",
+    "name": "Escola Tècnica Superior d'Enginyeria"
+  },
+  "programme": {
+    "code": "3681",
+    "name": "Ciència de Dades Biomèdiques / Biomedical Data Science (2022)"
+  },
+  "n_courses": 1,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 3
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 9
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 27,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 51,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 27,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 9,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 51,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 27,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "economic",
+            "n_hits": 3
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "online",
+            "n_hits": 3
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "economic",
+            "n_hits": 3
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "online",
+            "n_hits": 3
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "economic",
+            "n_hits": 3
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "online",
+            "n_hits": 3
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "economic inequality",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economic inequality",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economic inequality",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 3
+          },
+          {
+            "feature": "research",
+            "n_hits": 3
+          },
+          {
+            "feature": "universities",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 3
+          },
+          {
+            "feature": "research",
+            "n_hits": 3
+          },
+          {
+            "feature": "universities",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 3
+          },
+          {
+            "feature": "research",
+            "n_hits": 3
+          },
+          {
+            "feature": "universities",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 15
+          },
+          {
+            "feature": "environment",
+            "n_hits": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 3
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 3
+          },
+          {
+            "feature": "causes",
+            "n_hits": 3
+          },
+          {
+            "feature": "community",
+            "n_hits": 3
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 3
+          },
+          {
+            "feature": "gender",
+            "n_hits": 3
+          },
+          {
+            "feature": "health sector",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "medical",
+            "n_hits": 3
+          },
+          {
+            "feature": "medical information",
+            "n_hits": 3
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 3
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "development",
+            "n_hits": 3
+          },
+          {
+            "feature": "universities",
+            "n_hits": 3
+          },
+          {
+            "feature": "work",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "health",
+            "n_hits": 15
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 3
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 3
+          },
+          {
+            "feature": "causes",
+            "n_hits": 3
+          },
+          {
+            "feature": "community",
+            "n_hits": 3
+          },
+          {
+            "feature": "development",
+            "n_hits": 3
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 3
+          },
+          {
+            "feature": "gender",
+            "n_hits": 3
+          },
+          {
+            "feature": "health sector",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "medical",
+            "n_hits": 3
+          },
+          {
+            "feature": "medical information",
+            "n_hits": 3
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 3
+          },
+          {
+            "feature": "universities",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 3
+          },
+          {
+            "feature": "community",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "medical",
+            "n_hits": 3
+          },
+          {
+            "feature": "research",
+            "n_hits": 3
+          },
+          {
+            "feature": "resources",
+            "n_hits": 3
+          },
+          {
+            "feature": "work",
+            "n_hits": 3
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "biomedical",
+            "n_hits": 3
+          },
+          {
+            "feature": "research",
+            "n_hits": 3
+          },
+          {
+            "feature": "work",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "biomedical",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 3
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 3
+          },
+          {
+            "feature": "medical",
+            "n_hits": 3
+          },
+          {
+            "feature": "resources",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "biomedical",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 3
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 3
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 3
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 21,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 15,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 9,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health sector",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical information",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "work",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 21,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 15,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 9,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic impact",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedicine",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health sector",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical information",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 3,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 9,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biomedical",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "17_1770_17705301v",
+      "course_code": "17_1770_17705301v",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/17_1770_17705301v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "18",
+      "course_period": "Segon quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=17&ensenyament=1770&assignatura=17705301v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "527_3681_119884",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-10",
+          "sec:any": "SDG-10",
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

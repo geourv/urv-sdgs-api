@@ -1,0 +1,6451 @@
+{
+  "centre": {
+    "code": "526",
+    "name": "Facultat d'Economia i Empresa"
+  },
+  "programme": {
+    "code": "3741",
+    "name": "Direcció d'Empreses (2016)"
+  },
+  "n_courses": 21,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 52
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 52
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 186
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 144
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 144
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 186
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 144
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 144
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 240
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 156
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 138
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 240
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 156
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 138
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 324,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 212,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 184,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 160,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 128,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 116,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 106,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 116,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 86,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 68,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 64,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 52,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 408,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 398,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 392,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 382,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 136,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 128,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 108,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 88,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 408,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 398,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 392,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 382,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 136,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 128,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 108,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 88,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 38
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 10
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecosystem·employer s",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 16
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 8
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "social",
+            "n_hits": 8
+          },
+          {
+            "feature": "online",
+            "n_hits": 4
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecosystem·employer s",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "feature": "environmental impact",
+            "n_hits": 8
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environmental impact",
+            "n_hits": 8
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "circular economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 88
+          },
+          {
+            "feature": "company",
+            "n_hits": 20
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 10
+          },
+          {
+            "feature": "society",
+            "n_hits": 10
+          },
+          {
+            "feature": "business",
+            "n_hits": 6
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "circular economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "finance",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "finance",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 92
+          },
+          {
+            "feature": "company",
+            "n_hits": 20
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 20
+          },
+          {
+            "feature": "economy",
+            "n_hits": 20
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "business",
+            "n_hits": 12
+          },
+          {
+            "feature": "finance",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "society",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 8
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "social",
+            "n_hits": 8
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 4
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 12
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 88
+          },
+          {
+            "feature": "business",
+            "n_hits": 24
+          },
+          {
+            "feature": "economy",
+            "n_hits": 24
+          },
+          {
+            "feature": "company",
+            "n_hits": 22
+          },
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 6
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "business",
+            "n_hits": 16
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 8
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "company",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "finance",
+            "n_hits": 4
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "hill",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "finance",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 94
+          },
+          {
+            "feature": "business",
+            "n_hits": 48
+          },
+          {
+            "feature": "company",
+            "n_hits": 32
+          },
+          {
+            "feature": "economy",
+            "n_hits": 30
+          },
+          {
+            "feature": "society",
+            "n_hits": 22
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 20
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 20
+          },
+          {
+            "feature": "research",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "development",
+            "n_hits": 14
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 14
+          },
+          {
+            "feature": "finance",
+            "n_hits": 12
+          },
+          {
+            "feature": "hill",
+            "n_hits": 12
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "social",
+            "n_hits": 8
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 94
+          },
+          {
+            "feature": "business",
+            "n_hits": 48
+          },
+          {
+            "feature": "company",
+            "n_hits": 32
+          },
+          {
+            "feature": "society",
+            "n_hits": 22
+          },
+          {
+            "feature": "development",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 88
+          },
+          {
+            "feature": "company",
+            "n_hits": 18
+          },
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 10
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "circular economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 4
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 92
+          },
+          {
+            "feature": "company",
+            "n_hits": 18
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 16
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 12
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 8
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "social",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "reports",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 76
+          },
+          {
+            "feature": "company",
+            "n_hits": 62
+          },
+          {
+            "feature": "environment",
+            "n_hits": 34
+          },
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 6
+          },
+          {
+            "feature": "building",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "company",
+            "n_hits": 36
+          },
+          {
+            "feature": "development",
+            "n_hits": 18
+          },
+          {
+            "feature": "markets",
+            "n_hits": 12
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 8
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "certification",
+            "n_hits": 2
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "finance",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "immunization",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "company",
+            "n_hits": 20
+          },
+          {
+            "feature": "hill",
+            "n_hits": 18
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 12
+          },
+          {
+            "feature": "finance",
+            "n_hits": 10
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8
+          },
+          {
+            "feature": "markets",
+            "n_hits": 6
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 4
+          },
+          {
+            "feature": "literature review",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "canada",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "politics",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "company",
+            "n_hits": 118
+          },
+          {
+            "feature": "learning",
+            "n_hits": 82
+          },
+          {
+            "feature": "environment",
+            "n_hits": 48
+          },
+          {
+            "feature": "society",
+            "n_hits": 38
+          },
+          {
+            "feature": "development",
+            "n_hits": 30
+          },
+          {
+            "feature": "markets",
+            "n_hits": 20
+          },
+          {
+            "feature": "economics",
+            "n_hits": 18
+          },
+          {
+            "feature": "hill",
+            "n_hits": 18
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          },
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 14
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 14
+          },
+          {
+            "feature": "finance",
+            "n_hits": 12
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 10
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 8
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 6
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6
+          },
+          {
+            "feature": "university",
+            "n_hits": 6
+          },
+          {
+            "feature": "building",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 4
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 4
+          },
+          {
+            "feature": "literature review",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "canada",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "certification",
+            "n_hits": 2
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "immunization",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "politics",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "company",
+            "n_hits": 118
+          },
+          {
+            "feature": "learning",
+            "n_hits": 82
+          },
+          {
+            "feature": "environment",
+            "n_hits": 48
+          },
+          {
+            "feature": "society",
+            "n_hits": 38
+          },
+          {
+            "feature": "development",
+            "n_hits": 30
+          },
+          {
+            "feature": "markets",
+            "n_hits": 20
+          },
+          {
+            "feature": "economics",
+            "n_hits": 18
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          },
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 14
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "business",
+            "n_hits": 34
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 24
+          },
+          {
+            "feature": "society",
+            "n_hits": 24
+          },
+          {
+            "feature": "research",
+            "n_hits": 22
+          },
+          {
+            "feature": "economy",
+            "n_hits": 20
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "business",
+            "n_hits": 32
+          },
+          {
+            "feature": "society",
+            "n_hits": 18
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 16
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "cultural diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "finance",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "business",
+            "n_hits": 20
+          },
+          {
+            "feature": "research",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "finance",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "business",
+            "n_hits": 86
+          },
+          {
+            "feature": "research",
+            "n_hits": 48
+          },
+          {
+            "feature": "society",
+            "n_hits": 48
+          },
+          {
+            "feature": "environment",
+            "n_hits": 44
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 42
+          },
+          {
+            "feature": "economy",
+            "n_hits": 28
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 16
+          },
+          {
+            "feature": "resources",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "finance",
+            "n_hits": 8
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "income",
+            "n_hits": 6
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "cultural diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 86
+          },
+          {
+            "feature": "research",
+            "n_hits": 48
+          },
+          {
+            "feature": "society",
+            "n_hits": 48
+          },
+          {
+            "feature": "environment",
+            "n_hits": 44
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 42
+          },
+          {
+            "feature": "economy",
+            "n_hits": 28
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 16
+          },
+          {
+            "feature": "resources",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "income",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "circular economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 2
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 378,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 122,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 80,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 70,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 70,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 68,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 62,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 44,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 44,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "business",
+            "n_hits": 54,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 42,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 42,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "finance",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reports",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "certification",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cultural diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystem·employer s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immunization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "finance",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate citizenship",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "literature review",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "canada",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 400,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 188,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 150,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 122,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 102,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 100,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 98,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 94,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate social responsibility",
+            "n_hits": 80,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 52,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "finance",
+            "n_hits": 44,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "circular economy",
+            "n_hits": 42,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "responsibility",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "scientific research",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disposal",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stakeholders",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate sustainability",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reports",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate citizenship",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "literature review",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "canada",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "certification",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cultural diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystem·employer s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immunization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "knowledge transfer",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "learning",
+            "n_hits": 400,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 188,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 150,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 122,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 102,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 100,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 98,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 94,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 32,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "16_1666_16665101",
+      "course_code": "16_1666_16665101",
+      "course_name": "DIRECCIÓ ESTRATÈGICA AVANÇADA",
+      "detail_json": "courses-detail/16_1666_16665101.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665101&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120871",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-12"],
+          "sec:all": "SDG-10"
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-13",
+          "sec:any": "SDG-13",
+          "sec:all": "SDG-13"
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-08", "SDG-12"],
+          "sec:any": ["SDG-08", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-12"]
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-09", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-11",
+          "sec:course_info": "SDG-12",
+          "sec:any": ["SDG-11", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-09", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665102",
+      "course_code": "16_1666_16665102",
+      "course_name": "ESTRATÈGIES FINANCERES",
+      "detail_json": "courses-detail/16_1666_16665102.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665102&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_118177",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-10",
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-08", "SDG-10", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:course_info": "SDG-09",
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-10",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665103",
+      "course_code": "16_1666_16665103",
+      "course_name": "ESTRATÈGIES DE MÀRQUETING",
+      "detail_json": "courses-detail/16_1666_16665103.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665103&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121665",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": ["SDG-04", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-12"],
+          "sec:all": ["SDG-04", "SDG-12"]
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-04", "SDG-08", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10", "SDG-12", "SDG-15"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-04", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-01", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-01", "SDG-04", "SDG-08", "SDG-10", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665104",
+      "course_code": "16_1666_16665104",
+      "course_name": "HABILITATS DIRECTIVES",
+      "detail_json": "courses-detail/16_1666_16665104.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665104&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120743",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-10"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-10"],
+          "sec:course_info": "SDG-01",
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-10"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665105",
+      "course_code": "16_1666_16665105",
+      "course_name": "INTERNACIONALITZACIÓ DE L'EMPRESA",
+      "detail_json": "courses-detail/16_1666_16665105.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665105&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_118178",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-13",
+          "sec:any": "SDG-13",
+          "sec:all": "SDG-13"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:references": ["SDG-10", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-10", "SDG-15"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-15"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-12"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-12", "SDG-15"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665106",
+      "course_code": "16_1666_16665106",
+      "course_name": "SIMULACIÓ EMPRESARIAL",
+      "detail_json": "courses-detail/16_1666_16665106.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665106&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_119072",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-09"],
+          "sec:references": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-06", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-10"],
+          "sec:course_info": "SDG-10",
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-10", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-10"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665201",
+      "course_code": "16_1666_16665201",
+      "course_name": "CASOS I EXPERIÈNCIES EMPRESARIALS",
+      "detail_json": "courses-detail/16_1666_16665201.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665201&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_122001",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-04",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:course_info": "SDG-10",
+          "sec:any": "SDG-10",
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665202",
+      "course_code": "16_1666_16665202",
+      "course_name": "COMPTABILITAT DE GESTIÓ I INDICADORS EMPRESARIALS",
+      "detail_json": "courses-detail/16_1666_16665202.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665202&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_122367",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:references": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:references": ["SDG-03", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:course_info": ["SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665204",
+      "course_code": "16_1666_16665204",
+      "course_name": "EMPRENEDORIA I PLA D'EMPRESA",
+      "detail_json": "courses-detail/16_1666_16665204.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665204&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120802",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-08", "SDG-15"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-15"],
+          "sec:all": "SDG-08"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:references": ["SDG-08", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-17"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-17"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-17"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:references": ["SDG-08", "SDG-10", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-17"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-17"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10", "SDG-17"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665209",
+      "course_code": "16_1666_16665209",
+      "course_name": "LIDERATGE I GESTIÓ DEL TALENT",
+      "detail_json": "courses-detail/16_1666_16665209.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665209&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121666",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": "SDG-08",
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-08",
+          "sec:references": ["SDG-08", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": "SDG-08"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665210",
+      "course_code": "16_1666_16665210",
+      "course_name": "PROCÉS DE CONSULTORIA",
+      "detail_json": "courses-detail/16_1666_16665210.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665210&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121989",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-09", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665211",
+      "course_code": "16_1666_16665211",
+      "course_name": "PRODUCTES I INSTRUMENTS FINANCERS",
+      "detail_json": "courses-detail/16_1666_16665211.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665211&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121422",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-10"],
+          "sec:course_info": "SDG-01",
+          "sec:references": ["SDG-01", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-04", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-09"],
+          "sec:references": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665212",
+      "course_code": "16_1666_16665212",
+      "course_name": "RESPONSABILITAT SOCIAL CORPORATIVA",
+      "detail_json": "courses-detail/16_1666_16665212.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665212&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121800",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-12"],
+          "sec:course_info": ["SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-10", "SDG-12"]
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-13",
+          "sec:course_info": "SDG-12",
+          "sec:any": ["SDG-12", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-12",
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10", "SDG-12", "SDG-13"],
+          "sec:course_info": ["SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-12", "SDG-13"],
+          "sec:all": ["SDG-10", "SDG-12"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-13"],
+          "sec:course_info": ["SDG-10", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-12", "SDG-13"],
+          "sec:course_info": ["SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-12", "SDG-13"],
+          "sec:all": ["SDG-10", "SDG-12"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-09", "SDG-10", "SDG-13", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665213",
+      "course_code": "16_1666_16665213",
+      "course_name": "INSTRUMENTS PER A LA DECISIÓ EN LA INCERTESA",
+      "detail_json": "courses-detail/16_1666_16665213.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665213&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120349",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:course_info": "SDG-08",
+          "sec:references": ["SDG-03", "SDG-08", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-10", "SDG-11"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665214",
+      "course_code": "16_1666_16665214",
+      "course_name": "PROCÉS D'INVESTIGACIÓ",
+      "detail_json": "courses-detail/16_1666_16665214.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665214&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_119857",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-09",
+          "sec:references": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-09",
+          "sec:references": ["SDG-04", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665216",
+      "course_code": "16_1666_16665216",
+      "course_name": "TÈCNIQUES QUALITATIVES DE RECERCA I",
+      "detail_json": "courses-detail/16_1666_16665216.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665216&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_119465",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-09", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-09", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665218",
+      "course_code": "16_1666_16665218",
+      "course_name": "TÈCNIQUES QUANTITATIVES DE RECERCA I",
+      "detail_json": "courses-detail/16_1666_16665218.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665218&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120744",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": "SDG-03",
+          "sec:references": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-08"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-03",
+          "sec:references": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665222",
+      "course_code": "16_1666_16665222",
+      "course_name": "ESTUDIS EN EL MARC DE CONVENIS DE MOBILITAT I",
+      "detail_json": "courses-detail/16_1666_16665222.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665222&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121080",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665223",
+      "course_code": "16_1666_16665223",
+      "course_name": "ESTUDIS EN EL MARC DE CONVENIS DE MOBILITAT II",
+      "detail_json": "courses-detail/16_1666_16665223.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665223&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120350",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665224",
+      "course_code": "16_1666_16665224",
+      "course_name": "ESTUDIS EN EL MARC DE CONVENIS DE MOBILITAT III",
+      "detail_json": "courses-detail/16_1666_16665224.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "12",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665224&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_120956",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1666_16665301",
+      "course_code": "16_1666_16665301",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/16_1666_16665301.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "15",
+      "course_period": "Anual",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1666&assignatura=16665301&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3741_121657",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-13",
+          "sec:any": "SDG-13",
+          "sec:all": "SDG-13"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": "SDG-08"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-15"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-13", "SDG-15"],
+          "sec:all": "SDG-08"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

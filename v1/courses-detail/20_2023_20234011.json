@@ -1,0 +1,3391 @@
+{
+  "document_number": "20_2023_20234011",
+  "course_code": "20_2023_20234011",
+  "course_name": "EDAFOLOGIA I CLIMATOLOGIA",
+  "detail_json": "courses-detail/20_2023_20234011.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 66,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 54,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 66,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 54,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:references": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict access",
+            "n_hits": 2
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "distance learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2
+          },
+          {
+            "feature": "treaty",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "ward",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 4
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "distance learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict access",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "soils",
+            "n_hits": 2
+          },
+          {
+            "feature": "treaty",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          },
+          {
+            "feature": "ward",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "irrigation",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "climate",
+            "n_hits": 6
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "soil",
+            "n_hits": 8
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 44
+          },
+          {
+            "feature": "soil",
+            "n_hits": 26
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "soils",
+            "n_hits": 16
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "climate",
+            "n_hits": 44
+          },
+          {
+            "feature": "soil",
+            "n_hits": 34
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "soils",
+            "n_hits": 16
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 10
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "soil",
+            "n_hits": 34
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "soil",
+            "n_hits": 8
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 44
+          },
+          {
+            "feature": "soil",
+            "n_hits": 26
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "soils",
+            "n_hits": 16
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "climate",
+            "n_hits": 44
+          },
+          {
+            "feature": "soil",
+            "n_hits": 34
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "soils",
+            "n_hits": 16
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 10
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "soil",
+            "n_hits": 34
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "soil",
+            "n_hits": 8
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 44
+          },
+          {
+            "feature": "soil",
+            "n_hits": 26
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "soils",
+            "n_hits": 16
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "climate",
+            "n_hits": 44
+          },
+          {
+            "feature": "soil",
+            "n_hits": 34
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "soils",
+            "n_hits": 16
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 10
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "soil",
+            "n_hits": 34
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "climate",
+            "n_hits": 4
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 28
+          },
+          {
+            "feature": "soil",
+            "n_hits": 18
+          },
+          {
+            "feature": "environment",
+            "n_hits": 14
+          },
+          {
+            "feature": "soils",
+            "n_hits": 14
+          },
+          {
+            "feature": "fao",
+            "n_hits": 8
+          },
+          {
+            "feature": "food",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 6
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 4
+          },
+          {
+            "feature": "water",
+            "n_hits": 4
+          },
+          {
+            "feature": "agriculture and food",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "distance learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "climate",
+            "n_hits": 32
+          },
+          {
+            "feature": "soil",
+            "n_hits": 20
+          },
+          {
+            "feature": "environment",
+            "n_hits": 18
+          },
+          {
+            "feature": "soils",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "fao",
+            "n_hits": 8
+          },
+          {
+            "feature": "food",
+            "n_hits": 8
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 6
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "water",
+            "n_hits": 4
+          },
+          {
+            "feature": "agriculture and food",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 2
+          },
+          {
+            "feature": "distance learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 2
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "climate",
+            "n_hits": 32
+          },
+          {
+            "feature": "soil",
+            "n_hits": 20
+          },
+          {
+            "feature": "environment",
+            "n_hits": 18
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 8
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "agriculture",
+            "n_hits": 8
+          },
+          {
+            "feature": "climate",
+            "n_hits": 6
+          },
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "agriculture",
+            "n_hits": 8
+          },
+          {
+            "feature": "climate",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6
+          },
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "crops",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 2
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "rural",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "climate",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "arid",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 2
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 2
+          },
+          {
+            "feature": "semi",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "soil",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ict access",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "climate",
+            "n_hits": 176,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 104,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 68,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 64,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 20,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 14,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crops",
+            "n_hits": 12,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "arid",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "semi",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fao",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distance learning",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rural",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture and food",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treaty",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ward",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "climate",
+            "n_hits": 182,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 136,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 88,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soils",
+            "n_hits": 64,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 40,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate change",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil resources",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 20,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystem",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climate change planning",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "forestry",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 14,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crops",
+            "n_hits": 12,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fisheries",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "arid",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "climatology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fao",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fertilizers",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "minerals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection forestry",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "semi",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil degradation",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distance learning",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rural",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture and food",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ict access",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treaty",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ward",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "climate",
+            "n_hits": 182,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 136,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 88,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 40,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "irrigation",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

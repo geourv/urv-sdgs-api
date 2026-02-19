@@ -1,0 +1,988 @@
+{
+  "document_number": "16_1621_16214005",
+  "course_code": "16_1621_16214005",
+  "course_name": "INTRODUCCIÓ A LA MACROECONOMIA",
+  "detail_json": "courses-detail/16_1621_16214005.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 52,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 52,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 18
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 20
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 20
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 12
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "parity",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economy",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "parity",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 58,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "money",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "money",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economy",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

@@ -1,0 +1,7273 @@
+{
+  "centre": {
+    "code": "525",
+    "name": "Facultat de Ciències Jurídiques"
+  },
+  "programme": {
+    "code": "3677",
+    "name": "Advocacia i Procura (2023)"
+  },
+  "n_courses": 15,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 26
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 186
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 186
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 66
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 78
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 246,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 136,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 50,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 264,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 138,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 126,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 124,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 90,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 86,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 48,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 46,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 170,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 40,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 570,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 298,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 216,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 184,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 174,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 130,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 128,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 76,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 72,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 570,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 298,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 216,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 184,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 174,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 130,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 128,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 76,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 72,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 40
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 20
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "crime",
+            "n_hits": 8
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "criminal law",
+            "n_hits": 4
+          },
+          {
+            "feature": "health services",
+            "n_hits": 4
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "physical",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          },
+          {
+            "feature": "road",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "criminal",
+            "n_hits": 22
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 12
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "crime",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "criminal",
+            "n_hits": 62
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 28
+          },
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "security",
+            "n_hits": 24
+          },
+          {
+            "feature": "social",
+            "n_hits": 24
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 20
+          },
+          {
+            "feature": "law",
+            "n_hits": 12
+          },
+          {
+            "feature": "crime",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6
+          },
+          {
+            "feature": "criminal law",
+            "n_hits": 4
+          },
+          {
+            "feature": "health services",
+            "n_hits": 4
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "physical",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          },
+          {
+            "feature": "road",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "coasts",
+            "n_hits": 4
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 44
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 20
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "crime",
+            "n_hits": 8
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade union",
+            "n_hits": 6
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "criminal",
+            "n_hits": 22
+          },
+          {
+            "feature": "crime",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "criminal",
+            "n_hits": 66
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 20
+          },
+          {
+            "feature": "crime",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade union",
+            "n_hits": 6
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "public health",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "criminal",
+            "n_hits": 66
+          },
+          {
+            "feature": "crime",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "law",
+            "n_hits": 10
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "justice",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 32
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "equality",
+            "n_hits": 8
+          },
+          {
+            "feature": "health services",
+            "n_hits": 8
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic",
+            "n_hits": 4
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "international law",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "police",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 50
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 36
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 92
+          },
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 40
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 24
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          },
+          {
+            "feature": "justice",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "equality",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "health services",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic",
+            "n_hits": 4
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "international law",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "police",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 92
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "law",
+            "n_hits": 10
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "justice",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 32
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "health services",
+            "n_hits": 8
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic",
+            "n_hits": 4
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "international law",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "police",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 50
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 40
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "crime",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 92
+          },
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 44
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 24
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          },
+          {
+            "feature": "justice",
+            "n_hits": 14
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "health services",
+            "n_hits": 8
+          },
+          {
+            "feature": "business",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "crime",
+            "n_hits": 6
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic",
+            "n_hits": 4
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "international law",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "police",
+            "n_hits": 4
+          },
+          {
+            "feature": "training",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 92
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "health services",
+            "n_hits": 8
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "security",
+            "n_hits": 12
+          },
+          {
+            "feature": "social",
+            "n_hits": 12
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "health services",
+            "n_hits": 8
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "access",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ict",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 56
+          },
+          {
+            "feature": "law",
+            "n_hits": 12
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 108
+          },
+          {
+            "feature": "work",
+            "n_hits": 42
+          },
+          {
+            "feature": "regime",
+            "n_hits": 30
+          },
+          {
+            "feature": "causes",
+            "n_hits": 22
+          },
+          {
+            "feature": "family",
+            "n_hits": 16
+          },
+          {
+            "feature": "activities",
+            "n_hits": 12
+          },
+          {
+            "feature": "company",
+            "n_hits": 12
+          },
+          {
+            "feature": "employment",
+            "n_hits": 12
+          },
+          {
+            "feature": "european union",
+            "n_hits": 12
+          },
+          {
+            "feature": "training",
+            "n_hits": 12
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 8
+          },
+          {
+            "feature": "housing",
+            "n_hits": 8
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "integration",
+            "n_hits": 8
+          },
+          {
+            "feature": "justice",
+            "n_hits": 8
+          },
+          {
+            "feature": "labor",
+            "n_hits": 8
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "rules",
+            "n_hits": 8
+          },
+          {
+            "feature": "disability",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade",
+            "n_hits": 6
+          },
+          {
+            "feature": "working conditions",
+            "n_hits": 6
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal law",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "health services",
+            "n_hits": 4
+          },
+          {
+            "feature": "international law",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "neighborhood",
+            "n_hits": 4
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "alcohol",
+            "n_hits": 2
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "deaths",
+            "n_hits": 2
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2
+          },
+          {
+            "feature": "delivery",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "disabilities",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "people with disabilities",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "social enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 174
+          },
+          {
+            "feature": "european union",
+            "n_hits": 14
+          },
+          {
+            "feature": "international law",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "government",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 294
+          },
+          {
+            "feature": "learning",
+            "n_hits": 58
+          },
+          {
+            "feature": "work",
+            "n_hits": 48
+          },
+          {
+            "feature": "regime",
+            "n_hits": 32
+          },
+          {
+            "feature": "european union",
+            "n_hits": 26
+          },
+          {
+            "feature": "causes",
+            "n_hits": 22
+          },
+          {
+            "feature": "family",
+            "n_hits": 18
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 18
+          },
+          {
+            "feature": "justice",
+            "n_hits": 18
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 14
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 14
+          },
+          {
+            "feature": "activities",
+            "n_hits": 12
+          },
+          {
+            "feature": "company",
+            "n_hits": 12
+          },
+          {
+            "feature": "employment",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "international law",
+            "n_hits": 12
+          },
+          {
+            "feature": "training",
+            "n_hits": 12
+          },
+          {
+            "feature": "rules",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "housing",
+            "n_hits": 8
+          },
+          {
+            "feature": "integration",
+            "n_hits": 8
+          },
+          {
+            "feature": "labor",
+            "n_hits": 8
+          },
+          {
+            "feature": "medical",
+            "n_hits": 8
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "disability",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6
+          },
+          {
+            "feature": "laws",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade",
+            "n_hits": 6
+          },
+          {
+            "feature": "working conditions",
+            "n_hits": 6
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "criminal law",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "government",
+            "n_hits": 4
+          },
+          {
+            "feature": "health services",
+            "n_hits": 4
+          },
+          {
+            "feature": "language",
+            "n_hits": 4
+          },
+          {
+            "feature": "neighborhood",
+            "n_hits": 4
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "alcohol",
+            "n_hits": 2
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "deaths",
+            "n_hits": 2
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2
+          },
+          {
+            "feature": "delivery",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "disabilities",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "people with disabilities",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "social enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 294
+          },
+          {
+            "feature": "work",
+            "n_hits": 48
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 18
+          },
+          {
+            "feature": "justice",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "discrimination",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "violence",
+            "n_hits": 24
+          },
+          {
+            "feature": "resources",
+            "n_hits": 18
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 10
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 10
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 6
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "police",
+            "n_hits": 6
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 4
+          },
+          {
+            "feature": "disability",
+            "n_hits": 4
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "disabilities",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "violence",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 22
+          },
+          {
+            "feature": "gender",
+            "n_hits": 20
+          },
+          {
+            "feature": "resources",
+            "n_hits": 18
+          },
+          {
+            "feature": "business",
+            "n_hits": 14
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 14
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14
+          },
+          {
+            "feature": "justice",
+            "n_hits": 14
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 12
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 10
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 10
+          },
+          {
+            "feature": "urban",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 6
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 6
+          },
+          {
+            "feature": "police",
+            "n_hits": 6
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4
+          },
+          {
+            "feature": "disability",
+            "n_hits": 4
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 4
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 4
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "disabilities",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "land",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "work",
+            "n_hits": 22
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 14
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14
+          },
+          {
+            "feature": "justice",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "non discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "equal",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "fundamental rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "procedural",
+            "n_hits": 4
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "crime",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental freedoms",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "habeas corpus",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 2
+          },
+          {
+            "feature": "occupational accident",
+            "n_hits": 2
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "presumption of innocence",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "procedural",
+            "n_hits": 4
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "crime",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "manual labour",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "fundamental rights",
+            "n_hits": 10
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "procedural",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 6
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 4
+          },
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "equal",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "guarantees",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental freedoms",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "habeas corpus",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "manual labour",
+            "n_hits": 2
+          },
+          {
+            "feature": "occupational accident",
+            "n_hits": 2
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 2
+          },
+          {
+            "feature": "presumption of innocence",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to housing",
+            "n_hits": 2
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 2
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 318,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 48,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 38,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equal",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ict",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 186,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 92,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 78,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 54,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 50,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 48,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 34,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health services",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 22,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "police",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disability",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "banking",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal law",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labor",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade union",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "working conditions",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disabilities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "land",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neighborhood",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "procedural",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "alcohol",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "deaths",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "delivery",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental freedoms",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "habeas corpus",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupational accident",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "people with disabilities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "physical",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "presumption of innocence",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "right to housing",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "road",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban housing",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 280,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 120,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "procedural",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "manual labour",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 504,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 320,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 212,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 104,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 102,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 84,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 64,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 62,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 54,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 50,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 48,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health services",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "non discrimination",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 26,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 22,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "police",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "advocacy",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disability",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equal",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "banking",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal law",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ict",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labor",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pregnancy",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "procedural",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "abuse",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "road safety",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade union",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "working conditions",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disabilities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "guarantees",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "land",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neighborhood",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "alcohol",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "breastfeeding",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "deaths",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "delivery",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental freedoms",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "habeas corpus",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "manual labour",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "occupational accident",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "people with disabilities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "physical",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "presumption of innocence",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "right to housing",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "road",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban housing",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 504,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 102,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 84,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 64,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "15_1570_15705101",
+      "course_code": "15_1570_15705101",
+      "course_name": "NORMATIVA COL·LEGIAL, DEONTOLOGIA I TORN D'OFICI",
+      "detail_json": "courses-detail/15_1570_15705101.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1570&assignatura=15705101&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "525_3677_121758",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_119031",
+      "course_code": "525_3677_119031",
+      "course_name": "ESTADA DE PRÀCTIQUES EXTERNES II",
+      "detail_json": "courses-detail/525_3677_119031.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "12",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/119031/guia_docent",
+      "centre_programme_course_code": "525_3677_119031",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_119121",
+      "course_code": "525_3677_119121",
+      "course_name": "PRÀCTICA PROCESSAL PENAL",
+      "detail_json": "courses-detail/525_3677_119121.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "5",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/119121/guia_docent",
+      "centre_programme_course_code": "525_3677_119121",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": "SDG-05",
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": "SDG-05",
+          "sec:references": ["SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-16"],
+          "sec:references": ["SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-05", "SDG-16"],
+          "sec:any": ["SDG-05", "SDG-16"],
+          "sec:all": ["SDG-05", "SDG-16"]
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_119264",
+      "course_code": "525_3677_119264",
+      "course_name": "TREBALL FI DE MÀSTER",
+      "detail_json": "courses-detail/525_3677_119264.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/119264/guia_docent",
+      "centre_programme_course_code": "525_3677_119264",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-05", "SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:competences": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_119731",
+      "course_code": "525_3677_119731",
+      "course_name": "PRÀCTIQUES JURÍDIQUES",
+      "detail_json": "courses-detail/525_3677_119731.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/119731/guia_docent",
+      "centre_programme_course_code": "525_3677_119731",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-10", "SDG-16"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-01", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_120421",
+      "course_code": "525_3677_120421",
+      "course_name": "PRÀCTICA TRIBUTÀRIA I MERCANTIL PER A L'EXERCICI DE L'ADVOCACIA I LA PROCURA",
+      "detail_json": "courses-detail/525_3677_120421.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/120421/guia_docent",
+      "centre_programme_course_code": "525_3677_120421",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_120550",
+      "course_code": "525_3677_120550",
+      "course_name": "ESTADA DE PRÀCTIQUES EXTERNES I",
+      "detail_json": "courses-detail/525_3677_120550.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "12",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/120550/guia_docent",
+      "centre_programme_course_code": "525_3677_120550",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_121620",
+      "course_code": "525_3677_121620",
+      "course_name": "PRÀCTICA PROCESSAL GENERAL",
+      "detail_json": "courses-detail/525_3677_121620.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/121620/guia_docent",
+      "centre_programme_course_code": "525_3677_121620",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-08",
+          "sec:course_info": ["SDG-01", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-08", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_121775",
+      "course_code": "525_3677_121775",
+      "course_name": "PRÀCTICA PROFESSIONAL I TÈCNIQUES DE COMUNICACIÓ I PROBATÒRIES",
+      "detail_json": "courses-detail/525_3677_121775.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/121775/guia_docent",
+      "centre_programme_course_code": "525_3677_121775",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-16"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": ["SDG-04", "SDG-05"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-11", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-05", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_121776",
+      "course_code": "525_3677_121776",
+      "course_name": "PRÀCTICA ADMINISTRATIVA I CONTENCIOSA-ADMINISTRATIVA",
+      "detail_json": "courses-detail/525_3677_121776.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "8",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/121776/guia_docent",
+      "centre_programme_course_code": "525_3677_121776",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-14",
+          "sec:any": "SDG-14",
+          "sec:all": "SDG-14"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-10",
+          "sec:any": "SDG-10",
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-11"],
+          "sec:all": ["SDG-01", "SDG-08", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-08", "SDG-10", "SDG-11", "SDG-14", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-14", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_121889",
+      "course_code": "525_3677_121889",
+      "course_name": "PRÀCTICA LABORAL I DE L'ORDRE JURISDICCIONAL SOCIAL",
+      "detail_json": "courses-detail/525_3677_121889.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "8",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/121889/guia_docent",
+      "centre_programme_course_code": "525_3677_121889",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-16"]
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-10",
+          "sec:references": ["SDG-01", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-05", "SDG-10"],
+          "sec:references": ["SDG-01", "SDG-03", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-01", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-12"],
+          "sec:any": ["SDG-05", "SDG-08", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:all": "SDG-08"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-03", "SDG-08", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_121961",
+      "course_code": "525_3677_121961",
+      "course_name": "PRÀCTICA CIVIL",
+      "detail_json": "courses-detail/525_3677_121961.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/121961/guia_docent",
+      "centre_programme_course_code": "525_3677_121961",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-11", "SDG-16"],
+          "sec:all": ["SDG-11", "SDG-16"]
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-05",
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-06", "SDG-08", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-05", "SDG-16"],
+          "sec:any": ["SDG-05", "SDG-16"],
+          "sec:all": ["SDG-05", "SDG-16"]
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_122127",
+      "course_code": "525_3677_122127",
+      "course_name": "PRÀCTICA PENAL",
+      "detail_json": "courses-detail/525_3677_122127.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/122127/guia_docent",
+      "centre_programme_course_code": "525_3677_122127",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-11", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-03", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_122128",
+      "course_code": "525_3677_122128",
+      "course_name": "PRÀCTICA CONSTITUCIONAL, EUROPEA I INTERNACIONAL",
+      "detail_json": "courses-detail/525_3677_122128.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/122128/guia_docent",
+      "centre_programme_course_code": "525_3677_122128",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:references": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:elsevier": {
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-04", "SDG-06", "SDG-08", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-08", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-05", "SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-01", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-05", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3677_122188",
+      "course_code": "525_3677_122188",
+      "course_name": "PRÀCTICA PROCESSAL CIVIL",
+      "detail_json": "courses-detail/525_3677_122188.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3677/assignatures/122188/guia_docent",
+      "centre_programme_course_code": "525_3677_122188",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": ["SDG-01", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

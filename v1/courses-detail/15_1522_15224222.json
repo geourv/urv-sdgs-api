@@ -1,0 +1,502 @@
+{
+  "document_number": "15_1522_15224222",
+  "course_code": "15_1522_15224222",
+  "course_name": "ESTUDIS EN EL MARC DE CONVENIS DE MOBILITAT",
+  "detail_json": "courses-detail/15_1522_15224222.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:course_info": [
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 4
+          },
+          {
+            "feature": "students",
+            "n_hits": 2
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "universities",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:course_info": [
+          {
+            "feature": "teaching",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "teaching",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "teaching",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "students",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teachers",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "universities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

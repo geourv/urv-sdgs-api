@@ -1,0 +1,6698 @@
+{
+  "centre": {
+    "code": "526",
+    "name": "Facultat d'Economia i Empresa"
+  },
+  "programme": {
+    "code": "3728",
+    "name": "Doble titulació de grau en Administració i Direcció d'Empreses i en Màrqueting (2021)"
+  },
+  "n_courses": 52,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 60
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 54,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 44,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 48,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 34,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 34,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 184,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 130,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 112,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 90,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 78,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 74,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 40,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 184,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 130,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 112,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 96,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "information and communication technologies access",
+            "n_hits": 2
+          },
+          {
+            "feature": "world trade",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 12
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "information and communication technologies access",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          },
+          {
+            "feature": "world trade",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "agriculture",
+            "n_hits": 2
+          },
+          {
+            "feature": "export",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "subsidies",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "agriculture",
+            "n_hits": 2
+          },
+          {
+            "feature": "export",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "subsidies",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "agriculture",
+            "n_hits": 2
+          },
+          {
+            "feature": "export",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "subsidies",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "money",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "trade",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "money",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 16
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 8
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "money",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "trade",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 16
+          },
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 8
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "money",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "money",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "economy",
+            "n_hits": 14
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 8
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 6
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "growth",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "money",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 18
+          },
+          {
+            "feature": "company",
+            "n_hits": 14
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "language",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "finance",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "trade",
+            "n_hits": 32
+          },
+          {
+            "feature": "policy",
+            "n_hits": 24
+          },
+          {
+            "feature": "company",
+            "n_hits": 22
+          },
+          {
+            "feature": "economy",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "growth",
+            "n_hits": 6
+          },
+          {
+            "feature": "development",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade policy",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "equity",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "macroeconomic policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "wealth",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "company",
+            "n_hits": 6
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "finance",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "trade",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "company",
+            "n_hits": 42
+          },
+          {
+            "feature": "trade",
+            "n_hits": 42
+          },
+          {
+            "feature": "learning",
+            "n_hits": 24
+          },
+          {
+            "feature": "policy",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 22
+          },
+          {
+            "feature": "economy",
+            "n_hits": 20
+          },
+          {
+            "feature": "policies",
+            "n_hits": 14
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 6
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6
+          },
+          {
+            "feature": "growth",
+            "n_hits": 6
+          },
+          {
+            "feature": "language",
+            "n_hits": 6
+          },
+          {
+            "feature": "aids",
+            "n_hits": 4
+          },
+          {
+            "feature": "finance",
+            "n_hits": 4
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "money",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade policy",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2
+          },
+          {
+            "feature": "equity",
+            "n_hits": 2
+          },
+          {
+            "feature": "financial risk",
+            "n_hits": 2
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "macroeconomic policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "wealth",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "company",
+            "n_hits": 42
+          },
+          {
+            "feature": "trade",
+            "n_hits": 42
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "business",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "class",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "world trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "finance",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "trade",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "equity",
+            "n_hits": 4
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "dumping",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "finance",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "business",
+            "n_hits": 22
+          },
+          {
+            "feature": "trade",
+            "n_hits": 20
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16
+          },
+          {
+            "feature": "resources",
+            "n_hits": 12
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "class",
+            "n_hits": 4
+          },
+          {
+            "feature": "equity",
+            "n_hits": 4
+          },
+          {
+            "feature": "finance",
+            "n_hits": 4
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "world trade",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "aids",
+            "n_hits": 2
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "dumping",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 22
+          },
+          {
+            "feature": "trade",
+            "n_hits": 20
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "access to information",
+            "n_hits": 4
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "access to information",
+            "n_hits": 4
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 54,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world trade",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "finance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "information and communication technologies access",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 52,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 26,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "money",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equity",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade policy",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dumping",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "export",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "financial risk",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "macroeconomic policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "subsidies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wealth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "trade",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "finance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "trade",
+            "n_hits": 80,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 54,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 46,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic growth",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour rights",
+            "n_hits": 26,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour market",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "monetary",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aids",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "money",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "finance",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unemployment rate",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equity",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gdp growth",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productivity",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "world trade",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "financial management",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade policy",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decision making",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "dumping",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "export",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "financial risk",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gdp",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "information and communication technologies access",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "macroeconomic policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "participation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "subsidies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teamwork",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wealth",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "trade",
+            "n_hits": 80,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 46,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "16_1693_16934009",
+      "course_code": "16_1693_16934009",
+      "course_name": "IDIOMA MODERN",
+      "detail_json": "courses-detail/16_1693_16934009.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934009&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119778",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934010",
+      "course_code": "16_1693_16934010",
+      "course_name": "INFORMÀTICA APLICADA AL MÀRQUETING",
+      "detail_json": "courses-detail/16_1693_16934010.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934010&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119707",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934011",
+      "course_code": "16_1693_16934011",
+      "course_name": "HISTÒRIA ECONÒMICA",
+      "detail_json": "courses-detail/16_1693_16934011.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934011&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122709",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934014",
+      "course_code": "16_1693_16934014",
+      "course_name": "RESPONSABILITAT DE MÀRQUETING SOCIAL I CORPORATIU",
+      "detail_json": "courses-detail/16_1693_16934014.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934014&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122712",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934104",
+      "course_code": "16_1693_16934104",
+      "course_name": "MICROECONOMIA",
+      "detail_json": "courses-detail/16_1693_16934104.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934104&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122249",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-02"],
+          "sec:any": ["SDG-01", "SDG-02"],
+          "sec:all": ["SDG-01", "SDG-02"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-15"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934106",
+      "course_code": "16_1693_16934106",
+      "course_name": "DIRECCIÓ D'OPERACIONS",
+      "detail_json": "courses-detail/16_1693_16934106.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934106&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_118944",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934107",
+      "course_code": "16_1693_16934107",
+      "course_name": "MATEMÀTIQUES DE LES OPERACIONS FINANCERES",
+      "detail_json": "courses-detail/16_1693_16934107.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934107&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119471",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934109",
+      "course_code": "16_1693_16934109",
+      "course_name": "DIRECCIÓ FINANCERA: INVERSIÓ",
+      "detail_json": "courses-detail/16_1693_16934109.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934109&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_121802",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-03", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934110",
+      "course_code": "16_1693_16934110",
+      "course_name": "ESTADÍSTICA II",
+      "detail_json": "courses-detail/16_1693_16934110.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934110&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_121083",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934111",
+      "course_code": "16_1693_16934111",
+      "course_name": "DIRECCIÓ ESTRATÈGICA DE MÀRQUETING",
+      "detail_json": "courses-detail/16_1693_16934111.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934111&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_121197",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-11", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-12",
+          "sec:any": "SDG-12",
+          "sec:all": "SDG-12"
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-12"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-09", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-09", "SDG-10", "SDG-11", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934112",
+      "course_code": "16_1693_16934112",
+      "course_name": "MACROECONOMIA",
+      "detail_json": "courses-detail/16_1693_16934112.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934112&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_120184",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-08", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934113",
+      "course_code": "16_1693_16934113",
+      "course_name": "COMPTABILITAT DE GESTIÓ",
+      "detail_json": "courses-detail/16_1693_16934113.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934113&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122165",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934114",
+      "course_code": "16_1693_16934114",
+      "course_name": "FISCALITAT",
+      "detail_json": "courses-detail/16_1693_16934114.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934114&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_121530",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:course_info": ["SDG-01", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934115",
+      "course_code": "16_1693_16934115",
+      "course_name": "DIRECCIÓ FINANCERA: FINANÇAMENT",
+      "detail_json": "courses-detail/16_1693_16934115.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934115&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119276",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-17",
+          "sec:any": "SDG-17",
+          "sec:all": "SDG-17"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-08", "SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": ["SDG-01", "SDG-08"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934116",
+      "course_code": "16_1693_16934116",
+      "course_name": "ECONOMIA MUNDIAL",
+      "detail_json": "courses-detail/16_1693_16934116.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934116&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_118633",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": "SDG-08"
+        },
+        "sys:aurora": {
+          "sec:course_info": ["SDG-02", "SDG-08"],
+          "sec:any": ["SDG-02", "SDG-08"],
+          "sec:all": ["SDG-02", "SDG-08"]
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-08", "SDG-09"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934117",
+      "course_code": "16_1693_16934117",
+      "course_name": "DIRECCIÓ ESTRATÈGICA",
+      "detail_json": "courses-detail/16_1693_16934117.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934117&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119790",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-08", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-10", "SDG-15"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-08", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-15"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-10"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-08", "SDG-10", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934118",
+      "course_code": "16_1693_16934118",
+      "course_name": "GESTIÓ DE LA QUALITAT",
+      "detail_json": "courses-detail/16_1693_16934118.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934118&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_121703",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-08", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02"],
+          "sec:references": ["SDG-02", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:references": ["SDG-02", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": "SDG-10"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934119",
+      "course_code": "16_1693_16934119",
+      "course_name": "INVESTIGACIÓ DE MERCATS I APLICACIONS",
+      "detail_json": "courses-detail/16_1693_16934119.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934119&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_118351",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934120",
+      "course_code": "16_1693_16934120",
+      "course_name": "POLÍTICA DE PRODUCTE",
+      "detail_json": "courses-detail/16_1693_16934120.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934120&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119783",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934121",
+      "course_code": "16_1693_16934121",
+      "course_name": "POLÍTICA DE DISTRIBUCIÓ",
+      "detail_json": "courses-detail/16_1693_16934121.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934121&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119751",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934122",
+      "course_code": "16_1693_16934122",
+      "course_name": "GESTIÓ ESTRATÈGICA DE LA MARCA",
+      "detail_json": "courses-detail/16_1693_16934122.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934122&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119773",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934123",
+      "course_code": "16_1693_16934123",
+      "course_name": "INVESTIGACIÓ DE MERCATS II",
+      "detail_json": "courses-detail/16_1693_16934123.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934123&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119711",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934124",
+      "course_code": "16_1693_16934124",
+      "course_name": "POLÍTICA DE PREUS I COSTOS",
+      "detail_json": "courses-detail/16_1693_16934124.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934124&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119712",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934125",
+      "course_code": "16_1693_16934125",
+      "course_name": "TÈCNIQUES DE NEGOCIACIÓ COMERCIAL",
+      "detail_json": "courses-detail/16_1693_16934125.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934125&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119779",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934126",
+      "course_code": "16_1693_16934126",
+      "course_name": "MÀRQUETING RELACIONAL I DIRECTE",
+      "detail_json": "courses-detail/16_1693_16934126.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934126&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119780",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934127",
+      "course_code": "16_1693_16934127",
+      "course_name": "MÈTODES DE DECISIÓ APLICATS AL MÀRQUETING",
+      "detail_json": "courses-detail/16_1693_16934127.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934127&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119744",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934128",
+      "course_code": "16_1693_16934128",
+      "course_name": "MÀRQUETING I SISTEMES D'INFORMACIÓ APLICATS",
+      "detail_json": "courses-detail/16_1693_16934128.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934128&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119753",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934129",
+      "course_code": "16_1693_16934129",
+      "course_name": "COMUNICACIÓ I PUBLICITAT",
+      "detail_json": "courses-detail/16_1693_16934129.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934129&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119810",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934130",
+      "course_code": "16_1693_16934130",
+      "course_name": "COMPORTAMENT DEL CONSUMIDOR I",
+      "detail_json": "courses-detail/16_1693_16934130.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934130&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119747",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934131",
+      "course_code": "16_1693_16934131",
+      "course_name": "DIRECCIÓ DE VENDES",
+      "detail_json": "courses-detail/16_1693_16934131.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934131&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119709",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934132",
+      "course_code": "16_1693_16934132",
+      "course_name": "DIRECCIÓ DE MÀRQUETING INTERNACIONAL",
+      "detail_json": "courses-detail/16_1693_16934132.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934132&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119748",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934133",
+      "course_code": "16_1693_16934133",
+      "course_name": "ESTRATÈGIES DE MÀRQUETING DIGITAL",
+      "detail_json": "courses-detail/16_1693_16934133.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934133&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119788",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934134",
+      "course_code": "16_1693_16934134",
+      "course_name": "CREACIÓ D'EMPRESES",
+      "detail_json": "courses-detail/16_1693_16934134.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934134&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119806",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934135",
+      "course_code": "16_1693_16934135",
+      "course_name": "COMPORTAMENT DEL CONSUMIDOR II",
+      "detail_json": "courses-detail/16_1693_16934135.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934135&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119808",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934136",
+      "course_code": "16_1693_16934136",
+      "course_name": "DIRECCIÓ DE RECURSOS HUMANS",
+      "detail_json": "courses-detail/16_1693_16934136.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934136&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_119776",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934137",
+      "course_code": "16_1693_16934137",
+      "course_name": "PLA DE MÀRQUETING",
+      "detail_json": "courses-detail/16_1693_16934137.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934137&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122685",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934138",
+      "course_code": "16_1693_16934138",
+      "course_name": "ANÀLISI DELS ESTATS FINANCERS",
+      "detail_json": "courses-detail/16_1693_16934138.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934138&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_121803",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-03", "SDG-04"],
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-17"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:course_info": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934201",
+      "course_code": "16_1693_16934201",
+      "course_name": "GESTIÓ DE L'EXPERIÈNCIA DEL CLIENT",
+      "detail_json": "courses-detail/16_1693_16934201.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934201&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122679",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934202",
+      "course_code": "16_1693_16934202",
+      "course_name": "NEUROMÀRQUETING",
+      "detail_json": "courses-detail/16_1693_16934202.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934202&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122677",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934203",
+      "course_code": "16_1693_16934203",
+      "course_name": "COMERÇ ELECTRÒNIC",
+      "detail_json": "courses-detail/16_1693_16934203.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934203&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122698",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934204",
+      "course_code": "16_1693_16934204",
+      "course_name": "MÀRQUETING EN DISPOSITIUS MÒBILS",
+      "detail_json": "courses-detail/16_1693_16934204.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934204&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122700",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934205",
+      "course_code": "16_1693_16934205",
+      "course_name": "MÈTRIQUES I ANALÍTIQUES EN MÀRQUETING DIGITAL",
+      "detail_json": "courses-detail/16_1693_16934205.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934205&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122701",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934206",
+      "course_code": "16_1693_16934206",
+      "course_name": "INTEL·LIGÈNCIA DE NEGOCI EN ENTORNS DIGITALS",
+      "detail_json": "courses-detail/16_1693_16934206.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934206&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122680",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934207",
+      "course_code": "16_1693_16934207",
+      "course_name": "CREATIVITAT I INNOVACIÓ DIGITAL",
+      "detail_json": "courses-detail/16_1693_16934207.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934207&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122665",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934208",
+      "course_code": "16_1693_16934208",
+      "course_name": "MODELS DE NEGOCI EN L'ECONOMIA DIGITAL",
+      "detail_json": "courses-detail/16_1693_16934208.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934208&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122663",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934211",
+      "course_code": "16_1693_16934211",
+      "course_name": "SEMINARIS D'INFORMÀTICA I (BASES DE DADES RELACIONALS EN ENTORNS DIGITALS)",
+      "detail_json": "courses-detail/16_1693_16934211.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934211&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122683",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934212",
+      "course_code": "16_1693_16934212",
+      "course_name": "SEMINARIS D'INFORMÀTICA II ( ANÀLISI DE DADES PELS NEGOCIS AMB SPSS)",
+      "detail_json": "courses-detail/16_1693_16934212.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934212&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122664",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934213",
+      "course_code": "16_1693_16934213",
+      "course_name": "EL NOU MÀRQUETING DE SERVEIS",
+      "detail_json": "courses-detail/16_1693_16934213.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "4.5",
+      "course_period": "Convocatòries GE i J (1r quadrimestre)",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934213&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122671",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934301",
+      "course_code": "16_1693_16934301",
+      "course_name": "TREBALL DE FI DE GRAU (ADE)",
+      "detail_json": "courses-detail/16_1693_16934301.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "TFG",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934301&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122904",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934302",
+      "course_code": "16_1693_16934302",
+      "course_name": "TREBALL DE FI DE GRAU (MÀRQUETING)",
+      "detail_json": "courses-detail/16_1693_16934302.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "TFG",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934302&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122707",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934401",
+      "course_code": "16_1693_16934401",
+      "course_name": "PRÀCTIQUES ACADÈMIQUES EXTERNES (URV)",
+      "detail_json": "courses-detail/16_1693_16934401.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "24",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934401&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122642",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "16_1693_16934402",
+      "course_code": "16_1693_16934402",
+      "course_name": "PRÀCTIQUES ACADÈMIQUES EXTERNES (ESIC)",
+      "detail_json": "courses-detail/16_1693_16934402.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "24",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Prac Externes",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=16&ensenyament=1693&assignatura=16934402&any_academic=2025_26&idioma=cat&modalitat=p",
+      "centre_programme_course_code": "526_3728_122684",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

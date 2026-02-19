@@ -1,0 +1,6927 @@
+{
+  "centre": {
+    "code": "522",
+    "name": "Facultat de Lletres"
+  },
+  "programme": {
+    "code": "3708",
+    "name": "Grau en Periodisme (2024)"
+  },
+  "n_courses": 18,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 28
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 180
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 180
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 132
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 162
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 162
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 288,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 92,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 90,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 84,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 66,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 96,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 66,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 44,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 38,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 126,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 124,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 88,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 72,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 338,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 280,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 236,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 232,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 224,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 210,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 138,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 98,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 74,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 38,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 338,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 280,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 236,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 232,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 224,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 210,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 138,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 98,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 74,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 38,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 38
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 20
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "professional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "societies",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "war",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "social",
+            "n_hits": 2
+          },
+          {
+            "feature": "societies",
+            "n_hits": 2
+          },
+          {
+            "feature": "socio",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "crime",
+            "n_hits": 2
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 38
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 20
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "societies",
+            "n_hits": 4
+          },
+          {
+            "feature": "war",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "crime",
+            "n_hits": 2
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "professional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "social",
+            "n_hits": 2
+          },
+          {
+            "feature": "socio",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "war",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "socio",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "crime",
+            "n_hits": 2
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "war",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 2
+          },
+          {
+            "feature": "crime",
+            "n_hits": 2
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "press freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "socio",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 72
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "law",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 72
+          },
+          {
+            "feature": "gender",
+            "n_hits": 20
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "economics",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "law",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "internet",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "economics",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 72
+          },
+          {
+            "feature": "gender",
+            "n_hits": 14
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "advertising campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 14
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "internet",
+            "n_hits": 8
+          },
+          {
+            "feature": "law",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 8
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 72
+          },
+          {
+            "feature": "gender",
+            "n_hits": 26
+          },
+          {
+            "feature": "society",
+            "n_hits": 26
+          },
+          {
+            "feature": "business",
+            "n_hits": 12
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "economy",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "economics",
+            "n_hits": 10
+          },
+          {
+            "feature": "internet",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "law",
+            "n_hits": 8
+          },
+          {
+            "feature": "school",
+            "n_hits": 8
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "production",
+            "n_hits": 6
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 6
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "advertising campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 12
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "economics",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 72
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 72
+          },
+          {
+            "feature": "gender",
+            "n_hits": 18
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 10
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "gender",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "language",
+            "n_hits": 40
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "building",
+            "n_hits": 10
+          },
+          {
+            "feature": "company",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "politics",
+            "n_hits": 2
+          },
+          {
+            "feature": "professional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "language",
+            "n_hits": 38
+          },
+          {
+            "feature": "law",
+            "n_hits": 22
+          },
+          {
+            "feature": "society",
+            "n_hits": 14
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 10
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 10
+          },
+          {
+            "feature": "government",
+            "n_hits": 10
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8
+          },
+          {
+            "feature": "european union",
+            "n_hits": 8
+          },
+          {
+            "feature": "internet",
+            "n_hits": 8
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "family",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 4
+          },
+          {
+            "feature": "parents",
+            "n_hits": 4
+          },
+          {
+            "feature": "politics",
+            "n_hits": 4
+          },
+          {
+            "feature": "social change",
+            "n_hits": 4
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 2
+          },
+          {
+            "feature": "china",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "language management",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "language",
+            "n_hits": 44
+          },
+          {
+            "feature": "internet",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "law",
+            "n_hits": 10
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4
+          },
+          {
+            "feature": "politics",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "building",
+            "n_hits": 2
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "global governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "international policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "language",
+            "n_hits": 122
+          },
+          {
+            "feature": "learning",
+            "n_hits": 78
+          },
+          {
+            "feature": "law",
+            "n_hits": 34
+          },
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "internet",
+            "n_hits": 22
+          },
+          {
+            "feature": "gender",
+            "n_hits": 20
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 18
+          },
+          {
+            "feature": "organization",
+            "n_hits": 16
+          },
+          {
+            "feature": "company",
+            "n_hits": 14
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 14
+          },
+          {
+            "feature": "building",
+            "n_hits": 12
+          },
+          {
+            "feature": "development",
+            "n_hits": 12
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "economics",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "european union",
+            "n_hits": 10
+          },
+          {
+            "feature": "government",
+            "n_hits": 10
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 8
+          },
+          {
+            "feature": "social change",
+            "n_hits": 8
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 6
+          },
+          {
+            "feature": "training",
+            "n_hits": 6
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 4
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 4
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "family",
+            "n_hits": 4
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "parents",
+            "n_hits": 4
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "who",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "china",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "global governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "international policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2
+          },
+          {
+            "feature": "language management",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "markets",
+            "n_hits": 2
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2
+          },
+          {
+            "feature": "professional development",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "schools",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "language",
+            "n_hits": 122
+          },
+          {
+            "feature": "law",
+            "n_hits": 34
+          },
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "internet",
+            "n_hits": 22
+          },
+          {
+            "feature": "organization",
+            "n_hits": 16
+          },
+          {
+            "feature": "company",
+            "n_hits": 14
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 14
+          },
+          {
+            "feature": "economics",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10
+          },
+          {
+            "feature": "social change",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "produce",
+            "n_hits": 10
+          },
+          {
+            "feature": "production",
+            "n_hits": 6
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "culture",
+            "n_hits": 16
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 10
+          },
+          {
+            "feature": "production",
+            "n_hits": 10
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "poor",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 30
+          },
+          {
+            "feature": "gender",
+            "n_hits": 16
+          },
+          {
+            "feature": "culture",
+            "n_hits": 12
+          },
+          {
+            "feature": "age",
+            "n_hits": 6
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "class",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "society",
+            "n_hits": 48
+          },
+          {
+            "feature": "culture",
+            "n_hits": 32
+          },
+          {
+            "feature": "gender",
+            "n_hits": 32
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "business",
+            "n_hits": 16
+          },
+          {
+            "feature": "production",
+            "n_hits": 16
+          },
+          {
+            "feature": "produce",
+            "n_hits": 12
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 10
+          },
+          {
+            "feature": "age",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "research",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 6
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 4
+          },
+          {
+            "feature": "class",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4
+          },
+          {
+            "feature": "school",
+            "n_hits": 4
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "poor",
+            "n_hits": 2
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "society",
+            "n_hits": 48
+          },
+          {
+            "feature": "culture",
+            "n_hits": 32
+          },
+          {
+            "feature": "environment",
+            "n_hits": 20
+          },
+          {
+            "feature": "business",
+            "n_hits": 16
+          },
+          {
+            "feature": "research",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "advertising campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "communication networks",
+            "n_hits": 2
+          },
+          {
+            "feature": "deliberative democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "gangs",
+            "n_hits": 2
+          },
+          {
+            "feature": "global governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "participatory",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "crime",
+            "n_hits": 4
+          },
+          {
+            "feature": "advertising campaign",
+            "n_hits": 2
+          },
+          {
+            "feature": "communication networks",
+            "n_hits": 2
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2
+          },
+          {
+            "feature": "deliberative democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "gangs",
+            "n_hits": 2
+          },
+          {
+            "feature": "global governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "participatory",
+            "n_hits": 2
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 332,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 62,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 40,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "schools",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "advertising campaign",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "campaign",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "professional development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "societies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "language",
+            "n_hits": 38,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "war",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "press freedom",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "socio",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parents",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "china",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "poor",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "societies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 70,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 54,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 44,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 18,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication networks",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "deliberative democracy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gangs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "participatory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 332,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 122,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 118,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 116,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 52,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 44,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "discrimination",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "school",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprises",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "enterprise",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethics",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "capitalism",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crime",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "schools",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "war",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic inequality",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "press freedom",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technological evolution",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "advertising campaign",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "campaign",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutional",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "markets",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parents",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "professional development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "societies",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "socio",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "china",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication networks",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communication technologies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "constitutional guarantees",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "deliberative democracy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "federation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gangs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labor",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "landscape",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "narratives",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organizations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "participatory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "poor",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reduction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "language",
+            "n_hits": 122,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 118,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 52,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "522_3708_118500",
+      "course_code": "522_3708_118500",
+      "course_name": "EXPRESSIÓ ORAL I LOCUCIÓ",
+      "detail_json": "courses-detail/522_3708_118500.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/118500/guia_docent",
+      "centre_programme_course_code": "522_3708_118500",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-11", "SDG-15"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-11"],
+          "sec:all": ["SDG-01", "SDG-02"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-11", "SDG-15"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_118540",
+      "course_code": "522_3708_118540",
+      "course_name": "REDACCIÓ PER A PROFESSIONALS DE LA COMUNICACIÓ (CASTELLÀ)",
+      "detail_json": "courses-detail/522_3708_118540.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/118540/guia_docent",
+      "centre_programme_course_code": "522_3708_118540",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-02", "SDG-11"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-10", "SDG-11"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-11"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_118864",
+      "course_code": "522_3708_118864",
+      "course_name": "SISTEMA JURÍDIC-POLÍTIC",
+      "detail_json": "courses-detail/522_3708_118864.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/118864/guia_docent",
+      "centre_programme_course_code": "522_3708_118864",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": ["SDG-04", "SDG-05"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-16", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10"],
+          "sec:course_info": ["SDG-11", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-16", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-06", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_119041",
+      "course_code": "522_3708_119041",
+      "course_name": "FONAMENTS DE LA COMUNICACIÓ",
+      "detail_json": "courses-detail/522_3708_119041.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/119041/guia_docent",
+      "centre_programme_course_code": "522_3708_119041",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-11"],
+          "sec:all": ["SDG-03", "SDG-11"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-05", "SDG-10"],
+          "sec:references": ["SDG-07", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-07", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-03", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-07", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_119070",
+      "course_code": "522_3708_119070",
+      "course_name": "ESTRUCTURA I CANVI SOCIAL",
+      "detail_json": "courses-detail/522_3708_119070.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/119070/guia_docent",
+      "centre_programme_course_code": "522_3708_119070",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-10",
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-10",
+          "sec:any": "SDG-10",
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-14"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-14", "SDG-16"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:references": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-14"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-14", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_120658",
+      "course_code": "522_3708_120658",
+      "course_name": "PROJECTES DE DISSENY GRÀFIC",
+      "detail_json": "courses-detail/522_3708_120658.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/120658/guia_docent",
+      "centre_programme_course_code": "522_3708_120658",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-12"],
+          "sec:references": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-09", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-12"],
+          "sec:course_info": ["SDG-01", "SDG-02"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-12"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:references": ["SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_120883",
+      "course_code": "522_3708_120883",
+      "course_name": "HISTÒRIA I ESTRUCTURA DE LA COMUNICACIÓ",
+      "detail_json": "courses-detail/522_3708_120883.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/120883/guia_docent",
+      "centre_programme_course_code": "522_3708_120883",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-14"],
+          "sec:references": ["SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-14", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-01", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-14", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-14", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_121265",
+      "course_code": "522_3708_121265",
+      "course_name": "TECNOLOGIA I LLENGUATGES AUDIOVISUALS",
+      "detail_json": "courses-detail/522_3708_121265.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/121265/guia_docent",
+      "centre_programme_course_code": "522_3708_121265",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": "SDG-09",
+          "sec:references": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-12", "SDG-13"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-12", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-09", "SDG-12", "SDG-13"],
+          "sec:references": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-12", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_121779",
+      "course_code": "522_3708_121779",
+      "course_name": "REDACCIÓ PER A PROFESSIONALS DE LA COMUNICACIÓ (CATALÀ)",
+      "detail_json": "courses-detail/522_3708_121779.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/121779/guia_docent",
+      "centre_programme_course_code": "522_3708_121779",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-11"],
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-11"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-02", "SDG-11"],
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-02", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-11"],
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-11"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_121904",
+      "course_code": "522_3708_121904",
+      "course_name": "MÓN ACTUAL",
+      "detail_json": "courses-detail/522_3708_121904.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/121904/guia_docent",
+      "centre_programme_course_code": "522_3708_121904",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": ["SDG-16", "SDG-17"],
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-16",
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-16", "SDG-17"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_121964",
+      "course_code": "522_3708_121964",
+      "course_name": "CORRENTS ESTÈTICS CONTEMPORANIS",
+      "detail_json": "courses-detail/522_3708_121964.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/121964/guia_docent",
+      "centre_programme_course_code": "522_3708_121964",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": "SDG-03",
+          "sec:references": ["SDG-05", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:references": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-10"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_122595",
+      "course_code": "522_3708_122595",
+      "course_name": "OPINIÓ PÚBLICA",
+      "detail_json": "courses-detail/522_3708_122595.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/122595/guia_docent",
+      "centre_programme_course_code": "522_3708_122595",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-09", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-02",
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-09", "SDG-16"],
+          "sec:all": ["SDG-09", "SDG-16"]
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_122605",
+      "course_code": "522_3708_122605",
+      "course_name": "TEORIA I PRÀCTICA DEL PERIODISME",
+      "detail_json": "courses-detail/522_3708_122605.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/122605/guia_docent",
+      "centre_programme_course_code": "522_3708_122605",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:course_info": ["SDG-04", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-05", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-02", "SDG-05", "SDG-10", "SDG-12"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-12"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-04", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-05", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-02", "SDG-12"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_122784",
+      "course_code": "522_3708_122784",
+      "course_name": "EMPRENEDORIA I GESTIÓ D'EMPRESES DE COMUNICACIÓ",
+      "detail_json": "courses-detail/522_3708_122784.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/122784/guia_docent",
+      "centre_programme_course_code": "522_3708_122784",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": "SDG-08"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_122805",
+      "course_code": "522_3708_122805",
+      "course_name": "PROJECTES MULTIMÈDIA",
+      "detail_json": "courses-detail/522_3708_122805.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/122805/guia_docent",
+      "centre_programme_course_code": "522_3708_122805",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-12"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-12"],
+          "sec:any": ["SDG-08", "SDG-12"],
+          "sec:all": ["SDG-08", "SDG-12"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-12"],
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_122883",
+      "course_code": "522_3708_122883",
+      "course_name": "FONAMENTS DE LA PUBLICITAT I LES RELACIONS PÚBLIQUES",
+      "detail_json": "courses-detail/522_3708_122883.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/122883/guia_docent",
+      "centre_programme_course_code": "522_3708_122883",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": "SDG-10",
+          "sec:references": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-10",
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_122891",
+      "course_code": "522_3708_122891",
+      "course_name": "LLENGUATGE AUDIOVISUAL",
+      "detail_json": "courses-detail/522_3708_122891.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/122891/guia_docent",
+      "centre_programme_course_code": "522_3708_122891",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:references": ["SDG-05", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-12"],
+          "sec:all": "SDG-05"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": ["SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:references": ["SDG-05", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-12"],
+          "sec:all": "SDG-05"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-11", "SDG-16"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-05", "SDG-09", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-09", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10"],
+          "sec:course_info": ["SDG-01", "SDG-12"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-05", "SDG-08", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "522_3708_123004",
+      "course_code": "522_3708_123004",
+      "course_name": "TEORIA DE LA COMUNICACIÓ",
+      "detail_json": "courses-detail/522_3708_123004.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/522/ensenyaments/3708/assignatures/123004/guia_docent",
+      "centre_programme_course_code": "522_3708_123004",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-05",
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:references": "SDG-05",
+          "sec:any": "SDG-05",
+          "sec:all": "SDG-05"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-05",
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-12"],
+          "sec:references": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:references": ["SDG-03", "SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

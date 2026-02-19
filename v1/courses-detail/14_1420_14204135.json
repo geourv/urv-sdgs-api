@@ -1,0 +1,5286 @@
+{
+  "document_number": "14_1420_14204135",
+  "course_code": "14_1420_14204135",
+  "course_name": "PEDIATRIA",
+  "detail_json": "courses-detail/14_1420_14204135.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 72,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 72,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "blood pressure",
+            "n_hits": 2
+          },
+          {
+            "feature": "diet",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "epidemiology",
+            "n_hits": 14
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 8
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "epidemiology",
+            "n_hits": 16
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 8
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "blood pressure",
+            "n_hits": 2
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 2
+          },
+          {
+            "feature": "diet",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "sexual violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "epidemiology",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "public health",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 2
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 2
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 2
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 2
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "infections",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 18
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 16
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 10
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 10
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 8
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 6
+          },
+          {
+            "feature": "depression",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 4
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 4
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 4
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tract",
+            "n_hits": 2
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "patient",
+            "n_hits": 24
+          },
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12
+          },
+          {
+            "feature": "causes",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 4
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "diet",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "treatment",
+            "n_hits": 90
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 74
+          },
+          {
+            "feature": "child",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 22
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 20
+          },
+          {
+            "feature": "infections",
+            "n_hits": 20
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "disease",
+            "n_hits": 16
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 14
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "growth",
+            "n_hits": 10
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 8
+          },
+          {
+            "feature": "infection",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "pediatric",
+            "n_hits": 6
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 2
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "family",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health education",
+            "n_hits": 2
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2
+          },
+          {
+            "feature": "patient",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "clinical practice",
+            "n_hits": 4
+          },
+          {
+            "feature": "infection",
+            "n_hits": 4
+          },
+          {
+            "feature": "pediatrics",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2
+          },
+          {
+            "feature": "pediatric",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "treatment",
+            "n_hits": 102
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 78
+          },
+          {
+            "feature": "child",
+            "n_hits": 28
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 26
+          },
+          {
+            "feature": "patient",
+            "n_hits": 26
+          },
+          {
+            "feature": "disease",
+            "n_hits": 24
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 22
+          },
+          {
+            "feature": "infections",
+            "n_hits": 20
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 18
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 16
+          },
+          {
+            "feature": "fever",
+            "n_hits": 14
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 12
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 12
+          },
+          {
+            "feature": "infection",
+            "n_hits": 12
+          },
+          {
+            "feature": "growth",
+            "n_hits": 10
+          },
+          {
+            "feature": "causes",
+            "n_hits": 8
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "pediatric",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "development",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 4
+          },
+          {
+            "feature": "family",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 4
+          },
+          {
+            "feature": "pediatrics",
+            "n_hits": 4
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 4
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 4
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 4
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 2
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 2
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 2
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "depression",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 2
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 2
+          },
+          {
+            "feature": "diet",
+            "n_hits": 2
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2
+          },
+          {
+            "feature": "education",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health education",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 2
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 2
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 2
+          },
+          {
+            "feature": "premature",
+            "n_hits": 2
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "diagnosis",
+            "n_hits": 78
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "children",
+            "n_hits": 2
+          },
+          {
+            "feature": "class",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 6
+          },
+          {
+            "feature": "education",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "age",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 4
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4
+          },
+          {
+            "feature": "population",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "children",
+            "n_hits": 2
+          },
+          {
+            "feature": "class",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 2
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diet",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "blood pressure",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "treatment",
+            "n_hits": 360,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 296,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 112,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 104,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infections",
+            "n_hits": 88,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 80,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 72,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 72,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 72,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 64,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 64,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fever",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infection",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "depression",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "premature",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tract",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pediatric",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health education",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual violence",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infection",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pediatrics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pediatric",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "treatment",
+            "n_hits": 372,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diagnosis",
+            "n_hits": 300,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemiology",
+            "n_hits": 116,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 110,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infections",
+            "n_hits": 88,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chronic",
+            "n_hits": 82,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 80,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hepatitis",
+            "n_hits": 72,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neonatal",
+            "n_hits": 72,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 64,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hypertension",
+            "n_hits": 64,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fever",
+            "n_hits": 56,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 50,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "childhood",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "etiology",
+            "n_hits": 48,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tuberculosis",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tumors",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infection",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "anemia",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 32,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diarrhea",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "suicide",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "depression",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes mellitus",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetic",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemic",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart disease",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "poliovirus",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prenatal",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "bacterial infections",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child growth",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "congenital",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "education",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fetal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neonatal sepsis",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "oncology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pediatric",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "perinatal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "premature",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prematurity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "radiology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "respiratory",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tract",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tumor",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical practice",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diet",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "paediatric",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pediatrics",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "surgery",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "blood pressure",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health education",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infant",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sexual violence",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "diagnosis",
+            "n_hits": 300,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

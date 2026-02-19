@@ -1,0 +1,2560 @@
+{
+  "document_number": "14_1420_14204140",
+  "course_code": "14_1420_14204140",
+  "course_name": "FARMACOLOGIA GENERAL",
+  "detail_json": "courses-detail/14_1420_14204140.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 70,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 70,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "infectious diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "online",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "infectious diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 12
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 6
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 6
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 2
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 2
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "patient",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drugs",
+            "n_hits": 110
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 36
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 10
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "disease",
+            "n_hits": 4
+          },
+          {
+            "feature": "governments",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 2
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 4
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 4
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "drugs",
+            "n_hits": 114
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 46
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 10
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 10
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 8
+          },
+          {
+            "feature": "disease",
+            "n_hits": 6
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 6
+          },
+          {
+            "feature": "patient",
+            "n_hits": 6
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 4
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "governments",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 2
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 2
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 2
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 2
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 2
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 2
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 2
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 2
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 2
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 46
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "leprosy",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "leprosy",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "leprosy",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "drugs",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "drugs",
+            "n_hits": 330,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 108,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "medicines",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "drugs",
+            "n_hits": 334,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 118,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diseases",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicines",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "antibiotics",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medicine",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infectious diseases",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "disease",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "obesity",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cancer",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diabetes",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "chemotherapy",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "leprosy",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mental illnesses",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "antituberculous",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fertility",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heart failure",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "neoplasm",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patient",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pharmacogenomics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "phosphorus",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "precision medicine",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "clinical pharmacology",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson's",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "asthma",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "parkinson s",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "targets",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 118,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

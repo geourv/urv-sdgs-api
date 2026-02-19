@@ -1,0 +1,5613 @@
+{
+  "centre": {
+    "code": "529",
+    "name": "Facultat d'Enologia"
+  },
+  "programme": {
+    "code": "3812",
+    "name": "Grau en Biotecnologia (2025)"
+  },
+  "n_courses": 20,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 54
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-07",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 38
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 120
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 150
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-02",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 90
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 36
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 48
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 354,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 102,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 62,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 62,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 52,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 106,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 94,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 72,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 64,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 54,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 48,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 384,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 224,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 150,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 138,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 120,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 106,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 100,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 84,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 82,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 56,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 44,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 20,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-15",
+            "n_hits": 224,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 150,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 138,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 120,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 82,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "biological",
+            "n_hits": 10
+          },
+          {
+            "feature": "biochemistry",
+            "n_hits": 2
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "crops",
+            "n_hits": 8
+          },
+          {
+            "feature": "biology",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "protective",
+            "n_hits": 2
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "biological",
+            "n_hits": 10
+          },
+          {
+            "feature": "crops",
+            "n_hits": 8
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biology",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 4
+          },
+          {
+            "feature": "biochemistry",
+            "n_hits": 2
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "protective",
+            "n_hits": 2
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "criminal",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 114
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "biological",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 18
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 12
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biology",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "plants",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emission",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "tree",
+            "n_hits": 4
+          },
+          {
+            "feature": "species",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 114
+          },
+          {
+            "feature": "energy",
+            "n_hits": 18
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 12
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 8
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "plants",
+            "n_hits": 6
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological",
+            "n_hits": 4
+          },
+          {
+            "feature": "biology",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "tree",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "emission",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "species",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 114
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 8
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 6
+          },
+          {
+            "feature": "biological",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 18
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 12
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biology",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "plants",
+            "n_hits": 4
+          },
+          {
+            "feature": "tree",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "acidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "emission",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 10
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "tree",
+            "n_hits": 4
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "species",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 114
+          },
+          {
+            "feature": "energy",
+            "n_hits": 18
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 12
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 10
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 10
+          },
+          {
+            "feature": "society",
+            "n_hits": 10
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "tree",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "plants",
+            "n_hits": 6
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological",
+            "n_hits": 4
+          },
+          {
+            "feature": "biology",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "acidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "emission",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "species",
+            "n_hits": 2
+          },
+          {
+            "feature": "transport",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 114
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "biological",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 18
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 12
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 114
+          },
+          {
+            "feature": "energy",
+            "n_hits": 18
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "biological",
+            "n_hits": 4
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 86
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 18
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 16
+          },
+          {
+            "feature": "language",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "global challenges",
+            "n_hits": 2
+          },
+          {
+            "feature": "organization",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 32
+          },
+          {
+            "feature": "organization",
+            "n_hits": 28
+          },
+          {
+            "feature": "growth",
+            "n_hits": 18
+          },
+          {
+            "feature": "development",
+            "n_hits": 16
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 12
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 12
+          },
+          {
+            "feature": "laws",
+            "n_hits": 12
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 10
+          },
+          {
+            "feature": "crops",
+            "n_hits": 8
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6
+          },
+          {
+            "feature": "integration",
+            "n_hits": 6
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 4
+          },
+          {
+            "feature": "emission",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": ".",
+            "n_hits": 2
+          },
+          {
+            "feature": "acidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "coli",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "crop",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "e",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "infection",
+            "n_hits": 2
+          },
+          {
+            "feature": "language",
+            "n_hits": 2
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "stem",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "tree",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "tree",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 90
+          },
+          {
+            "feature": "energy",
+            "n_hits": 32
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 30
+          },
+          {
+            "feature": "organization",
+            "n_hits": 30
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 24
+          },
+          {
+            "feature": "development",
+            "n_hits": 18
+          },
+          {
+            "feature": "growth",
+            "n_hits": 18
+          },
+          {
+            "feature": "laws",
+            "n_hits": 16
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 12
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 12
+          },
+          {
+            "feature": "crops",
+            "n_hits": 8
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 8
+          },
+          {
+            "feature": "language",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "integration",
+            "n_hits": 6
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 4
+          },
+          {
+            "feature": "emission",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "tree",
+            "n_hits": 4
+          },
+          {
+            "feature": ".",
+            "n_hits": 2
+          },
+          {
+            "feature": "acidity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "coli",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "crop",
+            "n_hits": 2
+          },
+          {
+            "feature": "death",
+            "n_hits": 2
+          },
+          {
+            "feature": "e",
+            "n_hits": 2
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2
+          },
+          {
+            "feature": "food",
+            "n_hits": 2
+          },
+          {
+            "feature": "global challenges",
+            "n_hits": 2
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "infection",
+            "n_hits": 2
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "stem",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "laboratory",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "adaptation",
+            "n_hits": 12
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "animals",
+            "n_hits": 2
+          },
+          {
+            "feature": "plants",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 30
+          },
+          {
+            "feature": "transport",
+            "n_hits": 12
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 10
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 8
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "animals",
+            "n_hits": 4
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "plants",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "species",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "tree",
+            "n_hits": 2
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "species",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          },
+          {
+            "feature": "tree",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "energy",
+            "n_hits": 30
+          },
+          {
+            "feature": "culture",
+            "n_hits": 16
+          },
+          {
+            "feature": "transport",
+            "n_hits": 16
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 14
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 10
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 8
+          },
+          {
+            "feature": "animals",
+            "n_hits": 6
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 6
+          },
+          {
+            "feature": "plants",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "population",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "species",
+            "n_hits": 6
+          },
+          {
+            "feature": "water",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 4
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4
+          },
+          {
+            "feature": "crops",
+            "n_hits": 4
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "food",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "tree",
+            "n_hits": 4
+          },
+          {
+            "feature": "wave",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "technology",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "culture",
+            "n_hits": 16
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "biological diversity",
+            "n_hits": 12
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "biological diversity",
+            "n_hits": 2
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "biological diversity",
+            "n_hits": 14
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 2
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 2
+          },
+          {
+            "feature": "performance",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "biological diversity",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 468,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "plants",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biochemistry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global challenges",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "energy",
+            "n_hits": 118,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 52,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crops",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 28,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "plants",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biology",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "performance",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "emission",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tree",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "acidity",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "species",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": ".",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coli",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crop",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "e",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protective",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stem",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "society",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tree",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "species",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 472,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy",
+            "n_hits": 118,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy efficiency",
+            "n_hits": 52,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological diversity",
+            "n_hits": 38,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecosystems",
+            "n_hits": 36,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crops",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "diversity",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "adaptation",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "genetics",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "plants",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "tree",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "growth",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "animals",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biodiversity",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "bacteria",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biology",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "nutrition",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "population",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biotechnology",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "species",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "emission",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "energy performance",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "language",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning language",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "performance",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "temperature",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biological pollution",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biosecurity",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "food",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "acidity",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "criminal",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "degradation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technology",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wave",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": ".",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "biochemistry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coli",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crop",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "death",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "e",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epigenetics",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "factors",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "freedom",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global challenges",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governments",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "infection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "maternal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protective",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "stem",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "storage",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vitamins",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "laboratory",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "529_3812_122577",
+      "course_code": "529_3812_122577",
+      "course_name": "QUÍMICA II",
+      "detail_json": "courses-detail/529_3812_122577.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122577/guia_docent",
+      "centre_programme_course_code": "529_3812_122577",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-08", "SDG-13"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13"],
+          "sec:all": "SDG-08"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-08", "SDG-13"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122578",
+      "course_code": "529_3812_122578",
+      "course_name": "GENÈTICA",
+      "detail_json": "courses-detail/529_3812_122578.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122578/guia_docent",
+      "centre_programme_course_code": "529_3812_122578",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": ["SDG-04", "SDG-05"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10", "SDG-11"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": ["SDG-04", "SDG-05"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10", "SDG-11"],
+          "sec:course_info": ["SDG-02", "SDG-11"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-02", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-10", "SDG-11"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122601",
+      "course_code": "529_3812_122601",
+      "course_name": "ENGINYERIA BIOQUÍMICA",
+      "detail_json": "courses-detail/529_3812_122601.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122601/guia_docent",
+      "centre_programme_course_code": "529_3812_122601",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-04", "SDG-11", "SDG-12"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-07", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-07", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-11", "SDG-12"],
+          "sec:course_info": ["SDG-07", "SDG-09", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-07", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-12"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-11", "SDG-12"],
+          "sec:course_info": ["SDG-07", "SDG-09", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-07", "SDG-09", "SDG-11", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-12"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122646",
+      "course_code": "529_3812_122646",
+      "course_name": "MATEMÀTIQUES EN L'ÀMBIT DE LES CIÈNCIES EXPERIMENTALS",
+      "detail_json": "courses-detail/529_3812_122646.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122646/guia_docent",
+      "centre_programme_course_code": "529_3812_122646",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-06",
+          "sec:any": ["SDG-04", "SDG-06"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-06",
+          "sec:any": ["SDG-04", "SDG-06"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122659",
+      "course_code": "529_3812_122659",
+      "course_name": "BIOQUÍMICA",
+      "detail_json": "courses-detail/529_3812_122659.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122659/guia_docent",
+      "centre_programme_course_code": "529_3812_122659",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:course_info": ["SDG-07", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-07", "SDG-12", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-07",
+          "sec:any": "SDG-07",
+          "sec:all": "SDG-07"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": "SDG-07",
+          "sec:any": ["SDG-04", "SDG-07", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11"],
+          "sec:course_info": "SDG-07",
+          "sec:any": ["SDG-04", "SDG-07", "SDG-08", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-07",
+          "sec:any": ["SDG-04", "SDG-07"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-07", "SDG-08", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-08"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-02", "SDG-07", "SDG-09", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-02", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-09", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-15",
+          "sec:course_info": "SDG-07",
+          "sec:any": ["SDG-07", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-09", "SDG-11", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122739",
+      "course_code": "529_3812_122739",
+      "course_name": "FÍSICA EN L'ÀMBIT DE LA BIOQUÍMICA I LA BIOTECNOLOGIA",
+      "detail_json": "courses-detail/529_3812_122739.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122739/guia_docent",
+      "centre_programme_course_code": "529_3812_122739",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-07",
+          "sec:course_info": "SDG-07",
+          "sec:any": "SDG-07",
+          "sec:all": "SDG-07"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-07", "SDG-09"],
+          "sec:course_info": ["SDG-07", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-07", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-07"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122746",
+      "course_code": "529_3812_122746",
+      "course_name": "BIOINFORMÀTICA",
+      "detail_json": "courses-detail/529_3812_122746.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122746/guia_docent",
+      "centre_programme_course_code": "529_3812_122746",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": "SDG-15",
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-11", "SDG-15"],
+          "sec:references": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-15",
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-08", "SDG-15"],
+          "sec:all": "SDG-15"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-11", "SDG-15"],
+          "sec:references": ["SDG-08", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122769",
+      "course_code": "529_3812_122769",
+      "course_name": "QUÍMICA I",
+      "detail_json": "courses-detail/529_3812_122769.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122769/guia_docent",
+      "centre_programme_course_code": "529_3812_122769",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": "SDG-09",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": "SDG-09"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-13",
+          "sec:any": "SDG-13",
+          "sec:all": "SDG-13"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-09", "SDG-13"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-13"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122779",
+      "course_code": "529_3812_122779",
+      "course_name": "BIOLOGIA ANIMAL I VEGETAL",
+      "detail_json": "courses-detail/529_3812_122779.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122779/guia_docent",
+      "centre_programme_course_code": "529_3812_122779",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-02", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": "SDG-15"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:references": "SDG-10",
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122817",
+      "course_code": "529_3812_122817",
+      "course_name": "CULTIUS CEL·LULARS",
+      "detail_json": "courses-detail/529_3812_122817.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122817/guia_docent",
+      "centre_programme_course_code": "529_3812_122817",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-02", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": "SDG-15",
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-13", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-13", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-08", "SDG-10"],
+          "sec:course_info": ["SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-15"],
+          "sec:references": ["SDG-08", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-13", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122844",
+      "course_code": "529_3812_122844",
+      "course_name": "QUÍMICA ANALÍTICA I INSTRUMENTAL",
+      "detail_json": "courses-detail/529_3812_122844.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122844/guia_docent",
+      "centre_programme_course_code": "529_3812_122844",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-07",
+          "sec:any": ["SDG-04", "SDG-07"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": "SDG-07",
+          "sec:any": ["SDG-04", "SDG-07", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-07", "SDG-13"],
+          "sec:any": ["SDG-04", "SDG-07", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09"],
+          "sec:course_info": ["SDG-07", "SDG-13"],
+          "sec:any": ["SDG-04", "SDG-07", "SDG-09", "SDG-13"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122877",
+      "course_code": "529_3812_122877",
+      "course_name": "QUÍMICA ORGÀNICA",
+      "detail_json": "courses-detail/529_3812_122877.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122877/guia_docent",
+      "centre_programme_course_code": "529_3812_122877",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-14",
+          "sec:any": ["SDG-04", "SDG-14"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-14",
+          "sec:any": ["SDG-04", "SDG-14"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-14",
+          "sec:any": ["SDG-04", "SDG-14"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122912",
+      "course_code": "529_3812_122912",
+      "course_name": "TERMODINÀMICA I CINÈTICA",
+      "detail_json": "courses-detail/529_3812_122912.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122912/guia_docent",
+      "centre_programme_course_code": "529_3812_122912",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-06", "SDG-07", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-07", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-07", "SDG-09", "SDG-12", "SDG-13"],
+          "sec:any": ["SDG-07", "SDG-09", "SDG-12", "SDG-13"],
+          "sec:all": ["SDG-07", "SDG-09", "SDG-12", "SDG-13"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-06", "SDG-07", "SDG-09", "SDG-12", "SDG-13", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-06", "SDG-07", "SDG-09", "SDG-12", "SDG-13", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122913",
+      "course_code": "529_3812_122913",
+      "course_name": "ESTRUCTURA I FUNCIÓ DE BIOMOLÈCULES",
+      "detail_json": "courses-detail/529_3812_122913.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122913/guia_docent",
+      "centre_programme_course_code": "529_3812_122913",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-01",
+          "sec:any": "SDG-01",
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-03", "SDG-04", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-09"],
+          "sec:all": ["SDG-01", "SDG-03", "SDG-04", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122940",
+      "course_code": "529_3812_122940",
+      "course_name": "BIOLOGIA CEL·LULAR",
+      "detail_json": "courses-detail/529_3812_122940.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122940/guia_docent",
+      "centre_programme_course_code": "529_3812_122940",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-11"],
+          "sec:all": ["SDG-04", "SDG-11"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-11",
+          "sec:course_info": ["SDG-02", "SDG-11"],
+          "sec:any": ["SDG-02", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-11"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122949",
+      "course_code": "529_3812_122949",
+      "course_name": "ESTADÍSTICA EN L'ÀMBIT DE LES CIÈNCIES EXPERIMENTALS",
+      "detail_json": "courses-detail/529_3812_122949.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122949/guia_docent",
+      "centre_programme_course_code": "529_3812_122949",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-06", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02"],
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-10", "SDG-15"],
+          "sec:course_info": ["SDG-04", "SDG-06", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-06", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122959",
+      "course_code": "529_3812_122959",
+      "course_name": "MICROBIOLOGIA",
+      "detail_json": "courses-detail/529_3812_122959.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122959/guia_docent",
+      "centre_programme_course_code": "529_3812_122959",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-02", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-17"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-17"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-08", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-05", "SDG-08", "SDG-10", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-16", "SDG-17"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:any": ["SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-03"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122976",
+      "course_code": "529_3812_122976",
+      "course_name": "BIOLOGIA",
+      "detail_json": "courses-detail/529_3812_122976.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "F Bàsica",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122976/guia_docent",
+      "centre_programme_course_code": "529_3812_122976",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:course_info": ["SDG-06", "SDG-07", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-07", "SDG-15"],
+          "sec:all": "SDG-15"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:course_info": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": "SDG-15"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-11", "SDG-13", "SDG-15"],
+          "sec:course_info": "SDG-15",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-11", "SDG-13", "SDG-15"],
+          "sec:all": "SDG-15"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-11", "SDG-14", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-07", "SDG-08", "SDG-11", "SDG-14", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-11", "SDG-13", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-06", "SDG-07", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-07", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15"],
+          "sec:all": ["SDG-11", "SDG-13", "SDG-15"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-15",
+          "sec:course_info": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-13", "SDG-15"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-07", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-14", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-11", "SDG-13", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122995",
+      "course_code": "529_3812_122995",
+      "course_name": "EXPRESSIÓ I REPLICACIÓ GÈNIQUES",
+      "detail_json": "courses-detail/529_3812_122995.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122995/guia_docent",
+      "centre_programme_course_code": "529_3812_122995",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-15"],
+          "sec:all": ["SDG-04", "SDG-15"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-11"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04"],
+          "sec:course_info": ["SDG-03", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-15"],
+          "sec:all": "SDG-03"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-11",
+          "sec:course_info": ["SDG-09", "SDG-11"],
+          "sec:any": ["SDG-09", "SDG-11"],
+          "sec:all": "SDG-11"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-15",
+          "sec:any": "SDG-15",
+          "sec:all": "SDG-15"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-03", "SDG-11", "SDG-15"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "529_3812_122996",
+      "course_code": "529_3812_122996",
+      "course_name": "ENZIMOLOGIA",
+      "detail_json": "courses-detail/529_3812_122996.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/529/ensenyaments/3812/assignatures/122996/guia_docent",
+      "centre_programme_course_code": "529_3812_122996",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-13",
+          "sec:any": "SDG-13",
+          "sec:all": "SDG-13"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": "SDG-13",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-13", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6202 @@
+{
+  "centre": {
+    "code": "525",
+    "name": "Facultat de Ciències Jurídiques"
+  },
+  "programme": {
+    "code": "3785",
+    "name": "Dret de l'Empresa i de la Contractació (2012)"
+  },
+  "n_courses": 15,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 20
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 10
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 34
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 22
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 198
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 198
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 144
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 144
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:references": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 226,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 96,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 88,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 58,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 34,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 98,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 88,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 64,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 62,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 58,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 124,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 102,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 86,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 78,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 66,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 48,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 318,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 264,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 254,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 222,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 184,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 136,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 90,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 90,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 58,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 34,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 24,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 318,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 264,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 254,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 222,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 184,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 136,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 90,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 90,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 58,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "activities",
+            "n_hits": 8
+          },
+          {
+            "feature": "economic",
+            "n_hits": 8
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human rights",
+            "n_hits": 12
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 20
+          },
+          {
+            "feature": "activities",
+            "n_hits": 8
+          },
+          {
+            "feature": "economic",
+            "n_hits": 8
+          },
+          {
+            "feature": "law",
+            "n_hits": 6
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:any": [],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "housing",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 56
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "employment",
+            "n_hits": 16
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 44
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20
+          },
+          {
+            "feature": "trade",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "international law",
+            "n_hits": 8
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "households",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 60
+          },
+          {
+            "feature": "law",
+            "n_hits": 46
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20
+          },
+          {
+            "feature": "employment",
+            "n_hits": 18
+          },
+          {
+            "feature": "trade",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "economy",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "international law",
+            "n_hits": 8
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "internet",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "households",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 56
+          },
+          {
+            "feature": "employment",
+            "n_hits": 22
+          },
+          {
+            "feature": "business",
+            "n_hits": 16
+          },
+          {
+            "feature": "gender",
+            "n_hits": 14
+          },
+          {
+            "feature": "company",
+            "n_hits": 8
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "employment",
+            "n_hits": 16
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 52
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20
+          },
+          {
+            "feature": "company",
+            "n_hits": 16
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 16
+          },
+          {
+            "feature": "trade",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "international law",
+            "n_hits": 8
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "internet",
+            "n_hits": 6
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "households",
+            "n_hits": 2
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 60
+          },
+          {
+            "feature": "law",
+            "n_hits": 54
+          },
+          {
+            "feature": "employment",
+            "n_hits": 38
+          },
+          {
+            "feature": "business",
+            "n_hits": 28
+          },
+          {
+            "feature": "company",
+            "n_hits": 26
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 16
+          },
+          {
+            "feature": "trade",
+            "n_hits": 16
+          },
+          {
+            "feature": "gender",
+            "n_hits": 14
+          },
+          {
+            "feature": "economy",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 8
+          },
+          {
+            "feature": "health care",
+            "n_hits": 8
+          },
+          {
+            "feature": "international law",
+            "n_hits": 8
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "internet",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 4
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 2
+          },
+          {
+            "feature": "households",
+            "n_hits": 2
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 28
+          },
+          {
+            "feature": "company",
+            "n_hits": 26
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 68
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "law",
+            "n_hits": 22
+          },
+          {
+            "feature": "trade",
+            "n_hits": 10
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "international law",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 68
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 22
+          },
+          {
+            "feature": "law",
+            "n_hits": 22
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "trade",
+            "n_hits": 10
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 8
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 8
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 6
+          },
+          {
+            "feature": "international law",
+            "n_hits": 6
+          },
+          {
+            "feature": "business",
+            "n_hits": 4
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 4
+          },
+          {
+            "feature": "human",
+            "n_hits": 4
+          },
+          {
+            "feature": "security",
+            "n_hits": 4
+          },
+          {
+            "feature": "social",
+            "n_hits": 4
+          },
+          {
+            "feature": "violations",
+            "n_hits": 4
+          },
+          {
+            "feature": "company",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 66
+          },
+          {
+            "feature": "employment",
+            "n_hits": 24
+          },
+          {
+            "feature": "company",
+            "n_hits": 22
+          },
+          {
+            "feature": "rules",
+            "n_hits": 18
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "law",
+            "n_hits": 8
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6
+          },
+          {
+            "feature": "building",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 58
+          },
+          {
+            "feature": "housing",
+            "n_hits": 20
+          },
+          {
+            "feature": "rules",
+            "n_hits": 18
+          },
+          {
+            "feature": "employment",
+            "n_hits": 16
+          },
+          {
+            "feature": "eu",
+            "n_hits": 14
+          },
+          {
+            "feature": "activities",
+            "n_hits": 10
+          },
+          {
+            "feature": "company",
+            "n_hits": 10
+          },
+          {
+            "feature": "regime",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 8
+          },
+          {
+            "feature": "work",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 6
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 6
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade",
+            "n_hits": 6
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "economics",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "fishing",
+            "n_hits": 2
+          },
+          {
+            "feature": "international law",
+            "n_hits": 2
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 2
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "sdgs",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 162
+          },
+          {
+            "feature": "international law",
+            "n_hits": 20
+          },
+          {
+            "feature": "company",
+            "n_hits": 16
+          },
+          {
+            "feature": "housing",
+            "n_hits": 14
+          },
+          {
+            "feature": "health",
+            "n_hits": 10
+          },
+          {
+            "feature": "eu",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "internet",
+            "n_hits": 6
+          },
+          {
+            "feature": "trade",
+            "n_hits": 6
+          },
+          {
+            "feature": "employment",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economy",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "households",
+            "n_hits": 2
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 228
+          },
+          {
+            "feature": "learning",
+            "n_hits": 70
+          },
+          {
+            "feature": "company",
+            "n_hits": 48
+          },
+          {
+            "feature": "employment",
+            "n_hits": 44
+          },
+          {
+            "feature": "rules",
+            "n_hits": 36
+          },
+          {
+            "feature": "housing",
+            "n_hits": 34
+          },
+          {
+            "feature": "international law",
+            "n_hits": 22
+          },
+          {
+            "feature": "eu",
+            "n_hits": 20
+          },
+          {
+            "feature": "regime",
+            "n_hits": 18
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 14
+          },
+          {
+            "feature": "trade",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "activities",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 10
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 10
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "internet",
+            "n_hits": 8
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 6
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6
+          },
+          {
+            "feature": "building",
+            "n_hits": 4
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4
+          },
+          {
+            "feature": "economics",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "university",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 2
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2
+          },
+          {
+            "feature": "fishing",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "households",
+            "n_hits": 2
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2
+          },
+          {
+            "feature": "sdgs",
+            "n_hits": 2
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 228
+          },
+          {
+            "feature": "company",
+            "n_hits": 48
+          },
+          {
+            "feature": "employment",
+            "n_hits": 44
+          },
+          {
+            "feature": "regime",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "business",
+            "n_hits": 24
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 14
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "employment",
+            "n_hits": 6
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "economy",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "housing",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "trade",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "fishing",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "trade",
+            "n_hits": 12
+          },
+          {
+            "feature": "business",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "housing",
+            "n_hits": 6
+          },
+          {
+            "feature": "human",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "income",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "business",
+            "n_hits": 40
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 20
+          },
+          {
+            "feature": "trade",
+            "n_hits": 20
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 16
+          },
+          {
+            "feature": "housing",
+            "n_hits": 14
+          },
+          {
+            "feature": "gender",
+            "n_hits": 12
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 12
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 12
+          },
+          {
+            "feature": "research",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "employment",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "resources",
+            "n_hits": 8
+          },
+          {
+            "feature": "human",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 4
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "income",
+            "n_hits": 4
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 4
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "banking",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 2
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 2
+          },
+          {
+            "feature": "fishing",
+            "n_hits": 2
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 2
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "business",
+            "n_hits": 40
+          },
+          {
+            "feature": "research",
+            "n_hits": 12
+          },
+          {
+            "feature": "employment",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:references": [
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "labour law",
+            "n_hits": 4
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 274,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 56,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 54,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 40,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 64,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 50,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 14,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 14,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fishing",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sdgs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 286,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 90,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 60,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 60,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 36,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violations",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "households",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 358,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 286,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 112,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 108,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "housing",
+            "n_hits": 96,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 80,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 76,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "trade",
+            "n_hits": 74,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 54,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "innovation",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 46,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international law",
+            "n_hits": 44,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 38,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 36,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social protection",
+            "n_hits": 36,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "entrepreneurship",
+            "n_hits": 30,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 20,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "internet",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "foreign investment",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "security",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violations",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict resolution",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economics",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporate governance",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "displacement",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "households",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "immigration",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "judiciary",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pandemic",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "teaching",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agriculture",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "banking",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "building",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil rights",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumer",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "consumption",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exploitation",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fishing",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "income",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "insurance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "labour law",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transport",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "civil society",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflict management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conservation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperatives",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic activity",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "integration",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international relations",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international treaties",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "jobs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "multilingualism",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "retirement",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sdgs",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development goals",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 358,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 112,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "company",
+            "n_hits": 80,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 76,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 22,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "525_3785_118081",
+      "course_code": "525_3785_118081",
+      "course_name": "FISCALITAT DE LA CONTRACTACIÓ",
+      "detail_json": "courses-detail/525_3785_118081.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/118081/guia_docent",
+      "centre_programme_course_code": "525_3785_118081",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-08", "SDG-09", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-10", "SDG-11"],
+          "sec:references": ["SDG-06", "SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11"],
+          "sec:references": ["SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_118241",
+      "course_code": "525_3785_118241",
+      "course_name": "APORTACIONS METODOLÒGIQUES DEL PENSAMENT JURÍDIC",
+      "detail_json": "courses-detail/525_3785_118241.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/118241/guia_docent",
+      "centre_programme_course_code": "525_3785_118241",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-02", "SDG-09"],
+          "sec:course_info": ["SDG-08", "SDG-09"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-02", "SDG-08", "SDG-09"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_118809",
+      "course_code": "525_3785_118809",
+      "course_name": "CONTRACTACIÓ IMMOBILIÀRIA",
+      "detail_json": "courses-detail/525_3785_118809.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "5",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/118809/guia_docent",
+      "centre_programme_course_code": "525_3785_118809",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:ensemble_equal": {
+          "sec:references": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-11", "SDG-16"],
+          "sec:all": ["SDG-11", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-06", "SDG-10", "SDG-11"],
+          "sec:references": "SDG-11",
+          "sec:any": ["SDG-01", "SDG-06", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:references": ["SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_120072",
+      "course_code": "525_3785_120072",
+      "course_name": "RESOLUCIÓ JUDICIAL DE CONFLICTES I ARBITRATGE",
+      "detail_json": "courses-detail/525_3785_120072.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/120072/guia_docent",
+      "centre_programme_course_code": "525_3785_120072",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-05", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:any": ["SDG-04", "SDG-05"],
+          "sec:all": ["SDG-04", "SDG-05"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:course_info": "SDG-16",
+          "sec:references": ["SDG-03", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:references": "SDG-05",
+          "sec:any": ["SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:references": ["SDG-03", "SDG-05", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_120224",
+      "course_code": "525_3785_120224",
+      "course_name": "PRÀCTIQUES ACADÈMIQUES EXTERNES",
+      "detail_json": "courses-detail/525_3785_120224.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/120224/guia_docent",
+      "centre_programme_course_code": "525_3785_120224",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-01", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": ["SDG-01", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-10"],
+          "sec:all": ["SDG-01", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-01", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-10"],
+          "sec:all": ["SDG-01", "SDG-04", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": ["SDG-01", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-10"],
+          "sec:all": ["SDG-01", "SDG-10"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:references": "SDG-04",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:all": "SDG-04"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-04", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-04", "SDG-10"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_120418",
+      "course_code": "525_3785_120418",
+      "course_name": "INTRODUCCIÓ AL DRET I AL SISTEMA JURÍDIC ESPANYOL",
+      "detail_json": "courses-detail/525_3785_120418.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Anual",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/120418/guia_docent",
+      "centre_programme_course_code": "525_3785_120418",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:course_info": "SDG-01",
+          "sec:any": "SDG-01",
+          "sec:all": "SDG-01"
+        },
+        "sys:siris": {
+          "sec:references": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-01", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_120478",
+      "course_code": "525_3785_120478",
+      "course_name": "LA PROVA EN LA LITIGACIÓ EMPRESARIAL I DELS NEGOCIS",
+      "detail_json": "courses-detail/525_3785_120478.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/120478/guia_docent",
+      "centre_programme_course_code": "525_3785_120478",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_121046",
+      "course_code": "525_3785_121046",
+      "course_name": "CONTRACTACIÓ LABORAL NACIONAL I INTERNACIONAL",
+      "detail_json": "courses-detail/525_3785_121046.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/121046/guia_docent",
+      "centre_programme_course_code": "525_3785_121046",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-01", "SDG-03", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:references": ["SDG-01", "SDG-03", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-10"],
+          "sec:all": ["SDG-01", "SDG-03", "SDG-10"]
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": ["SDG-01", "SDG-03"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:course_info": ["SDG-08", "SDG-10"],
+          "sec:references": ["SDG-01", "SDG-03"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": ["SDG-04", "SDG-05"],
+          "sec:references": "SDG-01",
+          "sec:any": ["SDG-01", "SDG-04", "SDG-05"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-03", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10"],
+          "sec:course_info": ["SDG-05", "SDG-08", "SDG-10"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12"],
+          "sec:all": ["SDG-05", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:references": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-05", "SDG-08", "SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_121047",
+      "course_code": "525_3785_121047",
+      "course_name": "LITIGACIÓ EN ELS NEGOCIS INTERNACIONALS",
+      "detail_json": "courses-detail/525_3785_121047.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/121047/guia_docent",
+      "centre_programme_course_code": "525_3785_121047",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:references": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": ["SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-04", "SDG-09", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:references": ["SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_121178",
+      "course_code": "525_3785_121178",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/525_3785_121178.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "12",
+      "course_period": "Anual",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/121178/guia_docent",
+      "centre_programme_course_code": "525_3785_121178",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:references": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:ensemble_third": {
+          "sec:references": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:references": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-09"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_121438",
+      "course_code": "525_3785_121438",
+      "course_name": "DRET CONCURSAL",
+      "detail_json": "courses-detail/525_3785_121438.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/121438/guia_docent",
+      "centre_programme_course_code": "525_3785_121438",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-09",
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:any": "SDG-10",
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_121774",
+      "course_code": "525_3785_121774",
+      "course_name": "CONTRACTACIÓ MERCANTIL",
+      "detail_json": "courses-detail/525_3785_121774.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/121774/guia_docent",
+      "centre_programme_course_code": "525_3785_121774",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-10"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:references": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-10"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_121863",
+      "course_code": "525_3785_121863",
+      "course_name": "NOVES PERSPECTIVES DEL DRET CONTRACTUAL",
+      "detail_json": "courses-detail/525_3785_121863.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "5",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/121863/guia_docent",
+      "centre_programme_course_code": "525_3785_121863",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15"],
+          "sec:references": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-04", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-12", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-09", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_122301",
+      "course_code": "525_3785_122301",
+      "course_name": "FISCALITAT DE L'EMPRESA",
+      "detail_json": "courses-detail/525_3785_122301.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "5",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/122301/guia_docent",
+      "centre_programme_course_code": "525_3785_122301",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-08",
+          "sec:references": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-08", "SDG-09", "SDG-11", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:references": ["SDG-08", "SDG-09"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-09", "SDG-14", "SDG-16"],
+          "sec:references": ["SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-14", "SDG-16"],
+          "sec:all": ["SDG-09", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10"],
+          "sec:course_info": ["SDG-02", "SDG-14", "SDG-15"],
+          "sec:references": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-14", "SDG-15", "SDG-17"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-02", "SDG-03", "SDG-08", "SDG-09", "SDG-14", "SDG-15", "SDG-16"],
+          "sec:references": ["SDG-01", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-14", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "525_3785_122490",
+      "course_code": "525_3785_122490",
+      "course_name": "DRET DE SOCIETATS",
+      "detail_json": "courses-detail/525_3785_122490.json",
+      "source_system": "GUIDO",
+      "academic_year": "2025-26",
+      "course_credits": "4",
+      "course_period": "Anual",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/guido/public/centres/525/ensenyaments/3785/assignatures/122490/guia_docent",
+      "centre_programme_course_code": "525_3785_122490",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-11",
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-11", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-10",
+          "sec:course_info": "SDG-11",
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": ["SDG-11", "SDG-16"],
+          "sec:references": ["SDG-09", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

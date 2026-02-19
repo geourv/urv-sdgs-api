@@ -1,0 +1,11 @@
+# Keep API payload + docs; ignore stray local files
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!versions.json
+!v1/
+!v1/**
+!v2/
+!v2/**

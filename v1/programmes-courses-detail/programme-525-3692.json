@@ -1,0 +1,6055 @@
+{
+  "centre": {
+    "code": "525",
+    "name": "Facultat de Ciències Jurídiques"
+  },
+  "programme": {
+    "code": "3692",
+    "name": "Dret de l'Administració Pública (2018)"
+  },
+  "n_courses": 20,
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 16
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 8
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 14
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 108
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 78
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 60
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 204
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 114
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 102
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 204
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 36
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 84
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 66
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 42
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 84
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 48
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 258,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 200,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 96,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 86,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 80,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 70,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 66,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 66,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 64,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 188,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 84,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 68,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 60,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 52,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 28,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 26,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 406,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 266,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 148,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 148,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 138,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 130,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 116,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 92,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 72,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 406,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 30,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 188,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 188,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-16",
+            "n_hits": 188,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "online",
+            "n_hits": 6
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6
+          },
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 40
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "online",
+            "n_hits": 6
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 6
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 2
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "student",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "feature": "corruption",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "corruption",
+            "n_hits": 10
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 4
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "justice",
+            "n_hits": 2
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "corruption",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:competences": [
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "public health",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "urban",
+            "n_hits": 20
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 16
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 14
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 12
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "urban",
+            "n_hits": 20
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 16
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 14
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender",
+            "n_hits": 6
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_third": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "employment",
+            "n_hits": 20
+          },
+          {
+            "feature": "urban",
+            "n_hits": 20
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 16
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 14
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 12
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 8
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "employment",
+            "n_hits": 20
+          },
+          {
+            "feature": "urban",
+            "n_hits": 20
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 16
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 14
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 10
+          },
+          {
+            "feature": "gender",
+            "n_hits": 10
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10
+          },
+          {
+            "feature": "organization",
+            "n_hits": 8
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "aid",
+            "n_hits": 2
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "distribution",
+            "n_hits": 10
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 8
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "urban",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 16
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 12
+          },
+          {
+            "feature": "public health",
+            "n_hits": 12
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 10
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 28
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 20
+          },
+          {
+            "feature": "health",
+            "n_hits": 20
+          },
+          {
+            "feature": "urban",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 16
+          },
+          {
+            "feature": "public health",
+            "n_hits": 12
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 10
+          },
+          {
+            "feature": "access",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 4
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "health care",
+            "n_hits": 4
+          },
+          {
+            "feature": "health system",
+            "n_hits": 4
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 4
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "communities",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "information",
+            "n_hits": 2
+          },
+          {
+            "feature": "law",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          },
+          {
+            "feature": "regime",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "corruption",
+            "n_hits": 20
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 4
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "law",
+            "n_hits": 58
+          },
+          {
+            "feature": "learning",
+            "n_hits": 44
+          },
+          {
+            "feature": "environment",
+            "n_hits": 28
+          },
+          {
+            "feature": "work",
+            "n_hits": 22
+          },
+          {
+            "feature": "activities",
+            "n_hits": 18
+          },
+          {
+            "feature": "rules",
+            "n_hits": 16
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 14
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "policy",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 4
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 4
+          },
+          {
+            "feature": "norms",
+            "n_hits": 4
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2
+          },
+          {
+            "feature": "government",
+            "n_hits": 2
+          },
+          {
+            "feature": "human right",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "law",
+            "n_hits": 46
+          },
+          {
+            "feature": "regime",
+            "n_hits": 26
+          },
+          {
+            "feature": "employment",
+            "n_hits": 20
+          },
+          {
+            "feature": "european union",
+            "n_hits": 16
+          },
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 14
+          },
+          {
+            "feature": "organization",
+            "n_hits": 12
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 10
+          },
+          {
+            "feature": "government",
+            "n_hits": 8
+          },
+          {
+            "feature": "public health",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 8
+          },
+          {
+            "feature": "eu",
+            "n_hits": 6
+          },
+          {
+            "feature": "aid",
+            "n_hits": 4
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "activities",
+            "n_hits": 2
+          },
+          {
+            "feature": "authority",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 2
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "human right",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 2
+          },
+          {
+            "feature": "municipalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention and control",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 32
+          },
+          {
+            "feature": "european union",
+            "n_hits": 22
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 12
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 8
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "authority",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "law",
+            "n_hits": 136
+          },
+          {
+            "feature": "learning",
+            "n_hits": 44
+          },
+          {
+            "feature": "european union",
+            "n_hits": 40
+          },
+          {
+            "feature": "environment",
+            "n_hits": 30
+          },
+          {
+            "feature": "regime",
+            "n_hits": 30
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 24
+          },
+          {
+            "feature": "work",
+            "n_hits": 22
+          },
+          {
+            "feature": "activities",
+            "n_hits": 20
+          },
+          {
+            "feature": "employment",
+            "n_hits": 20
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 18
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16
+          },
+          {
+            "feature": "rules",
+            "n_hits": 16
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 14
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 14
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 12
+          },
+          {
+            "feature": "organization",
+            "n_hits": 12
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 10
+          },
+          {
+            "feature": "development",
+            "n_hits": 10
+          },
+          {
+            "feature": "government",
+            "n_hits": 10
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 10
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 10
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "communities",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "policy",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 8
+          },
+          {
+            "feature": "eu",
+            "n_hits": 6
+          },
+          {
+            "feature": "aid",
+            "n_hits": 4
+          },
+          {
+            "feature": "authority",
+            "n_hits": 4
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4
+          },
+          {
+            "feature": "norms",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 2
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 2
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "health care",
+            "n_hits": 2
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 2
+          },
+          {
+            "feature": "health system",
+            "n_hits": 2
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 2
+          },
+          {
+            "feature": "industry",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2
+          },
+          {
+            "feature": "municipalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention and control",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "training",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 136
+          },
+          {
+            "feature": "european union",
+            "n_hits": 40
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 40
+          },
+          {
+            "feature": "research",
+            "n_hits": 26
+          },
+          {
+            "feature": "resources",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "produce",
+            "n_hits": 8
+          },
+          {
+            "feature": "community",
+            "n_hits": 6
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 6
+          },
+          {
+            "feature": "justice",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "justice",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "institutions",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "environment",
+            "n_hits": 44
+          },
+          {
+            "feature": "research",
+            "n_hits": 28
+          },
+          {
+            "feature": "health",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban",
+            "n_hits": 14
+          },
+          {
+            "feature": "resources",
+            "n_hits": 12
+          },
+          {
+            "feature": "work",
+            "n_hits": 12
+          },
+          {
+            "feature": "justice",
+            "n_hits": 10
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 8
+          },
+          {
+            "feature": "produce",
+            "n_hits": 8
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "society",
+            "n_hits": 6
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 2
+          },
+          {
+            "feature": "employment",
+            "n_hits": 2
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2
+          },
+          {
+            "feature": "governance",
+            "n_hits": 2
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil",
+            "n_hits": 2
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:competences": [
+          {
+            "feature": "public corruption",
+            "n_hits": 6
+          },
+          {
+            "feature": "human right",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "fundamental rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "human right",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "public corruption",
+            "n_hits": 8
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "public",
+            "n_hits": 2
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "public corruption",
+            "n_hits": 8
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 168,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 72,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 60,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 58,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 28,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 28,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 16,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 16,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human right",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "norms",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "health",
+            "n_hits": 88,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 76,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 60,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 52,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 48,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 46,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human right",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "impact",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "information",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aid",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "authority",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "municipalities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention and control",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "law",
+            "n_hits": 32,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 22,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "authority",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "learning",
+            "n_hits": 168,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "law",
+            "n_hits": 138,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 104,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 82,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 80,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corruption",
+            "n_hits": 76,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public health",
+            "n_hits": 76,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban planning",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 58,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 52,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "justice",
+            "n_hits": 48,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "employment",
+            "n_hits": 42,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 40,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public administration",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "regime",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 32,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutions",
+            "n_hits": 30,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "distribution",
+            "n_hits": 26,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "activities",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "conflicts",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 20,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "communities",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "crimes",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health care",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health system",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "healthcare",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human right",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public corruption",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "right to health",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "government",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 10,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "access to information",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "determinants of health",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "epidemics",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "fundamental rights",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health professionals",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "impact",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "information",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policy",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "produce",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "transparency",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "aid",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democracy",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "eu",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "online",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "authority",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "contracting",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "corporations",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ecological",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "governance",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "heritage",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industry",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laws",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "norms",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "training",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "citizenship",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "coasts",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cooperation",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "decentralization",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "extinction",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal framework",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local government",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "municipalities",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention and control",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "protection",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "student",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "law",
+            "n_hits": 138,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "european union",
+            "n_hits": 40,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "local authorities",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": []
+    }
+  },
+  "courses": [
+    {
+      "document_number": "15_1569_15695101v",
+      "course_code": "15_1569_15695101v",
+      "course_name": "DISTRIBUCIÓ TERRITORIAL DEL PODER I JUSTICIA CONSTITUCIONAL",
+      "detail_json": "courses-detail/15_1569_15695101v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695101v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_120146",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-10", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695102v",
+      "course_code": "15_1569_15695102v",
+      "course_name": "INTEGRACIÓ I UNIÓ ADMINISTRATIVA EUROPEA",
+      "detail_json": "courses-detail/15_1569_15695102v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695102v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_118253",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:course_info": ["SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-16", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-16", "SDG-17"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:course_info": ["SDG-09", "SDG-16"],
+          "sec:references": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:course_info": ["SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:references": ["SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-16", "SDG-17"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695103v",
+      "course_code": "15_1569_15695103v",
+      "course_name": "METODOLOGIA I RECERCA EN DRET PÚBLIC",
+      "detail_json": "courses-detail/15_1569_15695103v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695103v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_121757",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-09",
+          "sec:any": "SDG-09",
+          "sec:all": "SDG-09"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:course_info": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:all": "SDG-09"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:course_info": "SDG-09",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-09"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695104v",
+      "course_code": "15_1569_15695104v",
+      "course_name": "RÈGIM JURÍDIC DEL SECTOR PÚBLIC I PROCEDIMENT ADMINISTRATIU",
+      "detail_json": "courses-detail/15_1569_15695104v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695104v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_118242",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695105v",
+      "course_code": "15_1569_15695105v",
+      "course_name": "TRANSPARÈNCIA, INTEGRITAT I CORRUPCIÓ PÚBLICA",
+      "detail_json": "courses-detail/15_1569_15695105v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695105v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_122113",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:elsevier": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-05",
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-05", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-05", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-05", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-05", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695106v",
+      "course_code": "15_1569_15695106v",
+      "course_name": "ORDENACIÓ DEL TERRITORI I DRET URBANÍSTIC",
+      "detail_json": "courses-detail/15_1569_15695106v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695106v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_120472",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-11",
+          "sec:any": "SDG-11",
+          "sec:all": "SDG-11"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-06", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-06", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-04", "SDG-06", "SDG-10", "SDG-11", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-11", "SDG-15", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-11"],
+          "sec:course_info": ["SDG-06", "SDG-11", "SDG-15"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-11", "SDG-15"],
+          "sec:all": ["SDG-06", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-06", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-06", "SDG-11", "SDG-15", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695107v",
+      "course_code": "15_1569_15695107v",
+      "course_name": "RÈGIM JURÍDIC DE LA CONTRACTACIÓ PÚBLICA",
+      "detail_json": "courses-detail/15_1569_15695107v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695107v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_121149",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-16"]
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": ["SDG-15", "SDG-16"],
+          "sec:any": ["SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695108v",
+      "course_code": "15_1569_15695108v",
+      "course_name": "RÈGIM JURÍDIC DELS ENS LOCALS",
+      "detail_json": "courses-detail/15_1569_15695108v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695108v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_120419",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-05", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-16", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-05", "SDG-10", "SDG-11"],
+          "sec:any": ["SDG-05", "SDG-10", "SDG-11"],
+          "sec:all": ["SDG-05", "SDG-10", "SDG-11"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-04", "SDG-05", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-10", "SDG-16"],
+          "sec:references": ["SDG-16", "SDG-17"],
+          "sec:any": ["SDG-04", "SDG-05", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16", "SDG-17"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695109v",
+      "course_code": "15_1569_15695109v",
+      "course_name": "RÈGIM JURÍDIC DE L'OCUPACIÓ PÚBLICA",
+      "detail_json": "courses-detail/15_1569_15695109v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695109v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_119240",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-15"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-15"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02"],
+          "sec:course_info": "SDG-05",
+          "sec:any": ["SDG-01", "SDG-02", "SDG-05"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-04", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-05", "SDG-08", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-04", "SDG-05", "SDG-08", "SDG-15", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695110v",
+      "course_code": "15_1569_15695110v",
+      "course_name": "REGULACIÓ I GESTIÓ DE SERVEIS PÚBLICS",
+      "detail_json": "courses-detail/15_1569_15695110v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "6",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Obligatòria",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695110v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_120420",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-04", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-03", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-01",
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-01", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-03", "SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695201v",
+      "course_code": "15_1569_15695201v",
+      "course_name": "INTRODUCCIÓ GENERAL AL DRET",
+      "detail_json": "courses-detail/15_1569_15695201v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695201v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_121150",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-11", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:course_info": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-08", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-08", "SDG-09", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695202v",
+      "course_code": "15_1569_15695202v",
+      "course_name": "INTRODUCCIÓ AL DRET PÚBLIC",
+      "detail_json": "courses-detail/15_1569_15695202v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "C Fomació",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695202v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_122125",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695203v",
+      "course_code": "15_1569_15695203v",
+      "course_name": "DRET ADMINISTRATIU SANCIONADOR",
+      "detail_json": "courses-detail/15_1569_15695203v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695203v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_121206",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695204v",
+      "course_code": "15_1569_15695204v",
+      "course_name": "DRET DEL PATRIMONI HISTORICOARTÍSTIC I DELS BÉNS CULTURALS",
+      "detail_json": "courses-detail/15_1569_15695204v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695204v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_118243",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:course_info": ["SDG-10", "SDG-11"],
+          "sec:any": ["SDG-04", "SDG-08", "SDG-10", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": "SDG-10",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": "SDG-08",
+          "sec:course_info": "SDG-11",
+          "sec:any": ["SDG-08", "SDG-11"],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-16"],
+          "sec:course_info": ["SDG-10", "SDG-11"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-10", "SDG-11", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695205v",
+      "course_code": "15_1569_15695205v",
+      "course_name": "DRET PÚBLIC ECONÒMIC I REGULACIÓ DE SECTORS ESTRATÈGICS",
+      "detail_json": "courses-detail/15_1569_15695205v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695205v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_119253",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": ["SDG-04", "SDG-08"],
+          "sec:any": ["SDG-04", "SDG-08"],
+          "sec:all": ["SDG-04", "SDG-08"]
+        },
+        "sys:ensemble_third": {
+          "sec:competences": ["SDG-04", "SDG-08", "SDG-09", "SDG-15"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15"],
+          "sec:all": ["SDG-08", "SDG-09"]
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-08", "SDG-09"]
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-09", "SDG-10", "SDG-16", "SDG-17"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16", "SDG-17"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-09", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695206v",
+      "course_code": "15_1569_15695206v",
+      "course_name": "EVOLUCIÓ HISTÒRICA I JURÍDICA DE L'ADMINISTRACIÓ PÚBLICA",
+      "detail_json": "courses-detail/15_1569_15695206v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695206v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_120549",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_third": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:ensemble_triple": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:sdsn": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:siris": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-03", "SDG-04", "SDG-10", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695207v",
+      "course_code": "15_1569_15695207v",
+      "course_name": "INSTRUMENTS D'INTERVENCIÓ ADMINISTRATIVA AMBIENTAL",
+      "detail_json": "courses-detail/15_1569_15695207v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695207v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_118513",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:course_info": ["SDG-11", "SDG-12"],
+          "sec:any": ["SDG-04", "SDG-11", "SDG-12"],
+          "sec:all": []
+        },
+        "sys:aurora": {
+          "sec:course_info": ["SDG-13", "SDG-16"],
+          "sec:any": ["SDG-13", "SDG-16"],
+          "sec:all": ["SDG-13", "SDG-16"]
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": ["SDG-06", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:any": ["SDG-06", "SDG-11", "SDG-13", "SDG-16"],
+          "sec:all": ["SDG-06", "SDG-11", "SDG-13", "SDG-16"]
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-06", "SDG-08", "SDG-11", "SDG-12", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-06", "SDG-08", "SDG-11", "SDG-12", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-06", "SDG-08", "SDG-11", "SDG-12", "SDG-13", "SDG-15", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": ["SDG-11", "SDG-13", "SDG-16"],
+          "sec:any": ["SDG-11", "SDG-13", "SDG-16"],
+          "sec:all": ["SDG-11", "SDG-13", "SDG-16"]
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-06", "SDG-08", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-15", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-09"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-06", "SDG-11", "SDG-12", "SDG-13", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-06", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02"]
+        },
+        "sys:siris": {
+          "sec:course_info": ["SDG-13", "SDG-16"],
+          "sec:any": ["SDG-13", "SDG-16"],
+          "sec:all": ["SDG-13", "SDG-16"]
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-01", "SDG-02", "SDG-03", "SDG-06", "SDG-08", "SDG-11", "SDG-12", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-06", "SDG-08", "SDG-09", "SDG-11", "SDG-12", "SDG-13", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-03", "SDG-15", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695208v",
+      "course_code": "15_1569_15695208v",
+      "course_name": "JUSTICIA ADMINISTRATIVA",
+      "detail_json": "courses-detail/15_1569_15695208v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Primer quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695208v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_118421",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": "SDG-04",
+          "sec:any": "SDG-04",
+          "sec:all": "SDG-04"
+        },
+        "sys:aurora": {
+          "sec:course_info": "SDG-14",
+          "sec:any": "SDG-14",
+          "sec:all": "SDG-14"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": "SDG-08",
+          "sec:any": "SDG-08",
+          "sec:all": "SDG-08"
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-04", "SDG-16"],
+          "sec:course_info": "SDG-08",
+          "sec:any": ["SDG-04", "SDG-08", "SDG-16"],
+          "sec:all": []
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-02", "SDG-16"],
+          "sec:course_info": "SDG-16",
+          "sec:any": ["SDG-02", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:siris": {
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-02", "SDG-04", "SDG-16"],
+          "sec:course_info": ["SDG-08", "SDG-14", "SDG-16"],
+          "sec:any": ["SDG-02", "SDG-04", "SDG-08", "SDG-14", "SDG-16"],
+          "sec:all": "SDG-16"
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695209v",
+      "course_code": "15_1569_15695209v",
+      "course_name": "DRET PÚBLIC SANITARI",
+      "detail_json": "courses-detail/15_1569_15695209v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "3",
+      "course_period": "Segon quadrimestre",
+      "course_type": "Optativa",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695209v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_118254",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-03", "SDG-04"],
+          "sec:course_info": "SDG-03",
+          "sec:any": ["SDG-03", "SDG-04"],
+          "sec:all": "SDG-03"
+        },
+        "sys:aurora": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:elsevier": {
+          "sec:competences": "SDG-03",
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:ensemble_equal": {
+          "sec:course_info": ["SDG-03", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-16"]
+        },
+        "sys:ensemble_third": {
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-08", "SDG-10", "SDG-16"]
+        },
+        "sys:ensemble_triple": {
+          "sec:course_info": "SDG-03",
+          "sec:any": "SDG-03",
+          "sec:all": "SDG-03"
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-09", "SDG-10"],
+          "sec:course_info": ["SDG-03", "SDG-10"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-09", "SDG-10"],
+          "sec:all": ["SDG-03", "SDG-10"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:course_info": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:course_info": ["SDG-03", "SDG-08", "SDG-10", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-10", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    },
+    {
+      "document_number": "15_1569_15695301v",
+      "course_code": "15_1569_15695301v",
+      "course_name": "TREBALL DE FI DE MÀSTER",
+      "detail_json": "courses-detail/15_1569_15695301v.json",
+      "source_system": "DOCnet",
+      "academic_year": "2025-26",
+      "course_credits": "9",
+      "course_period": "Anual",
+      "course_type": "TFM",
+      "course_url": "https://guiadocent.urv.cat/docnet/guia_docent/assignatures/print/?centre=15&ensenyament=1569&assignatura=15695301v&any_academic=2025_26&idioma=cat&modalitat=v",
+      "centre_programme_course_code": "525_3692_122126",
+      "sdg_compact": {
+        "sys:auckland": {
+          "sec:competences": ["SDG-04", "SDG-10"],
+          "sec:any": ["SDG-04", "SDG-10"],
+          "sec:all": ["SDG-04", "SDG-10"]
+        },
+        "sys:aurora": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:elsevier": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_equal": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_third": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:ensemble_triple": {
+          "sec:any": [],
+          "sec:all": []
+        },
+        "sys:sdgo": {
+          "sec:competences": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-11", "SDG-15", "SDG-16"]
+        },
+        "sys:sdsn": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-11", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-08", "SDG-09", "SDG-11", "SDG-16"]
+        },
+        "sys:siris": {
+          "sec:competences": "SDG-16",
+          "sec:any": "SDG-16",
+          "sec:all": "SDG-16"
+        },
+        "sys:any": {
+          "sec:competences": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:any": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"],
+          "sec:all": ["SDG-01", "SDG-02", "SDG-03", "SDG-04", "SDG-08", "SDG-09", "SDG-10", "SDG-11", "SDG-15", "SDG-16"]
+        },
+        "sys:all": {
+          "sec:any": [],
+          "sec:all": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3981 @@
+{
+  "document_number": "20_2090_20904111",
+  "course_code": "20_2090_20904111",
+  "course_name": "TECNOLOGIA DEL MEDI AMBIENT",
+  "detail_json": "courses-detail/20_2090_20904111.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-06",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 26,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 36,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 78,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 78,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 54,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 38,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 36,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-07",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-14",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-13",
+            "n_hits": 42,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 38,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-06",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-12",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": []
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 4
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "wastewater",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 10
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 10
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 4
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 4
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          },
+          {
+            "feature": "water",
+            "n_hits": 2
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:competences": [
+          {
+            "feature": "environmental",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 8
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "sustainability",
+            "n_hits": 10
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 8
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 8
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 8
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 2
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "pollution",
+            "n_hits": 30
+          },
+          {
+            "feature": "waste",
+            "n_hits": 24
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 20
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 8
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 6
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 6
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 8
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 8
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 34
+          },
+          {
+            "feature": "waste",
+            "n_hits": 32
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 20
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 16
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 14
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 8
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 6
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "pollution",
+            "n_hits": 34
+          },
+          {
+            "feature": "waste",
+            "n_hits": 32
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "pollution",
+            "n_hits": 30
+          },
+          {
+            "feature": "waste",
+            "n_hits": 24
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 20
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 16
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 8
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 6
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 6
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 8
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 8
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 34
+          },
+          {
+            "feature": "waste",
+            "n_hits": 32
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 20
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 16
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 14
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 8
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 6
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "pollution",
+            "n_hits": 34
+          },
+          {
+            "feature": "waste",
+            "n_hits": 32
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "pollution",
+            "n_hits": 30
+          },
+          {
+            "feature": "waste",
+            "n_hits": 24
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 20
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 16
+          },
+          {
+            "feature": "soil",
+            "n_hits": 14
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 8
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 8
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 6
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "waste",
+            "n_hits": 8
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 8
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 34
+          },
+          {
+            "feature": "waste",
+            "n_hits": 32
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 20
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 16
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 14
+          },
+          {
+            "feature": "soil",
+            "n_hits": 14
+          },
+          {
+            "feature": "urban",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 8
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 8
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 8
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 6
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 6
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 6
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 4
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 4
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 4
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "productive",
+            "n_hits": 2
+          },
+          {
+            "feature": "quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "pollution",
+            "n_hits": 34
+          },
+          {
+            "feature": "waste",
+            "n_hits": 32
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 14
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management systems",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "pollution",
+            "n_hits": 24
+          },
+          {
+            "feature": "waste",
+            "n_hits": 12
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 6
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental management systems",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "hill",
+            "n_hits": 6
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "unep",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 28
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 16
+          },
+          {
+            "feature": "waste",
+            "n_hits": 14
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 10
+          },
+          {
+            "feature": "water",
+            "n_hits": 10
+          },
+          {
+            "feature": "hill",
+            "n_hits": 6
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 6
+          },
+          {
+            "feature": "soil",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 4
+          },
+          {
+            "feature": "environmental management systems",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 2
+          },
+          {
+            "feature": "unep",
+            "n_hits": 2
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 10
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "waste",
+            "n_hits": 12
+          },
+          {
+            "feature": "water",
+            "n_hits": 12
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "pollution",
+            "n_hits": 6
+          },
+          {
+            "feature": "waste",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "waste",
+            "n_hits": 18
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 12
+          },
+          {
+            "feature": "water",
+            "n_hits": 12
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 8
+          },
+          {
+            "feature": "equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 4
+          },
+          {
+            "feature": "soil",
+            "n_hits": 4
+          },
+          {
+            "feature": "urban",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "business",
+            "n_hits": 2
+          },
+          {
+            "feature": "production",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "soil pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 2
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban",
+            "n_hits": 8
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "cleaner production",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 8
+          },
+          {
+            "feature": "urban",
+            "n_hits": 8
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "production",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste",
+            "n_hits": 4
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 2
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "cleaner production",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 2
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 2
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 2
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 2
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 2
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 2
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "life cycle",
+            "n_hits": 4
+          },
+          {
+            "feature": "waste",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "equality",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 8,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental management systems",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "pollution",
+            "n_hits": 138,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 104,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 80,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 68,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 54,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 46,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 32,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 12,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productive",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cleaner production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental management systems",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil pollution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "wastewater",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 34,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pollution",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 18,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unep",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "pollution",
+            "n_hits": 162,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste",
+            "n_hits": 138,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste management",
+            "n_hits": 80,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life cycle analysis",
+            "n_hits": 68,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life cycle",
+            "n_hits": 56,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water",
+            "n_hits": 54,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban",
+            "n_hits": 46,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "technologies",
+            "n_hits": 40,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental impact",
+            "n_hits": 36,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wastewater",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "recycling",
+            "n_hits": 32,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water pollution",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil",
+            "n_hits": 28,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "air quality",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industrial",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "reuse",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sewage treatment",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "water quality",
+            "n_hits": 24,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste",
+            "n_hits": 20,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental pollution",
+            "n_hits": 18,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "treatment",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wastewater treatment",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "production",
+            "n_hits": 12,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "waste water",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "atmospheric pollution",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 10,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "assessment",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental management",
+            "n_hits": 8,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "industrial ecology",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "polluting",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "productive",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "quality",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sewage",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban waste management",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "wastewater management",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hill",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "urban sustainability",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environmental management systems",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rules",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unesco",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "business",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "cleaner production",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "impact",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "laboratory",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "prevention",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "soil pollution",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainable development",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unep",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "treatment",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:any": [],
+        "sec:all": []
+      }
+    }
+  }
+}

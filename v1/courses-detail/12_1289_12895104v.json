@@ -1,0 +1,5126 @@
+{
+  "document_number": "12_1289_12895104v",
+  "course_code": "12_1289_12895104v",
+  "course_name": "GÈNERE I SALUT",
+  "detail_json": "courses-detail/12_1289_12895104v.json",
+  "by_set": {
+    "sdg": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 2
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 12
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-01",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 18
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 6
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "sdg": "SDG-03",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-05",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 30,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 30,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 24,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 40,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 34,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 18,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 70,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-09",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-02",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-17",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 84,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-16",
+            "n_hits": 70,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-03",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-11",
+            "n_hits": 48,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-04",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-08",
+            "n_hits": 30,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-01",
+            "n_hits": 24,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-15",
+            "n_hits": 18,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:references": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "sdg": "SDG-05",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "sdg": "SDG-10",
+            "n_hits": 42,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    },
+    "feature": {
+      "sys:auckland": {
+        "sec:competences": [
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "violence",
+            "n_hits": 14
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "social class",
+            "n_hits": 2
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 38
+          },
+          {
+            "feature": "murder",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 6
+          },
+          {
+            "feature": "women",
+            "n_hits": 6
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 4
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "violence",
+            "n_hits": 52
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 10
+          },
+          {
+            "feature": "women",
+            "n_hits": 10
+          },
+          {
+            "feature": "murder",
+            "n_hits": 6
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 4
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 2
+          },
+          {
+            "feature": "learning",
+            "n_hits": 2
+          },
+          {
+            "feature": "social class",
+            "n_hits": 2
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "university",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:aurora": {
+        "sec:course_info": [
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "gender equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 4
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "gender equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "policies",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 4
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 4
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "legal",
+            "n_hits": 2
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": []
+      },
+      "sys:elsevier": {
+        "sec:course_info": [
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 32
+          },
+          {
+            "feature": "murder",
+            "n_hits": 6
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "violence",
+            "n_hits": 42
+          },
+          {
+            "feature": "murder",
+            "n_hits": 6
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "human health",
+            "n_hits": 2
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "society",
+            "n_hits": 2
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "violence",
+            "n_hits": 42
+          }
+        ]
+      },
+      "sys:ensemble_equal": {
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 24
+          },
+          {
+            "feature": "women",
+            "n_hits": 18
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 118
+          },
+          {
+            "feature": "women",
+            "n_hits": 34
+          },
+          {
+            "feature": "gender",
+            "n_hits": 32
+          },
+          {
+            "feature": "equality",
+            "n_hits": 30
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 22
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16
+          },
+          {
+            "feature": "policies",
+            "n_hits": 16
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 16
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 12
+          },
+          {
+            "feature": "murder",
+            "n_hits": 12
+          },
+          {
+            "feature": "politics",
+            "n_hits": 12
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 6
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 6
+          },
+          {
+            "feature": "legal",
+            "n_hits": 6
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6
+          },
+          {
+            "feature": "rape",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community care",
+            "n_hits": 2
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 2
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "violence",
+            "n_hits": 122
+          },
+          {
+            "feature": "gender",
+            "n_hits": 56
+          },
+          {
+            "feature": "women",
+            "n_hits": 52
+          },
+          {
+            "feature": "equality",
+            "n_hits": 30
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 22
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16
+          },
+          {
+            "feature": "policies",
+            "n_hits": 16
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 12
+          },
+          {
+            "feature": "murder",
+            "n_hits": 12
+          },
+          {
+            "feature": "politics",
+            "n_hits": 12
+          },
+          {
+            "feature": "sex",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 6
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 6
+          },
+          {
+            "feature": "legal",
+            "n_hits": 6
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6
+          },
+          {
+            "feature": "rape",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community care",
+            "n_hits": 2
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 2
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "violence",
+            "n_hits": 122
+          },
+          {
+            "feature": "gender",
+            "n_hits": 56
+          },
+          {
+            "feature": "women",
+            "n_hits": 52
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 28
+          },
+          {
+            "feature": "sex",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_third": {
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 24
+          },
+          {
+            "feature": "women",
+            "n_hits": 18
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 118
+          },
+          {
+            "feature": "women",
+            "n_hits": 34
+          },
+          {
+            "feature": "gender",
+            "n_hits": 32
+          },
+          {
+            "feature": "equality",
+            "n_hits": 30
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 22
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16
+          },
+          {
+            "feature": "policies",
+            "n_hits": 16
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 16
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 12
+          },
+          {
+            "feature": "murder",
+            "n_hits": 12
+          },
+          {
+            "feature": "politics",
+            "n_hits": 12
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 6
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 6
+          },
+          {
+            "feature": "legal",
+            "n_hits": 6
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6
+          },
+          {
+            "feature": "rape",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community care",
+            "n_hits": 2
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 2
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "violence",
+            "n_hits": 122
+          },
+          {
+            "feature": "gender",
+            "n_hits": 56
+          },
+          {
+            "feature": "women",
+            "n_hits": 52
+          },
+          {
+            "feature": "equality",
+            "n_hits": 30
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 22
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 16
+          },
+          {
+            "feature": "policies",
+            "n_hits": 16
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 12
+          },
+          {
+            "feature": "murder",
+            "n_hits": 12
+          },
+          {
+            "feature": "politics",
+            "n_hits": 12
+          },
+          {
+            "feature": "sex",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 8
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 6
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "health",
+            "n_hits": 6
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 6
+          },
+          {
+            "feature": "legal",
+            "n_hits": 6
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6
+          },
+          {
+            "feature": "rape",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "human health",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community care",
+            "n_hits": 2
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 2
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "violence",
+            "n_hits": 122
+          },
+          {
+            "feature": "gender",
+            "n_hits": 56
+          },
+          {
+            "feature": "women",
+            "n_hits": 52
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 28
+          },
+          {
+            "feature": "sex",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:ensemble_triple": {
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 24
+          },
+          {
+            "feature": "women",
+            "n_hits": 18
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "women",
+            "n_hits": 34
+          },
+          {
+            "feature": "gender",
+            "n_hits": 32
+          },
+          {
+            "feature": "equality",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 18
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 16
+          },
+          {
+            "feature": "violence",
+            "n_hits": 14
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 10
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "sex",
+            "n_hits": 8
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 6
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal",
+            "n_hits": 4
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "rape",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "gender",
+            "n_hits": 56
+          },
+          {
+            "feature": "women",
+            "n_hits": 52
+          },
+          {
+            "feature": "equality",
+            "n_hits": 28
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 28
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 18
+          },
+          {
+            "feature": "violence",
+            "n_hits": 18
+          },
+          {
+            "feature": "sex",
+            "n_hits": 12
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 10
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 8
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 6
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "migration",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "legal",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          },
+          {
+            "feature": "policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "rape",
+            "n_hits": 4
+          },
+          {
+            "feature": "society",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "culture",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "economic",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "gender",
+            "n_hits": 56
+          },
+          {
+            "feature": "women",
+            "n_hits": 52
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 28
+          },
+          {
+            "feature": "violence",
+            "n_hits": 18
+          },
+          {
+            "feature": "sex",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:sdgo": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 22
+          },
+          {
+            "feature": "medical",
+            "n_hits": 16
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 16
+          },
+          {
+            "feature": "global health",
+            "n_hits": 12
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 20
+          },
+          {
+            "feature": "women",
+            "n_hits": 12
+          },
+          {
+            "feature": "violence",
+            "n_hits": 10
+          },
+          {
+            "feature": "health",
+            "n_hits": 8
+          },
+          {
+            "feature": "family",
+            "n_hits": 6
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "elderly",
+            "n_hits": 2
+          },
+          {
+            "feature": "environment",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          },
+          {
+            "feature": "migrants",
+            "n_hits": 2
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 32
+          },
+          {
+            "feature": "women",
+            "n_hits": 24
+          },
+          {
+            "feature": "gender",
+            "n_hits": 22
+          },
+          {
+            "feature": "society",
+            "n_hits": 14
+          },
+          {
+            "feature": "work",
+            "n_hits": 14
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "politics",
+            "n_hits": 12
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "family",
+            "n_hits": 6
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 6
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "rape",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community care",
+            "n_hits": 2
+          },
+          {
+            "feature": "course",
+            "n_hits": 2
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnography",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "global change",
+            "n_hits": 2
+          },
+          {
+            "feature": "health",
+            "n_hits": 2
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "life",
+            "n_hits": 2
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 2
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "gender",
+            "n_hits": 46
+          },
+          {
+            "feature": "violence",
+            "n_hits": 42
+          },
+          {
+            "feature": "women",
+            "n_hits": 36
+          },
+          {
+            "feature": "health",
+            "n_hits": 32
+          },
+          {
+            "feature": "medical",
+            "n_hits": 16
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 16
+          },
+          {
+            "feature": "work",
+            "n_hits": 16
+          },
+          {
+            "feature": "society",
+            "n_hits": 14
+          },
+          {
+            "feature": "community",
+            "n_hits": 12
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "family",
+            "n_hits": 12
+          },
+          {
+            "feature": "global health",
+            "n_hits": 12
+          },
+          {
+            "feature": "politics",
+            "n_hits": 12
+          },
+          {
+            "feature": "organization",
+            "n_hits": 10
+          },
+          {
+            "feature": "policies",
+            "n_hits": 10
+          },
+          {
+            "feature": "university",
+            "n_hits": 10
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 10
+          },
+          {
+            "feature": "sex",
+            "n_hits": 6
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4
+          },
+          {
+            "feature": "economy",
+            "n_hits": 4
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 4
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 4
+          },
+          {
+            "feature": "learning",
+            "n_hits": 4
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 4
+          },
+          {
+            "feature": "migration",
+            "n_hits": 4
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 4
+          },
+          {
+            "feature": "rape",
+            "n_hits": 4
+          },
+          {
+            "feature": "youth",
+            "n_hits": 4
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2
+          },
+          {
+            "feature": "child",
+            "n_hits": 2
+          },
+          {
+            "feature": "community care",
+            "n_hits": 2
+          },
+          {
+            "feature": "course",
+            "n_hits": 2
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 2
+          },
+          {
+            "feature": "development",
+            "n_hits": 2
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2
+          },
+          {
+            "feature": "elderly",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnography",
+            "n_hits": 2
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 2
+          },
+          {
+            "feature": "global change",
+            "n_hits": 2
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "life",
+            "n_hits": 2
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2
+          },
+          {
+            "feature": "migrants",
+            "n_hits": 2
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 2
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 2
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 2
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 2
+          },
+          {
+            "feature": "social change",
+            "n_hits": 2
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 2
+          },
+          {
+            "feature": "who",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "gender",
+            "n_hits": 46
+          },
+          {
+            "feature": "health",
+            "n_hits": 32
+          },
+          {
+            "feature": "community",
+            "n_hits": 12
+          }
+        ]
+      },
+      "sys:sdsn": {
+        "sec:competences": [
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "research",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          },
+          {
+            "feature": "work",
+            "n_hits": 2
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "violence",
+            "n_hits": 6
+          },
+          {
+            "feature": "environment",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 4
+          },
+          {
+            "feature": "children",
+            "n_hits": 2
+          },
+          {
+            "feature": "class",
+            "n_hits": 2
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 2
+          },
+          {
+            "feature": "women",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 14
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "children",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "health",
+            "n_hits": 4
+          },
+          {
+            "feature": "research",
+            "n_hits": 4
+          },
+          {
+            "feature": "women",
+            "n_hits": 4
+          },
+          {
+            "feature": "work",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          },
+          {
+            "feature": "sex",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "gender",
+            "n_hits": 20
+          },
+          {
+            "feature": "violence",
+            "n_hits": 20
+          },
+          {
+            "feature": "equality",
+            "n_hits": 12
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "society",
+            "n_hits": 12
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          },
+          {
+            "feature": "economy",
+            "n_hits": 8
+          },
+          {
+            "feature": "environment",
+            "n_hits": 8
+          },
+          {
+            "feature": "children",
+            "n_hits": 6
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 6
+          },
+          {
+            "feature": "research",
+            "n_hits": 6
+          },
+          {
+            "feature": "women",
+            "n_hits": 6
+          },
+          {
+            "feature": "work",
+            "n_hits": 6
+          },
+          {
+            "feature": "culture",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 4
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 4
+          },
+          {
+            "feature": "age",
+            "n_hits": 2
+          },
+          {
+            "feature": "class",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 2
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 2
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 2
+          },
+          {
+            "feature": "medical",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "pay",
+            "n_hits": 2
+          },
+          {
+            "feature": "race",
+            "n_hits": 2
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "gender",
+            "n_hits": 20
+          },
+          {
+            "feature": "health",
+            "n_hits": 12
+          },
+          {
+            "feature": "community",
+            "n_hits": 8
+          }
+        ]
+      },
+      "sys:siris": {
+        "sec:course_info": [
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 2
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "gender equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "community",
+            "n_hits": 2
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender",
+            "n_hits": 2
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "global change",
+            "n_hits": 2
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 2
+          },
+          {
+            "feature": "rape",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 2
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 2
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "gender equality",
+            "n_hits": 6
+          },
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "equality",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "public",
+            "n_hits": 4
+          },
+          {
+            "feature": "sex",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 4
+          },
+          {
+            "feature": "equal",
+            "n_hits": 2
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 2
+          },
+          {
+            "feature": "global change",
+            "n_hits": 2
+          },
+          {
+            "feature": "human",
+            "n_hits": 2
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 2
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 2
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 2
+          },
+          {
+            "feature": "rape",
+            "n_hits": 2
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2
+          },
+          {
+            "feature": "violence",
+            "n_hits": 2
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 2
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "community",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender",
+            "n_hits": 4
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 4
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 4
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 4
+          }
+        ]
+      },
+      "sys:any": {
+        "sec:competences": [
+          {
+            "feature": "health",
+            "n_hits": 26,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global health",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 8,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:course_info": [
+          {
+            "feature": "gender",
+            "n_hits": 102,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 72,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence",
+            "n_hits": 52,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 48,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 18,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 14,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "elderly",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migrants",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:references": [
+          {
+            "feature": "violence",
+            "n_hits": 368,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 136,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 128,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 122,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 86,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 64,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 56,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 50,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 46,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "murder",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 32,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rape",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 14,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 14,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pay",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "race",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community care",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global change",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "course",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethnography",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "violence",
+            "n_hits": 420,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender",
+            "n_hits": 238,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "women",
+            "n_hits": 208,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equality",
+            "n_hits": 122,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "violence against women",
+            "n_hits": 112,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 86,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 58,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human rights",
+            "n_hits": 56,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "policies",
+            "n_hits": 52,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sex",
+            "n_hits": 50,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "society",
+            "n_hits": 50,
+            "n_systems_hit": 7,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "feminism",
+            "n_hits": 46,
+            "n_systems_hit": 8,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "murder",
+            "n_hits": 36,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "politics",
+            "n_hits": 36,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration",
+            "n_hits": 28,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equal opportunities",
+            "n_hits": 26,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economy",
+            "n_hits": 24,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family violence",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender violence",
+            "n_hits": 22,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "legal",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "rape",
+            "n_hits": 22,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "work",
+            "n_hits": 22,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "institutionalized",
+            "n_hits": 20,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "children",
+            "n_hits": 18,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical",
+            "n_hits": 18,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "exclusion",
+            "n_hits": 16,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "hegemonic masculinity",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "masculinities",
+            "n_hits": 16,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "medical anthropology",
+            "n_hits": 16,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "democratization",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "environment",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "family",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global health",
+            "n_hits": 12,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human health",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "psychoanalysis",
+            "n_hits": 12,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "public policies",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "university",
+            "n_hits": 12,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "youth",
+            "n_hits": 12,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "culture",
+            "n_hits": 10,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethnicity",
+            "n_hits": 10,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organization",
+            "n_hits": 10,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "age",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "development",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "economic",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "equal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "international migration",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migration policies",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "patriarchal",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "pay",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "race",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social exclusion",
+            "n_hits": 8,
+            "n_systems_hit": 4,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "child",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community care",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "human",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequality",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "learning",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ministry of health",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "organisation",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "research",
+            "n_hits": 6,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social change",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "unicef",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "vulnerable",
+            "n_hits": 6,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "welfare",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "who",
+            "n_hits": 6,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "agenda",
+            "n_hits": 4,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "global change",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "inequalities",
+            "n_hits": 4,
+            "n_systems_hit": 2,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "causes",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "course",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "covid 19",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "domestic",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "elderly",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethical principles",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "ethnography",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "europe",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "life",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "mediterranean",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "migrants",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "resources",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social class",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "social responsibility",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "sustainability",
+            "n_hits": 2,
+            "n_systems_hit": 1,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "gender",
+            "n_hits": 238,
+            "n_systems_hit": 6,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "health",
+            "n_hits": 58,
+            "n_systems_hit": 5,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "community",
+            "n_hits": 24,
+            "n_systems_hit": 3,
+            "n_systems_total": 9
+          }
+        ]
+      },
+      "sys:all": {
+        "sec:references": [
+          {
+            "feature": "equality",
+            "n_hits": 122,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 86,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:any": [
+          {
+            "feature": "equality",
+            "n_hits": 122,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 86,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ],
+        "sec:all": [
+          {
+            "feature": "equality",
+            "n_hits": 122,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          },
+          {
+            "feature": "gender equality",
+            "n_hits": 86,
+            "n_systems_hit": 9,
+            "n_systems_total": 9
+          }
+        ]
+      }
+    }
+  }
+}

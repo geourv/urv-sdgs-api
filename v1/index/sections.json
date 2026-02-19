@@ -1,0 +1,25 @@
+{
+  "sections": ["competences", "course_info", "references"],
+  "section_options": [
+    {
+      "id": "sec:any",
+      "label": "any section (union)"
+    },
+    {
+      "id": "sec:all",
+      "label": "all sections (intersection)"
+    },
+    {
+      "id": "sec:competences",
+      "label": "competences"
+    },
+    {
+      "id": "sec:course_info",
+      "label": "course_info"
+    },
+    {
+      "id": "sec:references",
+      "label": "references"
+    }
+  ]
+}
