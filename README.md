@@ -1,27 +1,37 @@
 # URV SDGs API (JSON)
 
-JSON dataset repository for the URV SDGs tracker web app.
+Static JSON API published for the URV SDGs dashboard.
+
+## Current snapshot
+
+- Latest version: `v1`
+- Generated at: `2026-02-19T12:20:05Z`
+- Source batch: `data/urv_teaching_guides/scraped-20251127`
+- Coverage: 12 centres, 167 programmes, 4,951 courses
+
+Detailed provenance for the scraping batch is embedded in `v1/meta.json`. The archival Zenodo record associated with the scraped teaching-guide corpus is <https://doi.org/10.5281/zenodo.17652177>.
 
 ## Structure
 
 - `versions.json`: pointer to the active API version.
-- `v1/meta.json`: snapshot metadata.
+- `v1/meta.json`: snapshot metadata and scraping provenance.
 - `v1/index/*.json`: lightweight indexes for filters and selectors.
 - `v1/centres_programs_detail/*.json`: aggregated data by centre.
 - `v1/programmes-courses-detail/*.json`: aggregated data by programme.
 - `v1/courses-detail/*.json`: per-course detail payloads.
 
-## Recommended base URL
+## Public endpoints
 
-- `https://geourv.github.io/urv-sgds-api/`
+- API base URL: `https://geourv.github.io/urv-sdgs-api/`
+- Dashboard consumer: `https://geourv.github.io/urv-sdgs-dashboard/`
 
 ## Update workflow (manual)
 
 From the `urv-sdgs-tracker` repository:
 
 ```bash
-rsync -a --delete dist/api/ ../urv-sgds-api/
-cd ../urv-sgds-api
+rsync -a --delete dist/api/ ../urv-sdgs-api/
+cd ../urv-sdgs-api
 git add -A
 git commit -m "api snapshot $(date -u +%F)"
 git push
@@ -29,5 +39,5 @@ git push
 
 ## Notes
 
-This repository is intended to publish the current API snapshot.
-Long historical snapshot tracking is not required.
+This repository publishes the current API snapshot generated in `urv-sdgs-tracker`.
+Long historical tracking of API snapshots is not required here; the archival channel for data releases is Zenodo.
