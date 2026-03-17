@@ -9,7 +9,7 @@ Static JSON API published for the URV SDGs dashboard.
 - Source batch: `data/urv_teaching_guides/scraped-20251127`
 - Coverage: 12 centres, 167 programmes, 4,951 courses
 
-Detailed provenance for the scraping batch is embedded in `v1/meta.json`. The archival Zenodo record associated with the scraped teaching-guide corpus is <https://doi.org/10.5281/zenodo.17652177>.
+Detailed provenance for the scraping batch is embedded in `v1/meta.json`. The archival Zenodo concept DOI for the scraped teaching-guide corpus is <https://doi.org/10.5281/zenodo.17652176>, and the current published data release for batch `scraped-20251127` is version `2025.11.27`: <https://doi.org/10.5281/zenodo.17652441>.
 
 ## Structure
 
